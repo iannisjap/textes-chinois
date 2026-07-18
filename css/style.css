@@ -206,7 +206,6 @@ body {
 
 .sentence {
   display: inline;
-  cursor: pointer;
 }
 .speaker-label {
   color: var(--accent);
@@ -214,14 +213,24 @@ body {
   cursor: pointer;
   user-select: none;
 }
-/* Le fond est posé sur la base du ruby (les hanzi) plutôt que sur son
-   conteneur : il reste ainsi calé sur les caractères, pas sur le pinyin. */
-.sentence.active .char-hanzi {
-  background-image: linear-gradient(var(--sentence-highlight), var(--sentence-highlight));
-  background-repeat: no-repeat;
-  background-position: bottom;
-  background-size: 100% 1.1em;
+/* Le fond est un calque explicitement placé derrière les hanzi : il ne peut
+   jamais recouvrir les traits des caractères, ni le pinyin. */
+.char-hanzi {
+  position: relative;
+  z-index: 0;
+  isolation: isolate;
 }
+.sentence.active .char-hanzi::before,
+.word.selected .char-hanzi::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1.1em;
+}
+.sentence.active .char-hanzi::before { background: var(--sentence-highlight); }
 
 .word {
   display: inline-block;
@@ -231,16 +240,11 @@ body {
   touch-action: manipulation;
 }
 /* Retour visuel du mot pressé : même bande, teintée accent (pas de contour). */
-.word.selected .char-hanzi {
-  background-image: linear-gradient(var(--accent-soft), var(--accent-soft));
-  background-repeat: no-repeat;
-  background-position: bottom;
-  background-size: 100% 1.3em;
-}
+.word.selected .char-hanzi::before { background: var(--accent-soft); }
 
 .punctuation {
   display: inline-block;
-  cursor: pointer;
+  cursor: default;
 }
 
 .char {
@@ -258,18 +262,23 @@ rt {
 /* Les seuls accents de ton sont très courts. Une ligne compacte évite que
    Ruby les éloigne des hanzi quand leur taille est augmentée. */
 rt.tone-mark {
-  /* Les accents seuls sont bien plus petits qu'une syllabe pinyin : on les
-     agrandit par rapport à la taille de pinyin choisie. */
-  font-size: calc(var(--pinyin-size, 42%) * 1.8);
+  /* Taille de boîte FIXE, volontairement indépendante du réglage pinyin :
+     c'est la boîte du rt qui pousse les lignes du texte chinois. La taille
+     visuelle de l'accent est appliquée via transform: scale() sur le span
+     interne, sans aucun effet sur la mise en page. */
+  font-size: 42%;
   line-height: 0.25;
 }
 /* Les transforms sont ignorés sur rt (ruby-text) : c'est le span interne,
-   en inline-block, qui descend le glyphe vers les caractères chinois. Les
-   accents (ˉˊˇˋ) sont dessinés en haut de leur cadratin, d'où le décalage
-   important nécessaire pour les coller visuellement aux hanzi. */
+   en inline-block, qui descend le glyphe vers les caractères chinois et
+   l'agrandit. Les accents (ˉˊˇˋ) sont dessinés en haut de leur cadratin,
+   d'où le décalage important pour les coller visuellement aux hanzi.
+   transform-origin en bas : l'accent grossit vers le haut, l'écart avec le
+   caractère reste constant quelle que soit la taille choisie. */
 rt.tone-mark span {
   display: inline-block;
-  transform: translateY(0.55em);
+  transform-origin: 50% 100%;
+  transform: translateY(0.55em) scale(calc(var(--pinyin-scale, 1) * 1.8));
 }
 
 /* ---------- Lecteur audio ---------- */

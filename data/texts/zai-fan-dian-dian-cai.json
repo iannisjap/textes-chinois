@@ -5,7 +5,7 @@
   "level": "HSK 1",
   "serie": "nourriture",
   "audio": "audio/zai-fan-dian-dian-cai.mp3",
-  "duration": 47.688,
+  "duration": 57.072,
   "sentences": [
     {
       "translation": "Commander au restaurant",
@@ -60,7 +60,7 @@
         }
       ],
       "start": 0.0,
-      "end": 2.976
+      "end": 3.552
     },
     {
       "translation": "Voici le menu. Qu’est-ce que vous voulez manger ?",
@@ -240,8 +240,8 @@
         ],
         "translation": "Serveuse"
       },
-      "start": 2.976,
-      "end": 8.424
+      "start": 3.552,
+      "end": 10.056
     },
     {
       "translation": "Apportez-nous un canard laqué de Pékin et des œufs brouillés à la tomate.",
@@ -455,8 +455,8 @@
         ],
         "translation": "Maman de Xiaoli"
       },
-      "start": 8.424,
-      "end": 14.544
+      "start": 10.056,
+      "end": 17.4
     },
     {
       "translation": "Nous prendrons un plat froid : une salade de concombre.",
@@ -591,8 +591,8 @@
         ],
         "translation": "Xiaoli"
       },
-      "start": 14.544,
-      "end": 18.768
+      "start": 17.4,
+      "end": 22.464
     },
     {
       "translation": "Et aussi une soupe aigre-piquante.",
@@ -707,8 +707,8 @@
         ],
         "translation": "Dalong"
       },
-      "start": 18.768,
-      "end": 22.008
+      "start": 22.464,
+      "end": 26.328
     },
     {
       "translation": "Que désirez-vous comme féculents ?",
@@ -798,8 +798,8 @@
         ],
         "translation": "Serveuse"
       },
-      "start": 22.008,
-      "end": 24.768
+      "start": 26.328,
+      "end": 29.64
     },
     {
       "translation": "Deux bols de riz et une assiette de raviolis.",
@@ -948,8 +948,8 @@
         ],
         "translation": "Maman de Xiaoli"
       },
-      "start": 24.768,
-      "end": 29.136
+      "start": 29.64,
+      "end": 34.872
     },
     {
       "translation": "Que voulez-vous boire ?",
@@ -1056,8 +1056,8 @@
         ],
         "translation": "Serveuse"
       },
-      "start": 29.136,
-      "end": 32.16
+      "start": 34.872,
+      "end": 38.472
     },
     {
       "translation": "Je voudrais un verre de Coca. Vous préférez du Coca ou du thé ?",
@@ -1262,8 +1262,8 @@
         ],
         "translation": "Dalong"
       },
-      "start": 32.16,
-      "end": 37.848
+      "start": 38.472,
+      "end": 45.288
     },
     {
       "translation": "Un thé, et aussi une bouteille d’eau.",
@@ -1442,8 +1442,8 @@
         ],
         "translation": "Xiaoli"
       },
-      "start": 37.848,
-      "end": 42.312
+      "start": 45.288,
+      "end": 50.616
     },
     {
       "translation": "Y a-t-il des aliments ou des saveurs que vous évitez ?",
@@ -1561,8 +1561,8 @@
         ],
         "translation": "Serveuse"
       },
-      "start": 42.312,
-      "end": 45.384
+      "start": 50.616,
+      "end": 54.312
     },
     {
       "translation": "Pas trop épicé.",
@@ -1649,8 +1649,8 @@
         ],
         "translation": "Maman de Xiaoli"
       },
-      "start": 45.384,
-      "end": 47.688
+      "start": 54.312,
+      "end": 57.072
     }
   ]
 }

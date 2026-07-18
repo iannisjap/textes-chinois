@@ -1,0 +1,824 @@
+{
+  "id": "peng-you-zhi-jian-de-wen-hou",
+  "title": "朋友之间的问候",
+  "titleTranslation": "Les salutations entre amis",
+  "titleWords": [
+    {
+      "hanzi": "朋友",
+      "translation": "amis"
+    },
+    {
+      "hanzi": "之间",
+      "translation": "entre"
+    },
+    {
+      "hanzi": "的",
+      "translation": "de"
+    },
+    {
+      "hanzi": "问候",
+      "translation": "salutations"
+    }
+  ],
+  "level": "HSK 1",
+  "sentences": [
+    {
+      "translation": "Le matin, Xiaoming rencontre son amie Lili dans la rue.",
+      "words": [
+        {
+          "hanzi": "早上",
+          "translation": "matin"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "小明",
+          "translation": "Xiaoming"
+        },
+        {
+          "hanzi": "在",
+          "translation": "dans"
+        },
+        {
+          "hanzi": "路上",
+          "translation": "la rue"
+        },
+        {
+          "hanzi": "遇见",
+          "translation": "rencontrer"
+        },
+        {
+          "hanzi": "了",
+          "translation": "particule d’accomplissement"
+        },
+        {
+          "hanzi": "朋友",
+          "translation": "amie"
+        },
+        {
+          "hanzi": "莉莉",
+          "translation": "Lili"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Bonjour, Lili !",
+      "words": [
+        {
+          "hanzi": "早上好",
+          "translation": "bonjour"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "莉莉",
+          "translation": "Lili"
+        },
+        {
+          "hanzi": "！",
+          "translation": ""
+        }
+      ],
+      "speaker": "小明",
+      "speakerTranslation": "Xiaoming"
+    },
+    {
+      "translation": "Bonjour !",
+      "words": [
+        {
+          "hanzi": "早",
+          "translation": "salut matinal"
+        },
+        {
+          "hanzi": "！",
+          "translation": ""
+        }
+      ],
+      "speaker": "莉莉",
+      "speakerTranslation": "Lili"
+    },
+    {
+      "translation": "Cela fait longtemps ! Comment vas-tu ces derniers temps ?",
+      "words": [
+        {
+          "hanzi": "好久不见",
+          "translation": "cela fait longtemps"
+        },
+        {
+          "hanzi": "！",
+          "translation": ""
+        },
+        {
+          "hanzi": "你",
+          "translation": "tu"
+        },
+        {
+          "hanzi": "最近",
+          "translation": "ces derniers temps"
+        },
+        {
+          "hanzi": "怎么样",
+          "translation": "comment aller"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "小明",
+      "speakerTranslation": "Xiaoming"
+    },
+    {
+      "translation": "Je vais très bien, merci. Et toi ?",
+      "words": [
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "很",
+          "translation": "très"
+        },
+        {
+          "hanzi": "好",
+          "translation": "bien"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "谢谢",
+          "translation": "merci"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        },
+        {
+          "hanzi": "你",
+          "translation": "toi"
+        },
+        {
+          "hanzi": "呢",
+          "translation": "et"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "莉莉",
+      "speakerTranslation": "Lili"
+    },
+    {
+      "translation": "Moi aussi, je vais bien.",
+      "words": [
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "也",
+          "translation": "aussi"
+        },
+        {
+          "hanzi": "不错",
+          "translation": "aller bien"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小明",
+      "speakerTranslation": "Xiaoming"
+    },
+    {
+      "translation": "Quoi de neuf en ce moment ?",
+      "words": [
+        {
+          "hanzi": "最近",
+          "translation": "récemment"
+        },
+        {
+          "hanzi": "有",
+          "translation": "avoir"
+        },
+        {
+          "hanzi": "什么",
+          "translation": "quoi"
+        },
+        {
+          "hanzi": "新鲜事",
+          "translation": "de nouveau"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "莉莉",
+      "speakerTranslation": "Lili"
+    },
+    {
+      "translation": "Rien de spécial. Je suis simplement un peu occupé par mon travail.",
+      "words": [
+        {
+          "hanzi": "没什么",
+          "translation": "rien de particulier"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "就是",
+          "translation": "simplement"
+        },
+        {
+          "hanzi": "工作",
+          "translation": "travail"
+        },
+        {
+          "hanzi": "有点儿",
+          "translation": "un peu"
+        },
+        {
+          "hanzi": "忙",
+          "translation": "chargé"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小明",
+      "speakerTranslation": "Xiaoming"
+    },
+    {
+      "translation": "À midi, ils rencontrent leur ami Dalong devant un restaurant.",
+      "words": [
+        {
+          "hanzi": "中午",
+          "translation": "midi"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "他们",
+          "translation": "ils"
+        },
+        {
+          "hanzi": "在",
+          "translation": "devant"
+        },
+        {
+          "hanzi": "饭店",
+          "translation": "restaurant"
+        },
+        {
+          "hanzi": "门口",
+          "translation": "entrée"
+        },
+        {
+          "hanzi": "遇见",
+          "translation": "rencontrer"
+        },
+        {
+          "hanzi": "了",
+          "translation": "particule d’accomplissement"
+        },
+        {
+          "hanzi": "朋友",
+          "translation": "ami"
+        },
+        {
+          "hanzi": "大龙",
+          "translation": "Dalong"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Salut ! Vous avez mangé ?",
+      "words": [
+        {
+          "hanzi": "嗨",
+          "translation": "salut"
+        },
+        {
+          "hanzi": "！",
+          "translation": ""
+        },
+        {
+          "hanzi": "你们",
+          "translation": "vous"
+        },
+        {
+          "hanzi": "吃饭",
+          "translation": "manger"
+        },
+        {
+          "hanzi": "了",
+          "translation": "particule d’accomplissement"
+        },
+        {
+          "hanzi": "吗",
+          "translation": "particule interrogative"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "大龙",
+      "speakerTranslation": "Dalong"
+    },
+    {
+      "translation": "Pas encore. Nous allions justement déjeuner.",
+      "words": [
+        {
+          "hanzi": "还没",
+          "translation": "pas encore"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        },
+        {
+          "hanzi": "我们",
+          "translation": "nous"
+        },
+        {
+          "hanzi": "正要",
+          "translation": "être sur le point de"
+        },
+        {
+          "hanzi": "去",
+          "translation": "aller"
+        },
+        {
+          "hanzi": "吃",
+          "translation": "manger"
+        },
+        {
+          "hanzi": "午饭",
+          "translation": "déjeuner"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "莉莉",
+      "speakerTranslation": "Lili"
+    },
+    {
+      "translation": "Tu veux venir manger avec nous ?",
+      "words": [
+        {
+          "hanzi": "你",
+          "translation": "tu"
+        },
+        {
+          "hanzi": "要不要",
+          "translation": "vouloir ou non"
+        },
+        {
+          "hanzi": "跟",
+          "translation": "avec"
+        },
+        {
+          "hanzi": "我们",
+          "translation": "nous"
+        },
+        {
+          "hanzi": "一起",
+          "translation": "ensemble"
+        },
+        {
+          "hanzi": "吃",
+          "translation": "manger"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "小明",
+      "speakerTranslation": "Xiaoming"
+    },
+    {
+      "translation": "Avec plaisir !",
+      "words": [
+        {
+          "hanzi": "好啊",
+          "translation": "avec plaisir"
+        },
+        {
+          "hanzi": "！",
+          "translation": ""
+        }
+      ],
+      "speaker": "大龙",
+      "speakerTranslation": "Dalong"
+    },
+    {
+      "translation": "L’après-midi, ils retrouvent une ancienne camarade de classe.",
+      "words": [
+        {
+          "hanzi": "下午",
+          "translation": "après-midi"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "他们",
+          "translation": "ils"
+        },
+        {
+          "hanzi": "又",
+          "translation": "de nouveau"
+        },
+        {
+          "hanzi": "遇见",
+          "translation": "rencontrer"
+        },
+        {
+          "hanzi": "了",
+          "translation": "particule d’accomplissement"
+        },
+        {
+          "hanzi": "一位",
+          "translation": "une"
+        },
+        {
+          "hanzi": "老同学",
+          "translation": "ancienne camarade de classe"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Bonjour tout le monde !",
+      "words": [
+        {
+          "hanzi": "大家",
+          "translation": "tout le monde"
+        },
+        {
+          "hanzi": "下午好",
+          "translation": "bonjour"
+        },
+        {
+          "hanzi": "！",
+          "translation": ""
+        }
+      ],
+      "speaker": "王芳",
+      "speakerTranslation": "Wang Fang"
+    },
+    {
+      "translation": "Bonjour ! Quelle coïncidence de te rencontrer ici !",
+      "words": [
+        {
+          "hanzi": "你好",
+          "translation": "bonjour"
+        },
+        {
+          "hanzi": "！",
+          "translation": ""
+        },
+        {
+          "hanzi": "真巧",
+          "translation": "quelle coïncidence"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "在",
+          "translation": "à"
+        },
+        {
+          "hanzi": "这里",
+          "translation": "ici"
+        },
+        {
+          "hanzi": "遇到",
+          "translation": "rencontrer"
+        },
+        {
+          "hanzi": "你",
+          "translation": "toi"
+        },
+        {
+          "hanzi": "！",
+          "translation": ""
+        }
+      ],
+      "speaker": "小明",
+      "speakerTranslation": "Xiaoming"
+    },
+    {
+      "translation": "Oui ! Comment va ta famille ?",
+      "words": [
+        {
+          "hanzi": "是啊",
+          "translation": "oui"
+        },
+        {
+          "hanzi": "！",
+          "translation": ""
+        },
+        {
+          "hanzi": "你",
+          "translation": "ta"
+        },
+        {
+          "hanzi": "家人",
+          "translation": "famille"
+        },
+        {
+          "hanzi": "都",
+          "translation": "tous"
+        },
+        {
+          "hanzi": "好",
+          "translation": "aller bien"
+        },
+        {
+          "hanzi": "吗",
+          "translation": "particule interrogative"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "王芳",
+      "speakerTranslation": "Wang Fang"
+    },
+    {
+      "translation": "Tout le monde va bien. Merci de demander.",
+      "words": [
+        {
+          "hanzi": "大家",
+          "translation": "tout le monde"
+        },
+        {
+          "hanzi": "都",
+          "translation": "tous"
+        },
+        {
+          "hanzi": "很",
+          "translation": "très"
+        },
+        {
+          "hanzi": "好",
+          "translation": "bien"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "谢谢",
+          "translation": "merci"
+        },
+        {
+          "hanzi": "关心",
+          "translation": "de demander des nouvelles"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小明",
+      "speakerTranslation": "Xiaoming"
+    },
+    {
+      "translation": "Le soir, chacun se prépare à rentrer chez soi.",
+      "words": [
+        {
+          "hanzi": "晚上",
+          "translation": "soir"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "大家",
+          "translation": "tout le monde"
+        },
+        {
+          "hanzi": "准备",
+          "translation": "se préparer à"
+        },
+        {
+          "hanzi": "回家",
+          "translation": "rentrer chez soi"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Il se fait tard. Je dois y aller.",
+      "words": [
+        {
+          "hanzi": "时间",
+          "translation": "heure"
+        },
+        {
+          "hanzi": "不早",
+          "translation": "tard"
+        },
+        {
+          "hanzi": "了",
+          "translation": "particule de changement"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "该",
+          "translation": "devoir"
+        },
+        {
+          "hanzi": "走",
+          "translation": "partir"
+        },
+        {
+          "hanzi": "了",
+          "translation": "particule de changement"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "莉莉",
+      "speakerTranslation": "Lili"
+    },
+    {
+      "translation": "D’accord. Au revoir !",
+      "words": [
+        {
+          "hanzi": "好",
+          "translation": "d’accord"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "再见",
+          "translation": "au revoir"
+        },
+        {
+          "hanzi": "！",
+          "translation": ""
+        }
+      ],
+      "speaker": "大龙",
+      "speakerTranslation": "Dalong"
+    },
+    {
+      "translation": "À la prochaine !",
+      "words": [
+        {
+          "hanzi": "下次",
+          "translation": "prochaine fois"
+        },
+        {
+          "hanzi": "见",
+          "translation": "se voir"
+        },
+        {
+          "hanzi": "！",
+          "translation": ""
+        }
+      ],
+      "speaker": "王芳",
+      "speakerTranslation": "Wang Fang"
+    },
+    {
+      "translation": "À demain !",
+      "words": [
+        {
+          "hanzi": "明天",
+          "translation": "demain"
+        },
+        {
+          "hanzi": "见",
+          "translation": "se voir"
+        },
+        {
+          "hanzi": "！",
+          "translation": ""
+        }
+      ],
+      "speaker": "小明",
+      "speakerTranslation": "Xiaoming"
+    },
+    {
+      "translation": "Bonne soirée ! Prenez soin de vous sur le chemin du retour.",
+      "words": [
+        {
+          "hanzi": "晚上好",
+          "translation": "bonne soirée"
+        },
+        {
+          "hanzi": "！",
+          "translation": ""
+        },
+        {
+          "hanzi": "回去",
+          "translation": "rentrer"
+        },
+        {
+          "hanzi": "的",
+          "translation": "de"
+        },
+        {
+          "hanzi": "路上",
+          "translation": "chemin"
+        },
+        {
+          "hanzi": "注意安全",
+          "translation": "faites attention à vous"
+        },
+        {
+          "hanzi": "！",
+          "translation": ""
+        }
+      ],
+      "speaker": "莉莉",
+      "speakerTranslation": "Lili"
+    },
+    {
+      "translation": "Merci, toi aussi !",
+      "words": [
+        {
+          "hanzi": "谢谢",
+          "translation": "merci"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "你",
+          "translation": "toi"
+        },
+        {
+          "hanzi": "也",
+          "translation": "aussi"
+        },
+        {
+          "hanzi": "一样",
+          "translation": "pareil"
+        },
+        {
+          "hanzi": "！",
+          "translation": ""
+        }
+      ],
+      "speaker": "大龙",
+      "speakerTranslation": "Dalong"
+    }
+  ],
+  "serie": "salutations",
+  "rate": "-40%",
+  "markup": "<titre traduction=\"Les salutations entre amis\">朋友{amis} 之间{entre} 的{de} 问候{salutations}</titre>\n<phrase traduction=\"Le matin, Xiaoming rencontre son amie Lili dans la rue.\">\n早上{matin}，<pause/> 小明{Xiaoming} 在{dans} 路上{la rue} 遇见{rencontrer} 了{particule d’accomplissement} 朋友{amie} 莉莉{Lili}。\n</phrase>\n\n<dialogue personnage=\"小明\" traduction-personnage=\"Xiaoming\" traduction=\"Bonjour, Lili !\">\n早上好{bonjour}，<pause/> 莉莉{Lili}！\n</dialogue>\n\n<dialogue personnage=\"莉莉\" traduction-personnage=\"Lili\" traduction=\"Bonjour !\">\n早{salut matinal}！\n</dialogue>\n\n<dialogue personnage=\"小明\" traduction-personnage=\"Xiaoming\" traduction=\"Cela fait longtemps ! Comment vas-tu ces derniers temps ?\">\n好久不见{cela fait longtemps}！<pause/> 你{tu} 最近{ces derniers temps} 怎么样{comment aller}？\n</dialogue>\n\n<dialogue personnage=\"莉莉\" traduction-personnage=\"Lili\" traduction=\"Je vais très bien, merci. Et toi ?\">\n我{je} 很{très} 好{bien}，<pause/> 谢谢{merci}。<pause/> 你{toi} 呢{et}？\n</dialogue>\n\n<dialogue personnage=\"小明\" traduction-personnage=\"Xiaoming\" traduction=\"Moi aussi, je vais bien.\">\n我{je} 也{aussi} 不错{aller bien}。\n</dialogue>\n\n<dialogue personnage=\"莉莉\" traduction-personnage=\"Lili\" traduction=\"Quoi de neuf en ce moment ?\">\n最近{récemment} 有{avoir} 什么{quoi} 新鲜事{de nouveau}？\n</dialogue>\n\n<dialogue personnage=\"小明\" traduction-personnage=\"Xiaoming\" traduction=\"Rien de spécial. Je suis simplement un peu occupé par mon travail.\">\n没什么{rien de particulier}，<pause/> 就是{simplement} 工作{travail} 有点儿{un peu} 忙{chargé}。\n</dialogue>\n\n<phrase traduction=\"À midi, ils rencontrent leur ami Dalong devant un restaurant.\">\n中午{midi}，<pause/> 他们{ils} 在{devant} 饭店{restaurant} 门口{entrée} 遇见{rencontrer} 了{particule d’accomplissement} 朋友{ami} 大龙{Dalong}。\n</phrase>\n\n<dialogue personnage=\"大龙\" traduction-personnage=\"Dalong\" traduction=\"Salut ! Vous avez mangé ?\">\n嗨{salut}！<pause/> 你们{vous} 吃饭{manger} 了{particule d’accomplissement} 吗{particule interrogative}？\n</dialogue>\n\n<dialogue personnage=\"莉莉\" traduction-personnage=\"Lili\" traduction=\"Pas encore. Nous allions justement déjeuner.\">\n还没{pas encore}。<pause/> 我们{nous} 正要{être sur le point de} 去{aller} 吃{manger} 午饭{déjeuner}。\n</dialogue>\n\n<dialogue personnage=\"小明\" traduction-personnage=\"Xiaoming\" traduction=\"Tu veux venir manger avec nous ?\">\n你{tu} 要不要{vouloir ou non} 跟{avec} 我们{nous} 一起{ensemble} 吃{manger}？\n</dialogue>\n\n<dialogue personnage=\"大龙\" traduction-personnage=\"Dalong\" traduction=\"Avec plaisir !\">\n好啊{avec plaisir}！\n</dialogue>\n\n<phrase traduction=\"L’après-midi, ils retrouvent une ancienne camarade de classe.\">\n下午{après-midi}，<pause/> 他们{ils} 又{de nouveau} 遇见{rencontrer} 了{particule d’accomplissement} 一位{une} 老同学{ancienne camarade de classe}。\n</phrase>\n\n<dialogue personnage=\"王芳\" traduction-personnage=\"Wang Fang\" traduction=\"Bonjour tout le monde !\">\n大家{tout le monde} 下午好{bonjour}！\n</dialogue>\n\n<dialogue personnage=\"小明\" traduction-personnage=\"Xiaoming\" traduction=\"Bonjour ! Quelle coïncidence de te rencontrer ici !\">\n你好{bonjour}！<pause/> 真巧{quelle coïncidence}，<pause/> 在{à} 这里{ici} 遇到{rencontrer} 你{toi}！\n</dialogue>\n\n<dialogue personnage=\"王芳\" traduction-personnage=\"Wang Fang\" traduction=\"Oui ! Comment va ta famille ?\">\n是啊{oui}！<pause/> 你{ta} 家人{famille} 都{tous} 好{aller bien} 吗{particule interrogative}？\n</dialogue>\n\n<dialogue personnage=\"小明\" traduction-personnage=\"Xiaoming\" traduction=\"Tout le monde va bien. Merci de demander.\">\n大家{tout le monde} 都{tous} 很{très} 好{bien}，<pause/> 谢谢{merci} 关心{de demander des nouvelles}。\n</dialogue>\n\n<phrase traduction=\"Le soir, chacun se prépare à rentrer chez soi.\">\n晚上{soir}，<pause/> 大家{tout le monde} 准备{se préparer à} 回家{rentrer chez soi}。\n</phrase>\n\n<dialogue personnage=\"莉莉\" traduction-personnage=\"Lili\" traduction=\"Il se fait tard. Je dois y aller.\">\n时间{heure} 不早{tard} 了{particule de changement}，<pause/> 我{je} 该{devoir} 走{partir} 了{particule de changement}。\n</dialogue>\n\n<dialogue personnage=\"大龙\" traduction-personnage=\"Dalong\" traduction=\"D’accord. Au revoir !\">\n好{d’accord}，<pause/> 再见{au revoir}！\n</dialogue>\n\n<dialogue personnage=\"王芳\" traduction-personnage=\"Wang Fang\" traduction=\"À la prochaine !\">\n下次{prochaine fois} 见{se voir}！\n</dialogue>\n\n<dialogue personnage=\"小明\" traduction-personnage=\"Xiaoming\" traduction=\"À demain !\">\n明天{demain} 见{se voir}！\n</dialogue>\n\n<dialogue personnage=\"莉莉\" traduction-personnage=\"Lili\" traduction=\"Bonne soirée ! Prenez soin de vous sur le chemin du retour.\">\n晚上好{bonne soirée}！<pause/> 回去{rentrer} 的{de} 路上{chemin} 注意安全{faites attention à vous}！\n</dialogue>\n\n<dialogue personnage=\"大龙\" traduction-personnage=\"Dalong\" traduction=\"Merci, toi aussi !\">\n谢谢{merci}，<pause/> 你{toi} 也{aussi} 一样{pareil}！\n</dialogue>"
+}

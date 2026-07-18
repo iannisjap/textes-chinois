@@ -136,6 +136,10 @@ function renderText() {
   body.classList.toggle('font-system', prefs.fontFamily === 'system');
   body.style.fontSize = `${prefs.fontSize}px`;
   body.style.setProperty('--pinyin-size', `${prefs.pinyinSize}%`);
+  // Facteur d'échelle des accents seuls, relatif à la taille par défaut
+  // (42 %). Appliqué en transform: scale() — purement visuel — pour que la
+  // taille des accents n'influence jamais la mise en page du texte chinois.
+  body.style.setProperty('--pinyin-scale', String(prefs.pinyinSize / 42));
 
   state.text.sentences.forEach((sentence, sIndex) => {
     if (sentence.speaker) {
@@ -162,9 +166,6 @@ function renderText() {
     const sEl = document.createElement('span');
     sEl.className = 'sentence';
     sEl.dataset.index = String(sIndex);
-    sEl.addEventListener('pointerdown', () => {
-      document.getElementById('audio').currentTime = sentence.start;
-    });
 
     sentence.words.forEach((word, wIndex) => {
       const isPunctuation = word.tones.every((tone) => tone === null || tone === undefined);
@@ -210,7 +211,32 @@ function onWordPress(sIndex, wIndex, wordEl) {
   wordEl.classList.add('selected');
   state.selectedWordEl = wordEl;
 
+  const audio = document.getElementById('audio');
+  const wasPlaying = !audio.paused;
+  const start = word.start ?? estimatedWordStart(sentence, wIndex);
+  audio.currentTime = Math.max(sentence.start, start - 0.1, 0);
+  if (wasPlaying) audio.play().catch(() => {});
+
   showWordInfo(word);
+}
+
+function wordWeight(word) {
+  let weight = 0;
+  for (const char of word.simplified) {
+    if (char >= '一' && char <= '鿿') weight += 1;
+    else if (char === '，' || char === ',') weight += 1.5;
+    else weight += 0.6;
+  }
+  return weight || 0.6;
+}
+
+// Les anciens textes peuvent ne pas contenir de timing par mot. Dans ce cas,
+// on l'estime proportionnellement au nombre de caractères de la phrase.
+function estimatedWordStart(sentence, wordIndex) {
+  const weights = sentence.words.map(wordWeight);
+  const total = weights.reduce((sum, weight) => sum + weight, 0) || 1;
+  const before = weights.slice(0, wordIndex).reduce((sum, weight) => sum + weight, 0);
+  return sentence.start + ((sentence.end - sentence.start) * before / total);
 }
 
 // Le relâchement est capté au niveau du document : où que le pointeur soit

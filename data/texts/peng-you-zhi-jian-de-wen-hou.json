@@ -1,0 +1,3098 @@
+{
+  "id": "peng-you-zhi-jian-de-wen-hou",
+  "title": "朋友之间的问候",
+  "titleTranslation": "Les salutations entre amis",
+  "level": "HSK 1",
+  "serie": "salutations",
+  "audio": "audio/peng-you-zhi-jian-de-wen-hou.mp3",
+  "duration": 107.112,
+  "sentences": [
+    {
+      "translation": "Les salutations entre amis",
+      "words": [
+        {
+          "simplified": "朋友",
+          "traditional": "朋友",
+          "pinyin": [
+            "péng",
+            "yǒu"
+          ],
+          "pinyinPlain": [
+            "peng",
+            "you"
+          ],
+          "tones": [
+            2,
+            3
+          ],
+          "translation": "amis"
+        },
+        {
+          "simplified": "之间",
+          "traditional": "之間",
+          "pinyin": [
+            "zhī",
+            "jiān"
+          ],
+          "pinyinPlain": [
+            "zhi",
+            "jian"
+          ],
+          "tones": [
+            1,
+            1
+          ],
+          "translation": "entre"
+        },
+        {
+          "simplified": "的",
+          "traditional": "的",
+          "pinyin": [
+            "de"
+          ],
+          "pinyinPlain": [
+            "de"
+          ],
+          "tones": [
+            0
+          ],
+          "translation": "de"
+        },
+        {
+          "simplified": "问候",
+          "traditional": "問候",
+          "pinyin": [
+            "wèn",
+            "hòu"
+          ],
+          "pinyinPlain": [
+            "wen",
+            "hou"
+          ],
+          "tones": [
+            4,
+            4
+          ],
+          "translation": "salutations"
+        }
+      ],
+      "start": 0.0,
+      "end": 3.336
+    },
+    {
+      "translation": "Le matin, Xiaoming rencontre son amie Lili dans la rue.",
+      "words": [
+        {
+          "simplified": "早上",
+          "traditional": "早上",
+          "pinyin": [
+            "zǎo",
+            "shàng"
+          ],
+          "pinyinPlain": [
+            "zao",
+            "shang"
+          ],
+          "tones": [
+            3,
+            4
+          ],
+          "translation": "matin"
+        },
+        {
+          "simplified": "，",
+          "traditional": "，",
+          "pinyin": [
+            "，"
+          ],
+          "pinyinPlain": [
+            "，"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        },
+        {
+          "simplified": "小明",
+          "traditional": "小明",
+          "pinyin": [
+            "xiǎo",
+            "míng"
+          ],
+          "pinyinPlain": [
+            "xiao",
+            "ming"
+          ],
+          "tones": [
+            3,
+            2
+          ],
+          "translation": "Xiaoming"
+        },
+        {
+          "simplified": "在",
+          "traditional": "在",
+          "pinyin": [
+            "zài"
+          ],
+          "pinyinPlain": [
+            "zai"
+          ],
+          "tones": [
+            4
+          ],
+          "translation": "dans"
+        },
+        {
+          "simplified": "路上",
+          "traditional": "路上",
+          "pinyin": [
+            "lù",
+            "shàng"
+          ],
+          "pinyinPlain": [
+            "lu",
+            "shang"
+          ],
+          "tones": [
+            4,
+            4
+          ],
+          "translation": "la rue"
+        },
+        {
+          "simplified": "遇见",
+          "traditional": "遇見",
+          "pinyin": [
+            "yù",
+            "jiàn"
+          ],
+          "pinyinPlain": [
+            "yu",
+            "jian"
+          ],
+          "tones": [
+            4,
+            4
+          ],
+          "translation": "rencontrer"
+        },
+        {
+          "simplified": "了",
+          "traditional": "了",
+          "pinyin": [
+            "le"
+          ],
+          "pinyinPlain": [
+            "le"
+          ],
+          "tones": [
+            0
+          ],
+          "translation": "particule d’accomplissement"
+        },
+        {
+          "simplified": "朋友",
+          "traditional": "朋友",
+          "pinyin": [
+            "péng",
+            "yǒu"
+          ],
+          "pinyinPlain": [
+            "peng",
+            "you"
+          ],
+          "tones": [
+            2,
+            3
+          ],
+          "translation": "amie"
+        },
+        {
+          "simplified": "莉莉",
+          "traditional": "莉莉",
+          "pinyin": [
+            "lì",
+            "lì"
+          ],
+          "pinyinPlain": [
+            "li",
+            "li"
+          ],
+          "tones": [
+            4,
+            4
+          ],
+          "translation": "Lili"
+        },
+        {
+          "simplified": "。",
+          "traditional": "。",
+          "pinyin": [
+            "。"
+          ],
+          "pinyinPlain": [
+            "。"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "start": 3.336,
+      "end": 9.432
+    },
+    {
+      "translation": "Bonjour, Lili !",
+      "words": [
+        {
+          "simplified": "早上好",
+          "traditional": "早上好",
+          "pinyin": [
+            "zǎo",
+            "shàng",
+            "hǎo"
+          ],
+          "pinyinPlain": [
+            "zao",
+            "shang",
+            "hao"
+          ],
+          "tones": [
+            3,
+            4,
+            3
+          ],
+          "translation": "bonjour"
+        },
+        {
+          "simplified": "，",
+          "traditional": "，",
+          "pinyin": [
+            "，"
+          ],
+          "pinyinPlain": [
+            "，"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        },
+        {
+          "simplified": "莉莉",
+          "traditional": "莉莉",
+          "pinyin": [
+            "lì",
+            "lì"
+          ],
+          "pinyinPlain": [
+            "li",
+            "li"
+          ],
+          "tones": [
+            4,
+            4
+          ],
+          "translation": "Lili"
+        },
+        {
+          "simplified": "！",
+          "traditional": "！",
+          "pinyin": [
+            "！"
+          ],
+          "pinyinPlain": [
+            "！"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "小明",
+      "speakerTranslation": "Xiaoming",
+      "speakerWord": {
+        "simplified": "小明",
+        "traditional": "小明",
+        "pinyin": [
+          "xiǎo",
+          "míng"
+        ],
+        "pinyinPlain": [
+          "xiao",
+          "ming"
+        ],
+        "tones": [
+          3,
+          2
+        ],
+        "translation": "Xiaoming"
+      },
+      "start": 9.432,
+      "end": 12.744
+    },
+    {
+      "translation": "Bonjour !",
+      "words": [
+        {
+          "simplified": "早",
+          "traditional": "早",
+          "pinyin": [
+            "zǎo"
+          ],
+          "pinyinPlain": [
+            "zao"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "salut matinal"
+        },
+        {
+          "simplified": "！",
+          "traditional": "！",
+          "pinyin": [
+            "！"
+          ],
+          "pinyinPlain": [
+            "！"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "莉莉",
+      "speakerTranslation": "Lili",
+      "speakerWord": {
+        "simplified": "莉莉",
+        "traditional": "莉莉",
+        "pinyin": [
+          "lì",
+          "lì"
+        ],
+        "pinyinPlain": [
+          "li",
+          "li"
+        ],
+        "tones": [
+          4,
+          4
+        ],
+        "translation": "Lili"
+      },
+      "start": 12.744,
+      "end": 14.4
+    },
+    {
+      "translation": "Cela fait longtemps ! Comment vas-tu ces derniers temps ?",
+      "words": [
+        {
+          "simplified": "好久不见",
+          "traditional": "好久不見",
+          "pinyin": [
+            "hǎo",
+            "jiǔ",
+            "bù",
+            "jiàn"
+          ],
+          "pinyinPlain": [
+            "hao",
+            "jiu",
+            "bu",
+            "jian"
+          ],
+          "tones": [
+            3,
+            3,
+            4,
+            4
+          ],
+          "translation": "cela fait longtemps"
+        },
+        {
+          "simplified": "！",
+          "traditional": "！",
+          "pinyin": [
+            "！"
+          ],
+          "pinyinPlain": [
+            "！"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        },
+        {
+          "simplified": "你",
+          "traditional": "你",
+          "pinyin": [
+            "nǐ"
+          ],
+          "pinyinPlain": [
+            "ni"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "tu"
+        },
+        {
+          "simplified": "最近",
+          "traditional": "最近",
+          "pinyin": [
+            "zuì",
+            "jìn"
+          ],
+          "pinyinPlain": [
+            "zui",
+            "jin"
+          ],
+          "tones": [
+            4,
+            4
+          ],
+          "translation": "ces derniers temps"
+        },
+        {
+          "simplified": "怎么样",
+          "traditional": "怎麼樣",
+          "pinyin": [
+            "zěn",
+            "me",
+            "yàng"
+          ],
+          "pinyinPlain": [
+            "zen",
+            "me",
+            "yang"
+          ],
+          "tones": [
+            3,
+            0,
+            4
+          ],
+          "translation": "comment aller"
+        },
+        {
+          "simplified": "？",
+          "traditional": "？",
+          "pinyin": [
+            "？"
+          ],
+          "pinyinPlain": [
+            "？"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "小明",
+      "speakerTranslation": "Xiaoming",
+      "speakerWord": {
+        "simplified": "小明",
+        "traditional": "小明",
+        "pinyin": [
+          "xiǎo",
+          "míng"
+        ],
+        "pinyinPlain": [
+          "xiao",
+          "ming"
+        ],
+        "tones": [
+          3,
+          2
+        ],
+        "translation": "Xiaoming"
+      },
+      "start": 14.4,
+      "end": 19.656
+    },
+    {
+      "translation": "Je vais très bien, merci. Et toi ?",
+      "words": [
+        {
+          "simplified": "我",
+          "traditional": "我",
+          "pinyin": [
+            "wǒ"
+          ],
+          "pinyinPlain": [
+            "wo"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "je"
+        },
+        {
+          "simplified": "很",
+          "traditional": "很",
+          "pinyin": [
+            "hěn"
+          ],
+          "pinyinPlain": [
+            "hen"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "très"
+        },
+        {
+          "simplified": "好",
+          "traditional": "好",
+          "pinyin": [
+            "hǎo"
+          ],
+          "pinyinPlain": [
+            "hao"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "bien"
+        },
+        {
+          "simplified": "，",
+          "traditional": "，",
+          "pinyin": [
+            "，"
+          ],
+          "pinyinPlain": [
+            "，"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        },
+        {
+          "simplified": "谢谢",
+          "traditional": "謝謝",
+          "pinyin": [
+            "xiè",
+            "xiè"
+          ],
+          "pinyinPlain": [
+            "xie",
+            "xie"
+          ],
+          "tones": [
+            4,
+            4
+          ],
+          "translation": "merci"
+        },
+        {
+          "simplified": "。",
+          "traditional": "。",
+          "pinyin": [
+            "。"
+          ],
+          "pinyinPlain": [
+            "。"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        },
+        {
+          "simplified": "你",
+          "traditional": "你",
+          "pinyin": [
+            "nǐ"
+          ],
+          "pinyinPlain": [
+            "ni"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "toi"
+        },
+        {
+          "simplified": "呢",
+          "traditional": "呢",
+          "pinyin": [
+            "ne"
+          ],
+          "pinyinPlain": [
+            "ne"
+          ],
+          "tones": [
+            0
+          ],
+          "translation": "et"
+        },
+        {
+          "simplified": "？",
+          "traditional": "？",
+          "pinyin": [
+            "？"
+          ],
+          "pinyinPlain": [
+            "？"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "莉莉",
+      "speakerTranslation": "Lili",
+      "speakerWord": {
+        "simplified": "莉莉",
+        "traditional": "莉莉",
+        "pinyin": [
+          "lì",
+          "lì"
+        ],
+        "pinyinPlain": [
+          "li",
+          "li"
+        ],
+        "tones": [
+          4,
+          4
+        ],
+        "translation": "Lili"
+      },
+      "start": 19.656,
+      "end": 24.96
+    },
+    {
+      "translation": "Moi aussi, je vais bien.",
+      "words": [
+        {
+          "simplified": "我",
+          "traditional": "我",
+          "pinyin": [
+            "wǒ"
+          ],
+          "pinyinPlain": [
+            "wo"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "je"
+        },
+        {
+          "simplified": "也",
+          "traditional": "也",
+          "pinyin": [
+            "yě"
+          ],
+          "pinyinPlain": [
+            "ye"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "aussi"
+        },
+        {
+          "simplified": "不错",
+          "traditional": "不錯",
+          "pinyin": [
+            "bù",
+            "cuò"
+          ],
+          "pinyinPlain": [
+            "bu",
+            "cuo"
+          ],
+          "tones": [
+            4,
+            4
+          ],
+          "translation": "aller bien"
+        },
+        {
+          "simplified": "。",
+          "traditional": "。",
+          "pinyin": [
+            "。"
+          ],
+          "pinyinPlain": [
+            "。"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "小明",
+      "speakerTranslation": "Xiaoming",
+      "speakerWord": {
+        "simplified": "小明",
+        "traditional": "小明",
+        "pinyin": [
+          "xiǎo",
+          "míng"
+        ],
+        "pinyinPlain": [
+          "xiao",
+          "ming"
+        ],
+        "tones": [
+          3,
+          2
+        ],
+        "translation": "Xiaoming"
+      },
+      "start": 24.96,
+      "end": 27.408
+    },
+    {
+      "translation": "Quoi de neuf en ce moment ?",
+      "words": [
+        {
+          "simplified": "最近",
+          "traditional": "最近",
+          "pinyin": [
+            "zuì",
+            "jìn"
+          ],
+          "pinyinPlain": [
+            "zui",
+            "jin"
+          ],
+          "tones": [
+            4,
+            4
+          ],
+          "translation": "récemment"
+        },
+        {
+          "simplified": "有",
+          "traditional": "有",
+          "pinyin": [
+            "yǒu"
+          ],
+          "pinyinPlain": [
+            "you"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "avoir"
+        },
+        {
+          "simplified": "什么",
+          "traditional": "什麼",
+          "pinyin": [
+            "shén",
+            "me"
+          ],
+          "pinyinPlain": [
+            "shen",
+            "me"
+          ],
+          "tones": [
+            2,
+            0
+          ],
+          "translation": "quoi"
+        },
+        {
+          "simplified": "新鲜事",
+          "traditional": "新鮮事",
+          "pinyin": [
+            "xīn",
+            "xiān",
+            "shì"
+          ],
+          "pinyinPlain": [
+            "xin",
+            "xian",
+            "shi"
+          ],
+          "tones": [
+            1,
+            1,
+            4
+          ],
+          "translation": "de nouveau"
+        },
+        {
+          "simplified": "？",
+          "traditional": "？",
+          "pinyin": [
+            "？"
+          ],
+          "pinyinPlain": [
+            "？"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "莉莉",
+      "speakerTranslation": "Lili",
+      "speakerWord": {
+        "simplified": "莉莉",
+        "traditional": "莉莉",
+        "pinyin": [
+          "lì",
+          "lì"
+        ],
+        "pinyinPlain": [
+          "li",
+          "li"
+        ],
+        "tones": [
+          4,
+          4
+        ],
+        "translation": "Lili"
+      },
+      "start": 27.408,
+      "end": 31.032
+    },
+    {
+      "translation": "Rien de spécial. Je suis simplement un peu occupé par mon travail.",
+      "words": [
+        {
+          "simplified": "没什么",
+          "traditional": "沒什麼",
+          "pinyin": [
+            "méi",
+            "shén",
+            "me"
+          ],
+          "pinyinPlain": [
+            "mei",
+            "shen",
+            "me"
+          ],
+          "tones": [
+            2,
+            2,
+            0
+          ],
+          "translation": "rien de particulier"
+        },
+        {
+          "simplified": "，",
+          "traditional": "，",
+          "pinyin": [
+            "，"
+          ],
+          "pinyinPlain": [
+            "，"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        },
+        {
+          "simplified": "就是",
+          "traditional": "就是",
+          "pinyin": [
+            "jiù",
+            "shì"
+          ],
+          "pinyinPlain": [
+            "jiu",
+            "shi"
+          ],
+          "tones": [
+            4,
+            4
+          ],
+          "translation": "simplement"
+        },
+        {
+          "simplified": "工作",
+          "traditional": "工作",
+          "pinyin": [
+            "gōng",
+            "zuò"
+          ],
+          "pinyinPlain": [
+            "gong",
+            "zuo"
+          ],
+          "tones": [
+            1,
+            4
+          ],
+          "translation": "travail"
+        },
+        {
+          "simplified": "有点儿",
+          "traditional": "有點兒",
+          "pinyin": [
+            "yǒu",
+            "diǎn",
+            "ér"
+          ],
+          "pinyinPlain": [
+            "you",
+            "dian",
+            "er"
+          ],
+          "tones": [
+            3,
+            3,
+            2
+          ],
+          "translation": "un peu"
+        },
+        {
+          "simplified": "忙",
+          "traditional": "忙",
+          "pinyin": [
+            "máng"
+          ],
+          "pinyinPlain": [
+            "mang"
+          ],
+          "tones": [
+            2
+          ],
+          "translation": "chargé"
+        },
+        {
+          "simplified": "。",
+          "traditional": "。",
+          "pinyin": [
+            "。"
+          ],
+          "pinyinPlain": [
+            "。"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "小明",
+      "speakerTranslation": "Xiaoming",
+      "speakerWord": {
+        "simplified": "小明",
+        "traditional": "小明",
+        "pinyin": [
+          "xiǎo",
+          "míng"
+        ],
+        "pinyinPlain": [
+          "xiao",
+          "ming"
+        ],
+        "tones": [
+          3,
+          2
+        ],
+        "translation": "Xiaoming"
+      },
+      "start": 31.032,
+      "end": 35.712
+    },
+    {
+      "translation": "À midi, ils rencontrent leur ami Dalong devant un restaurant.",
+      "words": [
+        {
+          "simplified": "中午",
+          "traditional": "中午",
+          "pinyin": [
+            "zhōng",
+            "wǔ"
+          ],
+          "pinyinPlain": [
+            "zhong",
+            "wu"
+          ],
+          "tones": [
+            1,
+            3
+          ],
+          "translation": "midi"
+        },
+        {
+          "simplified": "，",
+          "traditional": "，",
+          "pinyin": [
+            "，"
+          ],
+          "pinyinPlain": [
+            "，"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        },
+        {
+          "simplified": "他们",
+          "traditional": "他們",
+          "pinyin": [
+            "tā",
+            "men"
+          ],
+          "pinyinPlain": [
+            "ta",
+            "men"
+          ],
+          "tones": [
+            1,
+            0
+          ],
+          "translation": "ils"
+        },
+        {
+          "simplified": "在",
+          "traditional": "在",
+          "pinyin": [
+            "zài"
+          ],
+          "pinyinPlain": [
+            "zai"
+          ],
+          "tones": [
+            4
+          ],
+          "translation": "devant"
+        },
+        {
+          "simplified": "饭店",
+          "traditional": "飯店",
+          "pinyin": [
+            "fàn",
+            "diàn"
+          ],
+          "pinyinPlain": [
+            "fan",
+            "dian"
+          ],
+          "tones": [
+            4,
+            4
+          ],
+          "translation": "restaurant"
+        },
+        {
+          "simplified": "门口",
+          "traditional": "門口",
+          "pinyin": [
+            "mén",
+            "kǒu"
+          ],
+          "pinyinPlain": [
+            "men",
+            "kou"
+          ],
+          "tones": [
+            2,
+            3
+          ],
+          "translation": "entrée"
+        },
+        {
+          "simplified": "遇见",
+          "traditional": "遇見",
+          "pinyin": [
+            "yù",
+            "jiàn"
+          ],
+          "pinyinPlain": [
+            "yu",
+            "jian"
+          ],
+          "tones": [
+            4,
+            4
+          ],
+          "translation": "rencontrer"
+        },
+        {
+          "simplified": "了",
+          "traditional": "了",
+          "pinyin": [
+            "le"
+          ],
+          "pinyinPlain": [
+            "le"
+          ],
+          "tones": [
+            0
+          ],
+          "translation": "particule d’accomplissement"
+        },
+        {
+          "simplified": "朋友",
+          "traditional": "朋友",
+          "pinyin": [
+            "péng",
+            "yǒu"
+          ],
+          "pinyinPlain": [
+            "peng",
+            "you"
+          ],
+          "tones": [
+            2,
+            3
+          ],
+          "translation": "ami"
+        },
+        {
+          "simplified": "大龙",
+          "traditional": "大龍",
+          "pinyin": [
+            "dà",
+            "lóng"
+          ],
+          "pinyinPlain": [
+            "da",
+            "long"
+          ],
+          "tones": [
+            4,
+            2
+          ],
+          "translation": "Dalong"
+        },
+        {
+          "simplified": "。",
+          "traditional": "。",
+          "pinyin": [
+            "。"
+          ],
+          "pinyinPlain": [
+            "。"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "start": 35.712,
+      "end": 42.576
+    },
+    {
+      "translation": "Salut ! Vous avez mangé ?",
+      "words": [
+        {
+          "simplified": "嗨",
+          "traditional": "嗨",
+          "pinyin": [
+            "hāi"
+          ],
+          "pinyinPlain": [
+            "hai"
+          ],
+          "tones": [
+            1
+          ],
+          "translation": "salut"
+        },
+        {
+          "simplified": "！",
+          "traditional": "！",
+          "pinyin": [
+            "！"
+          ],
+          "pinyinPlain": [
+            "！"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        },
+        {
+          "simplified": "你们",
+          "traditional": "你們",
+          "pinyin": [
+            "nǐ",
+            "men"
+          ],
+          "pinyinPlain": [
+            "ni",
+            "men"
+          ],
+          "tones": [
+            3,
+            0
+          ],
+          "translation": "vous"
+        },
+        {
+          "simplified": "吃饭",
+          "traditional": "喫飯",
+          "pinyin": [
+            "chī",
+            "fàn"
+          ],
+          "pinyinPlain": [
+            "chi",
+            "fan"
+          ],
+          "tones": [
+            1,
+            4
+          ],
+          "translation": "manger"
+        },
+        {
+          "simplified": "了",
+          "traditional": "了",
+          "pinyin": [
+            "le"
+          ],
+          "pinyinPlain": [
+            "le"
+          ],
+          "tones": [
+            0
+          ],
+          "translation": "particule d’accomplissement"
+        },
+        {
+          "simplified": "吗",
+          "traditional": "嗎",
+          "pinyin": [
+            "ma"
+          ],
+          "pinyinPlain": [
+            "ma"
+          ],
+          "tones": [
+            0
+          ],
+          "translation": "particule interrogative"
+        },
+        {
+          "simplified": "？",
+          "traditional": "？",
+          "pinyin": [
+            "？"
+          ],
+          "pinyinPlain": [
+            "？"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "大龙",
+      "speakerTranslation": "Dalong",
+      "speakerWord": {
+        "simplified": "大龙",
+        "traditional": "大龍",
+        "pinyin": [
+          "dà",
+          "lóng"
+        ],
+        "pinyinPlain": [
+          "da",
+          "long"
+        ],
+        "tones": [
+          4,
+          2
+        ],
+        "translation": "Dalong"
+      },
+      "start": 42.576,
+      "end": 46.896
+    },
+    {
+      "translation": "Pas encore. Nous allions justement déjeuner.",
+      "words": [
+        {
+          "simplified": "还没",
+          "traditional": "還沒",
+          "pinyin": [
+            "hái",
+            "méi"
+          ],
+          "pinyinPlain": [
+            "hai",
+            "mei"
+          ],
+          "tones": [
+            2,
+            2
+          ],
+          "translation": "pas encore"
+        },
+        {
+          "simplified": "。",
+          "traditional": "。",
+          "pinyin": [
+            "。"
+          ],
+          "pinyinPlain": [
+            "。"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        },
+        {
+          "simplified": "我们",
+          "traditional": "我們",
+          "pinyin": [
+            "wǒ",
+            "men"
+          ],
+          "pinyinPlain": [
+            "wo",
+            "men"
+          ],
+          "tones": [
+            3,
+            0
+          ],
+          "translation": "nous"
+        },
+        {
+          "simplified": "正要",
+          "traditional": "正要",
+          "pinyin": [
+            "zhèng",
+            "yào"
+          ],
+          "pinyinPlain": [
+            "zheng",
+            "yao"
+          ],
+          "tones": [
+            4,
+            4
+          ],
+          "translation": "être sur le point de"
+        },
+        {
+          "simplified": "去",
+          "traditional": "去",
+          "pinyin": [
+            "qù"
+          ],
+          "pinyinPlain": [
+            "qu"
+          ],
+          "tones": [
+            4
+          ],
+          "translation": "aller"
+        },
+        {
+          "simplified": "吃",
+          "traditional": "喫",
+          "pinyin": [
+            "chī"
+          ],
+          "pinyinPlain": [
+            "chi"
+          ],
+          "tones": [
+            1
+          ],
+          "translation": "manger"
+        },
+        {
+          "simplified": "午饭",
+          "traditional": "午飯",
+          "pinyin": [
+            "wǔ",
+            "fàn"
+          ],
+          "pinyinPlain": [
+            "wu",
+            "fan"
+          ],
+          "tones": [
+            3,
+            4
+          ],
+          "translation": "déjeuner"
+        },
+        {
+          "simplified": "。",
+          "traditional": "。",
+          "pinyin": [
+            "。"
+          ],
+          "pinyinPlain": [
+            "。"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "莉莉",
+      "speakerTranslation": "Lili",
+      "speakerWord": {
+        "simplified": "莉莉",
+        "traditional": "莉莉",
+        "pinyin": [
+          "lì",
+          "lì"
+        ],
+        "pinyinPlain": [
+          "li",
+          "li"
+        ],
+        "tones": [
+          4,
+          4
+        ],
+        "translation": "Lili"
+      },
+      "start": 46.896,
+      "end": 52.176
+    },
+    {
+      "translation": "Tu veux venir manger avec nous ?",
+      "words": [
+        {
+          "simplified": "你",
+          "traditional": "你",
+          "pinyin": [
+            "nǐ"
+          ],
+          "pinyinPlain": [
+            "ni"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "tu"
+        },
+        {
+          "simplified": "要不要",
+          "traditional": "要不要",
+          "pinyin": [
+            "yào",
+            "bù",
+            "yào"
+          ],
+          "pinyinPlain": [
+            "yao",
+            "bu",
+            "yao"
+          ],
+          "tones": [
+            4,
+            4,
+            4
+          ],
+          "translation": "vouloir ou non"
+        },
+        {
+          "simplified": "跟",
+          "traditional": "跟",
+          "pinyin": [
+            "gēn"
+          ],
+          "pinyinPlain": [
+            "gen"
+          ],
+          "tones": [
+            1
+          ],
+          "translation": "avec"
+        },
+        {
+          "simplified": "我们",
+          "traditional": "我們",
+          "pinyin": [
+            "wǒ",
+            "men"
+          ],
+          "pinyinPlain": [
+            "wo",
+            "men"
+          ],
+          "tones": [
+            3,
+            0
+          ],
+          "translation": "nous"
+        },
+        {
+          "simplified": "一起",
+          "traditional": "一起",
+          "pinyin": [
+            "yī",
+            "qǐ"
+          ],
+          "pinyinPlain": [
+            "yi",
+            "qi"
+          ],
+          "tones": [
+            1,
+            3
+          ],
+          "translation": "ensemble"
+        },
+        {
+          "simplified": "吃",
+          "traditional": "喫",
+          "pinyin": [
+            "chī"
+          ],
+          "pinyinPlain": [
+            "chi"
+          ],
+          "tones": [
+            1
+          ],
+          "translation": "manger"
+        },
+        {
+          "simplified": "？",
+          "traditional": "？",
+          "pinyin": [
+            "？"
+          ],
+          "pinyinPlain": [
+            "？"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "小明",
+      "speakerTranslation": "Xiaoming",
+      "speakerWord": {
+        "simplified": "小明",
+        "traditional": "小明",
+        "pinyin": [
+          "xiǎo",
+          "míng"
+        ],
+        "pinyinPlain": [
+          "xiao",
+          "ming"
+        ],
+        "tones": [
+          3,
+          2
+        ],
+        "translation": "Xiaoming"
+      },
+      "start": 52.176,
+      "end": 55.824
+    },
+    {
+      "translation": "Avec plaisir !",
+      "words": [
+        {
+          "simplified": "好啊",
+          "traditional": "好啊",
+          "pinyin": [
+            "hǎo",
+            "a"
+          ],
+          "pinyinPlain": [
+            "hao",
+            "a"
+          ],
+          "tones": [
+            3,
+            0
+          ],
+          "translation": "avec plaisir"
+        },
+        {
+          "simplified": "！",
+          "traditional": "！",
+          "pinyin": [
+            "！"
+          ],
+          "pinyinPlain": [
+            "！"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "大龙",
+      "speakerTranslation": "Dalong",
+      "speakerWord": {
+        "simplified": "大龙",
+        "traditional": "大龍",
+        "pinyin": [
+          "dà",
+          "lóng"
+        ],
+        "pinyinPlain": [
+          "da",
+          "long"
+        ],
+        "tones": [
+          4,
+          2
+        ],
+        "translation": "Dalong"
+      },
+      "start": 55.824,
+      "end": 57.696
+    },
+    {
+      "translation": "L’après-midi, ils retrouvent une ancienne camarade de classe.",
+      "words": [
+        {
+          "simplified": "下午",
+          "traditional": "下午",
+          "pinyin": [
+            "xià",
+            "wǔ"
+          ],
+          "pinyinPlain": [
+            "xia",
+            "wu"
+          ],
+          "tones": [
+            4,
+            3
+          ],
+          "translation": "après-midi"
+        },
+        {
+          "simplified": "，",
+          "traditional": "，",
+          "pinyin": [
+            "，"
+          ],
+          "pinyinPlain": [
+            "，"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        },
+        {
+          "simplified": "他们",
+          "traditional": "他們",
+          "pinyin": [
+            "tā",
+            "men"
+          ],
+          "pinyinPlain": [
+            "ta",
+            "men"
+          ],
+          "tones": [
+            1,
+            0
+          ],
+          "translation": "ils"
+        },
+        {
+          "simplified": "又",
+          "traditional": "又",
+          "pinyin": [
+            "yòu"
+          ],
+          "pinyinPlain": [
+            "you"
+          ],
+          "tones": [
+            4
+          ],
+          "translation": "de nouveau"
+        },
+        {
+          "simplified": "遇见",
+          "traditional": "遇見",
+          "pinyin": [
+            "yù",
+            "jiàn"
+          ],
+          "pinyinPlain": [
+            "yu",
+            "jian"
+          ],
+          "tones": [
+            4,
+            4
+          ],
+          "translation": "rencontrer"
+        },
+        {
+          "simplified": "了",
+          "traditional": "了",
+          "pinyin": [
+            "le"
+          ],
+          "pinyinPlain": [
+            "le"
+          ],
+          "tones": [
+            0
+          ],
+          "translation": "particule d’accomplissement"
+        },
+        {
+          "simplified": "一位",
+          "traditional": "一位",
+          "pinyin": [
+            "yī",
+            "wèi"
+          ],
+          "pinyinPlain": [
+            "yi",
+            "wei"
+          ],
+          "tones": [
+            1,
+            4
+          ],
+          "translation": "une"
+        },
+        {
+          "simplified": "老同学",
+          "traditional": "老同學",
+          "pinyin": [
+            "lǎo",
+            "tóng",
+            "xué"
+          ],
+          "pinyinPlain": [
+            "lao",
+            "tong",
+            "xue"
+          ],
+          "tones": [
+            3,
+            2,
+            2
+          ],
+          "translation": "ancienne camarade de classe"
+        },
+        {
+          "simplified": "。",
+          "traditional": "。",
+          "pinyin": [
+            "。"
+          ],
+          "pinyinPlain": [
+            "。"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "start": 57.696,
+      "end": 63.312
+    },
+    {
+      "translation": "Bonjour tout le monde !",
+      "words": [
+        {
+          "simplified": "大家",
+          "traditional": "大家",
+          "pinyin": [
+            "dà",
+            "jiā"
+          ],
+          "pinyinPlain": [
+            "da",
+            "jia"
+          ],
+          "tones": [
+            4,
+            1
+          ],
+          "translation": "tout le monde"
+        },
+        {
+          "simplified": "下午好",
+          "traditional": "下午好",
+          "pinyin": [
+            "xià",
+            "wǔ",
+            "hǎo"
+          ],
+          "pinyinPlain": [
+            "xia",
+            "wu",
+            "hao"
+          ],
+          "tones": [
+            4,
+            3,
+            3
+          ],
+          "translation": "bonjour"
+        },
+        {
+          "simplified": "！",
+          "traditional": "！",
+          "pinyin": [
+            "！"
+          ],
+          "pinyinPlain": [
+            "！"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "王芳",
+      "speakerTranslation": "Wang Fang",
+      "speakerWord": {
+        "simplified": "王芳",
+        "traditional": "王芳",
+        "pinyin": [
+          "wáng",
+          "fāng"
+        ],
+        "pinyinPlain": [
+          "wang",
+          "fang"
+        ],
+        "tones": [
+          2,
+          1
+        ],
+        "translation": "Wang Fang"
+      },
+      "start": 63.312,
+      "end": 66.096
+    },
+    {
+      "translation": "Bonjour ! Quelle coïncidence de te rencontrer ici !",
+      "words": [
+        {
+          "simplified": "你好",
+          "traditional": "你好",
+          "pinyin": [
+            "nǐ",
+            "hǎo"
+          ],
+          "pinyinPlain": [
+            "ni",
+            "hao"
+          ],
+          "tones": [
+            3,
+            3
+          ],
+          "translation": "bonjour"
+        },
+        {
+          "simplified": "！",
+          "traditional": "！",
+          "pinyin": [
+            "！"
+          ],
+          "pinyinPlain": [
+            "！"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        },
+        {
+          "simplified": "真巧",
+          "traditional": "真巧",
+          "pinyin": [
+            "zhēn",
+            "qiǎo"
+          ],
+          "pinyinPlain": [
+            "zhen",
+            "qiao"
+          ],
+          "tones": [
+            1,
+            3
+          ],
+          "translation": "quelle coïncidence"
+        },
+        {
+          "simplified": "，",
+          "traditional": "，",
+          "pinyin": [
+            "，"
+          ],
+          "pinyinPlain": [
+            "，"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        },
+        {
+          "simplified": "在",
+          "traditional": "在",
+          "pinyin": [
+            "zài"
+          ],
+          "pinyinPlain": [
+            "zai"
+          ],
+          "tones": [
+            4
+          ],
+          "translation": "à"
+        },
+        {
+          "simplified": "这里",
+          "traditional": "這裏",
+          "pinyin": [
+            "zhè",
+            "lǐ"
+          ],
+          "pinyinPlain": [
+            "zhe",
+            "li"
+          ],
+          "tones": [
+            4,
+            3
+          ],
+          "translation": "ici"
+        },
+        {
+          "simplified": "遇到",
+          "traditional": "遇到",
+          "pinyin": [
+            "yù",
+            "dào"
+          ],
+          "pinyinPlain": [
+            "yu",
+            "dao"
+          ],
+          "tones": [
+            4,
+            4
+          ],
+          "translation": "rencontrer"
+        },
+        {
+          "simplified": "你",
+          "traditional": "你",
+          "pinyin": [
+            "nǐ"
+          ],
+          "pinyinPlain": [
+            "ni"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "toi"
+        },
+        {
+          "simplified": "！",
+          "traditional": "！",
+          "pinyin": [
+            "！"
+          ],
+          "pinyinPlain": [
+            "！"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "小明",
+      "speakerTranslation": "Xiaoming",
+      "speakerWord": {
+        "simplified": "小明",
+        "traditional": "小明",
+        "pinyin": [
+          "xiǎo",
+          "míng"
+        ],
+        "pinyinPlain": [
+          "xiao",
+          "ming"
+        ],
+        "tones": [
+          3,
+          2
+        ],
+        "translation": "Xiaoming"
+      },
+      "start": 66.096,
+      "end": 72.0
+    },
+    {
+      "translation": "Oui ! Comment va ta famille ?",
+      "words": [
+        {
+          "simplified": "是啊",
+          "traditional": "是啊",
+          "pinyin": [
+            "shì",
+            "a"
+          ],
+          "pinyinPlain": [
+            "shi",
+            "a"
+          ],
+          "tones": [
+            4,
+            0
+          ],
+          "translation": "oui"
+        },
+        {
+          "simplified": "！",
+          "traditional": "！",
+          "pinyin": [
+            "！"
+          ],
+          "pinyinPlain": [
+            "！"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        },
+        {
+          "simplified": "你",
+          "traditional": "你",
+          "pinyin": [
+            "nǐ"
+          ],
+          "pinyinPlain": [
+            "ni"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "ta"
+        },
+        {
+          "simplified": "家人",
+          "traditional": "家人",
+          "pinyin": [
+            "jiā",
+            "rén"
+          ],
+          "pinyinPlain": [
+            "jia",
+            "ren"
+          ],
+          "tones": [
+            1,
+            2
+          ],
+          "translation": "famille"
+        },
+        {
+          "simplified": "都",
+          "traditional": "都",
+          "pinyin": [
+            "dōu"
+          ],
+          "pinyinPlain": [
+            "dou"
+          ],
+          "tones": [
+            1
+          ],
+          "translation": "tous"
+        },
+        {
+          "simplified": "好",
+          "traditional": "好",
+          "pinyin": [
+            "hǎo"
+          ],
+          "pinyinPlain": [
+            "hao"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "aller bien"
+        },
+        {
+          "simplified": "吗",
+          "traditional": "嗎",
+          "pinyin": [
+            "ma"
+          ],
+          "pinyinPlain": [
+            "ma"
+          ],
+          "tones": [
+            0
+          ],
+          "translation": "particule interrogative"
+        },
+        {
+          "simplified": "？",
+          "traditional": "？",
+          "pinyin": [
+            "？"
+          ],
+          "pinyinPlain": [
+            "？"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "王芳",
+      "speakerTranslation": "Wang Fang",
+      "speakerWord": {
+        "simplified": "王芳",
+        "traditional": "王芳",
+        "pinyin": [
+          "wáng",
+          "fāng"
+        ],
+        "pinyinPlain": [
+          "wang",
+          "fang"
+        ],
+        "tones": [
+          2,
+          1
+        ],
+        "translation": "Wang Fang"
+      },
+      "start": 72.0,
+      "end": 76.656
+    },
+    {
+      "translation": "Tout le monde va bien. Merci de demander.",
+      "words": [
+        {
+          "simplified": "大家",
+          "traditional": "大家",
+          "pinyin": [
+            "dà",
+            "jiā"
+          ],
+          "pinyinPlain": [
+            "da",
+            "jia"
+          ],
+          "tones": [
+            4,
+            1
+          ],
+          "translation": "tout le monde"
+        },
+        {
+          "simplified": "都",
+          "traditional": "都",
+          "pinyin": [
+            "dōu"
+          ],
+          "pinyinPlain": [
+            "dou"
+          ],
+          "tones": [
+            1
+          ],
+          "translation": "tous"
+        },
+        {
+          "simplified": "很",
+          "traditional": "很",
+          "pinyin": [
+            "hěn"
+          ],
+          "pinyinPlain": [
+            "hen"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "très"
+        },
+        {
+          "simplified": "好",
+          "traditional": "好",
+          "pinyin": [
+            "hǎo"
+          ],
+          "pinyinPlain": [
+            "hao"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "bien"
+        },
+        {
+          "simplified": "，",
+          "traditional": "，",
+          "pinyin": [
+            "，"
+          ],
+          "pinyinPlain": [
+            "，"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        },
+        {
+          "simplified": "谢谢",
+          "traditional": "謝謝",
+          "pinyin": [
+            "xiè",
+            "xiè"
+          ],
+          "pinyinPlain": [
+            "xie",
+            "xie"
+          ],
+          "tones": [
+            4,
+            4
+          ],
+          "translation": "merci"
+        },
+        {
+          "simplified": "关心",
+          "traditional": "關心",
+          "pinyin": [
+            "guān",
+            "xīn"
+          ],
+          "pinyinPlain": [
+            "guan",
+            "xin"
+          ],
+          "tones": [
+            1,
+            1
+          ],
+          "translation": "de demander des nouvelles"
+        },
+        {
+          "simplified": "。",
+          "traditional": "。",
+          "pinyin": [
+            "。"
+          ],
+          "pinyinPlain": [
+            "。"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "小明",
+      "speakerTranslation": "Xiaoming",
+      "speakerWord": {
+        "simplified": "小明",
+        "traditional": "小明",
+        "pinyin": [
+          "xiǎo",
+          "míng"
+        ],
+        "pinyinPlain": [
+          "xiao",
+          "ming"
+        ],
+        "tones": [
+          3,
+          2
+        ],
+        "translation": "Xiaoming"
+      },
+      "start": 76.656,
+      "end": 81.264
+    },
+    {
+      "translation": "Le soir, chacun se prépare à rentrer chez soi.",
+      "words": [
+        {
+          "simplified": "晚上",
+          "traditional": "晚上",
+          "pinyin": [
+            "wǎn",
+            "shàng"
+          ],
+          "pinyinPlain": [
+            "wan",
+            "shang"
+          ],
+          "tones": [
+            3,
+            4
+          ],
+          "translation": "soir"
+        },
+        {
+          "simplified": "，",
+          "traditional": "，",
+          "pinyin": [
+            "，"
+          ],
+          "pinyinPlain": [
+            "，"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        },
+        {
+          "simplified": "大家",
+          "traditional": "大家",
+          "pinyin": [
+            "dà",
+            "jiā"
+          ],
+          "pinyinPlain": [
+            "da",
+            "jia"
+          ],
+          "tones": [
+            4,
+            1
+          ],
+          "translation": "tout le monde"
+        },
+        {
+          "simplified": "准备",
+          "traditional": "準備",
+          "pinyin": [
+            "zhǔn",
+            "bèi"
+          ],
+          "pinyinPlain": [
+            "zhun",
+            "bei"
+          ],
+          "tones": [
+            3,
+            4
+          ],
+          "translation": "se préparer à"
+        },
+        {
+          "simplified": "回家",
+          "traditional": "回家",
+          "pinyin": [
+            "huí",
+            "jiā"
+          ],
+          "pinyinPlain": [
+            "hui",
+            "jia"
+          ],
+          "tones": [
+            2,
+            1
+          ],
+          "translation": "rentrer chez soi"
+        },
+        {
+          "simplified": "。",
+          "traditional": "。",
+          "pinyin": [
+            "。"
+          ],
+          "pinyinPlain": [
+            "。"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "start": 81.264,
+      "end": 85.464
+    },
+    {
+      "translation": "Il se fait tard. Je dois y aller.",
+      "words": [
+        {
+          "simplified": "时间",
+          "traditional": "時間",
+          "pinyin": [
+            "shí",
+            "jiān"
+          ],
+          "pinyinPlain": [
+            "shi",
+            "jian"
+          ],
+          "tones": [
+            2,
+            1
+          ],
+          "translation": "heure"
+        },
+        {
+          "simplified": "不早",
+          "traditional": "不早",
+          "pinyin": [
+            "bù",
+            "zǎo"
+          ],
+          "pinyinPlain": [
+            "bu",
+            "zao"
+          ],
+          "tones": [
+            4,
+            3
+          ],
+          "translation": "tard"
+        },
+        {
+          "simplified": "了",
+          "traditional": "了",
+          "pinyin": [
+            "le"
+          ],
+          "pinyinPlain": [
+            "le"
+          ],
+          "tones": [
+            0
+          ],
+          "translation": "particule de changement"
+        },
+        {
+          "simplified": "，",
+          "traditional": "，",
+          "pinyin": [
+            "，"
+          ],
+          "pinyinPlain": [
+            "，"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        },
+        {
+          "simplified": "我",
+          "traditional": "我",
+          "pinyin": [
+            "wǒ"
+          ],
+          "pinyinPlain": [
+            "wo"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "je"
+        },
+        {
+          "simplified": "该",
+          "traditional": "該",
+          "pinyin": [
+            "gāi"
+          ],
+          "pinyinPlain": [
+            "gai"
+          ],
+          "tones": [
+            1
+          ],
+          "translation": "devoir"
+        },
+        {
+          "simplified": "走",
+          "traditional": "走",
+          "pinyin": [
+            "zǒu"
+          ],
+          "pinyinPlain": [
+            "zou"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "partir"
+        },
+        {
+          "simplified": "了",
+          "traditional": "了",
+          "pinyin": [
+            "le"
+          ],
+          "pinyinPlain": [
+            "le"
+          ],
+          "tones": [
+            0
+          ],
+          "translation": "particule de changement"
+        },
+        {
+          "simplified": "。",
+          "traditional": "。",
+          "pinyin": [
+            "。"
+          ],
+          "pinyinPlain": [
+            "。"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "莉莉",
+      "speakerTranslation": "Lili",
+      "speakerWord": {
+        "simplified": "莉莉",
+        "traditional": "莉莉",
+        "pinyin": [
+          "lì",
+          "lì"
+        ],
+        "pinyinPlain": [
+          "li",
+          "li"
+        ],
+        "tones": [
+          4,
+          4
+        ],
+        "translation": "Lili"
+      },
+      "start": 85.464,
+      "end": 89.952
+    },
+    {
+      "translation": "D’accord. Au revoir !",
+      "words": [
+        {
+          "simplified": "好",
+          "traditional": "好",
+          "pinyin": [
+            "hǎo"
+          ],
+          "pinyinPlain": [
+            "hao"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "d’accord"
+        },
+        {
+          "simplified": "，",
+          "traditional": "，",
+          "pinyin": [
+            "，"
+          ],
+          "pinyinPlain": [
+            "，"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        },
+        {
+          "simplified": "再见",
+          "traditional": "再見",
+          "pinyin": [
+            "zài",
+            "jiàn"
+          ],
+          "pinyinPlain": [
+            "zai",
+            "jian"
+          ],
+          "tones": [
+            4,
+            4
+          ],
+          "translation": "au revoir"
+        },
+        {
+          "simplified": "！",
+          "traditional": "！",
+          "pinyin": [
+            "！"
+          ],
+          "pinyinPlain": [
+            "！"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "大龙",
+      "speakerTranslation": "Dalong",
+      "speakerWord": {
+        "simplified": "大龙",
+        "traditional": "大龍",
+        "pinyin": [
+          "dà",
+          "lóng"
+        ],
+        "pinyinPlain": [
+          "da",
+          "long"
+        ],
+        "tones": [
+          4,
+          2
+        ],
+        "translation": "Dalong"
+      },
+      "start": 89.952,
+      "end": 92.832
+    },
+    {
+      "translation": "À la prochaine !",
+      "words": [
+        {
+          "simplified": "下次",
+          "traditional": "下次",
+          "pinyin": [
+            "xià",
+            "cì"
+          ],
+          "pinyinPlain": [
+            "xia",
+            "ci"
+          ],
+          "tones": [
+            4,
+            4
+          ],
+          "translation": "prochaine fois"
+        },
+        {
+          "simplified": "见",
+          "traditional": "見",
+          "pinyin": [
+            "jiàn"
+          ],
+          "pinyinPlain": [
+            "jian"
+          ],
+          "tones": [
+            4
+          ],
+          "translation": "se voir"
+        },
+        {
+          "simplified": "！",
+          "traditional": "！",
+          "pinyin": [
+            "！"
+          ],
+          "pinyinPlain": [
+            "！"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "王芳",
+      "speakerTranslation": "Wang Fang",
+      "speakerWord": {
+        "simplified": "王芳",
+        "traditional": "王芳",
+        "pinyin": [
+          "wáng",
+          "fāng"
+        ],
+        "pinyinPlain": [
+          "wang",
+          "fang"
+        ],
+        "tones": [
+          2,
+          1
+        ],
+        "translation": "Wang Fang"
+      },
+      "start": 92.832,
+      "end": 95.256
+    },
+    {
+      "translation": "À demain !",
+      "words": [
+        {
+          "simplified": "明天",
+          "traditional": "明天",
+          "pinyin": [
+            "míng",
+            "tiān"
+          ],
+          "pinyinPlain": [
+            "ming",
+            "tian"
+          ],
+          "tones": [
+            2,
+            1
+          ],
+          "translation": "demain"
+        },
+        {
+          "simplified": "见",
+          "traditional": "見",
+          "pinyin": [
+            "jiàn"
+          ],
+          "pinyinPlain": [
+            "jian"
+          ],
+          "tones": [
+            4
+          ],
+          "translation": "se voir"
+        },
+        {
+          "simplified": "！",
+          "traditional": "！",
+          "pinyin": [
+            "！"
+          ],
+          "pinyinPlain": [
+            "！"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "小明",
+      "speakerTranslation": "Xiaoming",
+      "speakerWord": {
+        "simplified": "小明",
+        "traditional": "小明",
+        "pinyin": [
+          "xiǎo",
+          "míng"
+        ],
+        "pinyinPlain": [
+          "xiao",
+          "ming"
+        ],
+        "tones": [
+          3,
+          2
+        ],
+        "translation": "Xiaoming"
+      },
+      "start": 95.256,
+      "end": 97.584
+    },
+    {
+      "translation": "Bonne soirée ! Prenez soin de vous sur le chemin du retour.",
+      "words": [
+        {
+          "simplified": "晚上好",
+          "traditional": "晚上好",
+          "pinyin": [
+            "wǎn",
+            "shàng",
+            "hǎo"
+          ],
+          "pinyinPlain": [
+            "wan",
+            "shang",
+            "hao"
+          ],
+          "tones": [
+            3,
+            4,
+            3
+          ],
+          "translation": "bonne soirée"
+        },
+        {
+          "simplified": "！",
+          "traditional": "！",
+          "pinyin": [
+            "！"
+          ],
+          "pinyinPlain": [
+            "！"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        },
+        {
+          "simplified": "回去",
+          "traditional": "回去",
+          "pinyin": [
+            "huí",
+            "qù"
+          ],
+          "pinyinPlain": [
+            "hui",
+            "qu"
+          ],
+          "tones": [
+            2,
+            4
+          ],
+          "translation": "rentrer"
+        },
+        {
+          "simplified": "的",
+          "traditional": "的",
+          "pinyin": [
+            "de"
+          ],
+          "pinyinPlain": [
+            "de"
+          ],
+          "tones": [
+            0
+          ],
+          "translation": "de"
+        },
+        {
+          "simplified": "路上",
+          "traditional": "路上",
+          "pinyin": [
+            "lù",
+            "shàng"
+          ],
+          "pinyinPlain": [
+            "lu",
+            "shang"
+          ],
+          "tones": [
+            4,
+            4
+          ],
+          "translation": "chemin"
+        },
+        {
+          "simplified": "注意安全",
+          "traditional": "注意安全",
+          "pinyin": [
+            "zhù",
+            "yì",
+            "ān",
+            "quán"
+          ],
+          "pinyinPlain": [
+            "zhu",
+            "yi",
+            "an",
+            "quan"
+          ],
+          "tones": [
+            4,
+            4,
+            1,
+            2
+          ],
+          "translation": "faites attention à vous"
+        },
+        {
+          "simplified": "！",
+          "traditional": "！",
+          "pinyin": [
+            "！"
+          ],
+          "pinyinPlain": [
+            "！"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "莉莉",
+      "speakerTranslation": "Lili",
+      "speakerWord": {
+        "simplified": "莉莉",
+        "traditional": "莉莉",
+        "pinyin": [
+          "lì",
+          "lì"
+        ],
+        "pinyinPlain": [
+          "li",
+          "li"
+        ],
+        "tones": [
+          4,
+          4
+        ],
+        "translation": "Lili"
+      },
+      "start": 97.584,
+      "end": 103.704
+    },
+    {
+      "translation": "Merci, toi aussi !",
+      "words": [
+        {
+          "simplified": "谢谢",
+          "traditional": "謝謝",
+          "pinyin": [
+            "xiè",
+            "xiè"
+          ],
+          "pinyinPlain": [
+            "xie",
+            "xie"
+          ],
+          "tones": [
+            4,
+            4
+          ],
+          "translation": "merci"
+        },
+        {
+          "simplified": "，",
+          "traditional": "，",
+          "pinyin": [
+            "，"
+          ],
+          "pinyinPlain": [
+            "，"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        },
+        {
+          "simplified": "你",
+          "traditional": "你",
+          "pinyin": [
+            "nǐ"
+          ],
+          "pinyinPlain": [
+            "ni"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "toi"
+        },
+        {
+          "simplified": "也",
+          "traditional": "也",
+          "pinyin": [
+            "yě"
+          ],
+          "pinyinPlain": [
+            "ye"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "aussi"
+        },
+        {
+          "simplified": "一样",
+          "traditional": "一樣",
+          "pinyin": [
+            "yī",
+            "yàng"
+          ],
+          "pinyinPlain": [
+            "yi",
+            "yang"
+          ],
+          "tones": [
+            1,
+            4
+          ],
+          "translation": "pareil"
+        },
+        {
+          "simplified": "！",
+          "traditional": "！",
+          "pinyin": [
+            "！"
+          ],
+          "pinyinPlain": [
+            "！"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "大龙",
+      "speakerTranslation": "Dalong",
+      "speakerWord": {
+        "simplified": "大龙",
+        "traditional": "大龍",
+        "pinyin": [
+          "dà",
+          "lóng"
+        ],
+        "pinyinPlain": [
+          "da",
+          "long"
+        ],
+        "tones": [
+          4,
+          2
+        ],
+        "translation": "Dalong"
+      },
+      "start": 103.704,
+      "end": 107.112
+    }
+  ]
+}

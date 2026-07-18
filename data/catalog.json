@@ -40,7 +40,16 @@
     "titleTranslation": "Commander au restaurant",
     "level": "HSK 1",
     "serie": "nourriture",
-    "duration": 47.688,
+    "duration": 57.072,
     "file": "texts/zai-fan-dian-dian-cai.json"
+  },
+  {
+    "id": "peng-you-zhi-jian-de-wen-hou",
+    "title": "朋友之间的问候",
+    "titleTranslation": "Les salutations entre amis",
+    "level": "HSK 1",
+    "serie": "salutations",
+    "duration": 107.112,
+    "file": "texts/peng-you-zhi-jian-de-wen-hou.json"
   }
 ]
