@@ -1,0 +1,7 @@
+# Le dépôt publié (iannisjap/textes-chinois) est la version statique en
+# lecture seule du site : l'éditeur et les outils locaux n'y figurent pas.
+editeur.html
+js/editor.js
+tools/
+.claude/
+.DS_Store

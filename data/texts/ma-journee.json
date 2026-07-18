@@ -1,0 +1,1174 @@
+{
+  "id": "ma-journee",
+  "title": "我的一天",
+  "titleTranslation": "Ma journée",
+  "level": "HSK 2-3",
+  "audio": "audio/ma-journee.mp3",
+  "duration": 45.888,
+  "sentences": [
+    {
+      "translation": "Ma journée",
+      "words": [
+        {
+          "simplified": "我",
+          "traditional": "我",
+          "pinyin": [
+            "wǒ"
+          ],
+          "pinyinPlain": [
+            "wo"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "je, moi (ici : mon, dans « 我的 »)"
+        },
+        {
+          "simplified": "的",
+          "traditional": "的",
+          "pinyin": [
+            "de"
+          ],
+          "pinyinPlain": [
+            "de"
+          ],
+          "tones": [
+            0
+          ],
+          "translation": "particule possessive (« de »)"
+        },
+        {
+          "simplified": "一天",
+          "traditional": "一天",
+          "pinyin": [
+            "yī",
+            "tiān"
+          ],
+          "pinyinPlain": [
+            "yi",
+            "tian"
+          ],
+          "tones": [
+            1,
+            1
+          ],
+          "translation": "une journée, un jour"
+        }
+      ],
+      "start": 0.0,
+      "end": 2.448
+    },
+    {
+      "translation": "Je me lève à sept heures tous les jours.",
+      "words": [
+        {
+          "simplified": "我",
+          "traditional": "我",
+          "pinyin": [
+            "wǒ"
+          ],
+          "pinyinPlain": [
+            "wo"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "je, moi"
+        },
+        {
+          "simplified": "每天",
+          "traditional": "每天",
+          "pinyin": [
+            "měi",
+            "tiān"
+          ],
+          "pinyinPlain": [
+            "mei",
+            "tian"
+          ],
+          "tones": [
+            3,
+            1
+          ],
+          "translation": "chaque jour, tous les jours"
+        },
+        {
+          "simplified": "七点",
+          "traditional": "七點",
+          "pinyin": [
+            "qī",
+            "diǎn"
+          ],
+          "pinyinPlain": [
+            "qi",
+            "dian"
+          ],
+          "tones": [
+            1,
+            3
+          ],
+          "translation": "sept heures"
+        },
+        {
+          "simplified": "起床",
+          "traditional": "起牀",
+          "pinyin": [
+            "qǐ",
+            "chuáng"
+          ],
+          "pinyinPlain": [
+            "qi",
+            "chuang"
+          ],
+          "tones": [
+            3,
+            2
+          ],
+          "translation": "se lever (du lit)"
+        },
+        {
+          "simplified": "。",
+          "traditional": "。",
+          "pinyin": [
+            "。"
+          ],
+          "pinyinPlain": [
+            "。"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "start": 2.448,
+      "end": 6.0
+    },
+    {
+      "translation": "Après m'être levé, je me brosse d'abord les dents, puis je me lave le visage.",
+      "words": [
+        {
+          "simplified": "起床",
+          "traditional": "起牀",
+          "pinyin": [
+            "qǐ",
+            "chuáng"
+          ],
+          "pinyinPlain": [
+            "qi",
+            "chuang"
+          ],
+          "tones": [
+            3,
+            2
+          ],
+          "translation": "se lever (du lit)"
+        },
+        {
+          "simplified": "以后",
+          "traditional": "以後",
+          "pinyin": [
+            "yǐ",
+            "hòu"
+          ],
+          "pinyinPlain": [
+            "yi",
+            "hou"
+          ],
+          "tones": [
+            3,
+            4
+          ],
+          "translation": "après"
+        },
+        {
+          "simplified": "，",
+          "traditional": "，",
+          "pinyin": [
+            "，"
+          ],
+          "pinyinPlain": [
+            "，"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        },
+        {
+          "simplified": "我",
+          "traditional": "我",
+          "pinyin": [
+            "wǒ"
+          ],
+          "pinyinPlain": [
+            "wo"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "je, moi"
+        },
+        {
+          "simplified": "先",
+          "traditional": "先",
+          "pinyin": [
+            "xiān"
+          ],
+          "pinyinPlain": [
+            "xian"
+          ],
+          "tones": [
+            1
+          ],
+          "translation": "d'abord"
+        },
+        {
+          "simplified": "刷牙",
+          "traditional": "刷牙",
+          "pinyin": [
+            "shuā",
+            "yá"
+          ],
+          "pinyinPlain": [
+            "shua",
+            "ya"
+          ],
+          "tones": [
+            1,
+            2
+          ],
+          "translation": "se brosser les dents"
+        },
+        {
+          "simplified": "，",
+          "traditional": "，",
+          "pinyin": [
+            "，"
+          ],
+          "pinyinPlain": [
+            "，"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        },
+        {
+          "simplified": "然后",
+          "traditional": "然後",
+          "pinyin": [
+            "rán",
+            "hòu"
+          ],
+          "pinyinPlain": [
+            "ran",
+            "hou"
+          ],
+          "tones": [
+            2,
+            4
+          ],
+          "translation": "ensuite, puis"
+        },
+        {
+          "simplified": "洗脸",
+          "traditional": "洗臉",
+          "pinyin": [
+            "xǐ",
+            "liǎn"
+          ],
+          "pinyinPlain": [
+            "xi",
+            "lian"
+          ],
+          "tones": [
+            3,
+            3
+          ],
+          "translation": "se laver le visage"
+        },
+        {
+          "simplified": "。",
+          "traditional": "。",
+          "pinyin": [
+            "。"
+          ],
+          "pinyinPlain": [
+            "。"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "start": 6.0,
+      "end": 12.024
+    },
+    {
+      "translation": "Je prends le petit-déjeuner à la maison, puis je vais à l'école à vélo.",
+      "words": [
+        {
+          "simplified": "我",
+          "traditional": "我",
+          "pinyin": [
+            "wǒ"
+          ],
+          "pinyinPlain": [
+            "wo"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "je, moi"
+        },
+        {
+          "simplified": "在家",
+          "traditional": "在家",
+          "pinyin": [
+            "zài",
+            "jiā"
+          ],
+          "pinyinPlain": [
+            "zai",
+            "jia"
+          ],
+          "tones": [
+            4,
+            1
+          ],
+          "translation": "à la maison"
+        },
+        {
+          "simplified": "吃",
+          "traditional": "喫",
+          "pinyin": [
+            "chī"
+          ],
+          "pinyinPlain": [
+            "chi"
+          ],
+          "tones": [
+            1
+          ],
+          "translation": "manger"
+        },
+        {
+          "simplified": "早饭",
+          "traditional": "早飯",
+          "pinyin": [
+            "zǎo",
+            "fàn"
+          ],
+          "pinyinPlain": [
+            "zao",
+            "fan"
+          ],
+          "tones": [
+            3,
+            4
+          ],
+          "translation": "petit-déjeuner"
+        },
+        {
+          "simplified": "，",
+          "traditional": "，",
+          "pinyin": [
+            "，"
+          ],
+          "pinyinPlain": [
+            "，"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        },
+        {
+          "simplified": "然后",
+          "traditional": "然後",
+          "pinyin": [
+            "rán",
+            "hòu"
+          ],
+          "pinyinPlain": [
+            "ran",
+            "hou"
+          ],
+          "tones": [
+            2,
+            4
+          ],
+          "translation": "ensuite, puis"
+        },
+        {
+          "simplified": "骑自行车",
+          "traditional": "騎自行車",
+          "pinyin": [
+            "qí",
+            "zì",
+            "xíng",
+            "chē"
+          ],
+          "pinyinPlain": [
+            "qi",
+            "zi",
+            "xing",
+            "che"
+          ],
+          "tones": [
+            2,
+            4,
+            2,
+            1
+          ],
+          "translation": "aller à vélo (litt. monter à vélo)"
+        },
+        {
+          "simplified": "去",
+          "traditional": "去",
+          "pinyin": [
+            "qù"
+          ],
+          "pinyinPlain": [
+            "qu"
+          ],
+          "tones": [
+            4
+          ],
+          "translation": "aller à"
+        },
+        {
+          "simplified": "学校",
+          "traditional": "學校",
+          "pinyin": [
+            "xué",
+            "xiào"
+          ],
+          "pinyinPlain": [
+            "xue",
+            "xiao"
+          ],
+          "tones": [
+            2,
+            4
+          ],
+          "translation": "école"
+        },
+        {
+          "simplified": "。",
+          "traditional": "。",
+          "pinyin": [
+            "。"
+          ],
+          "pinyinPlain": [
+            "。"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "start": 12.024,
+      "end": 18.6
+    },
+    {
+      "translation": "L'école commence les cours à huit heures et demie.",
+      "words": [
+        {
+          "simplified": "学校",
+          "traditional": "學校",
+          "pinyin": [
+            "xué",
+            "xiào"
+          ],
+          "pinyinPlain": [
+            "xue",
+            "xiao"
+          ],
+          "tones": [
+            2,
+            4
+          ],
+          "translation": "école"
+        },
+        {
+          "simplified": "八点半",
+          "traditional": "八點半",
+          "pinyin": [
+            "bā",
+            "diǎn",
+            "bàn"
+          ],
+          "pinyinPlain": [
+            "ba",
+            "dian",
+            "ban"
+          ],
+          "tones": [
+            1,
+            3,
+            4
+          ],
+          "translation": "huit heures et demie"
+        },
+        {
+          "simplified": "开始",
+          "traditional": "開始",
+          "pinyin": [
+            "kāi",
+            "shǐ"
+          ],
+          "pinyinPlain": [
+            "kai",
+            "shi"
+          ],
+          "tones": [
+            1,
+            3
+          ],
+          "translation": "commencer"
+        },
+        {
+          "simplified": "上课",
+          "traditional": "上課",
+          "pinyin": [
+            "shàng",
+            "kè"
+          ],
+          "pinyinPlain": [
+            "shang",
+            "ke"
+          ],
+          "tones": [
+            4,
+            4
+          ],
+          "translation": "avoir cours, commencer les cours"
+        },
+        {
+          "simplified": "。",
+          "traditional": "。",
+          "pinyin": [
+            "。"
+          ],
+          "pinyinPlain": [
+            "。"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "start": 18.6,
+      "end": 22.968
+    },
+    {
+      "translation": "À midi, je déjeune à la cantine avec mes camarades de classe.",
+      "words": [
+        {
+          "simplified": "中午",
+          "traditional": "中午",
+          "pinyin": [
+            "zhōng",
+            "wǔ"
+          ],
+          "pinyinPlain": [
+            "zhong",
+            "wu"
+          ],
+          "tones": [
+            1,
+            3
+          ],
+          "translation": "midi"
+        },
+        {
+          "simplified": "，",
+          "traditional": "，",
+          "pinyin": [
+            "，"
+          ],
+          "pinyinPlain": [
+            "，"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        },
+        {
+          "simplified": "我",
+          "traditional": "我",
+          "pinyin": [
+            "wǒ"
+          ],
+          "pinyinPlain": [
+            "wo"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "je, moi"
+        },
+        {
+          "simplified": "和",
+          "traditional": "和",
+          "pinyin": [
+            "hé"
+          ],
+          "pinyinPlain": [
+            "he"
+          ],
+          "tones": [
+            2
+          ],
+          "translation": "et, avec"
+        },
+        {
+          "simplified": "同学们",
+          "traditional": "同學們",
+          "pinyin": [
+            "tóng",
+            "xué",
+            "men"
+          ],
+          "pinyinPlain": [
+            "tong",
+            "xue",
+            "men"
+          ],
+          "tones": [
+            2,
+            2,
+            0
+          ],
+          "translation": "camarades de classe"
+        },
+        {
+          "simplified": "一起",
+          "traditional": "一起",
+          "pinyin": [
+            "yī",
+            "qǐ"
+          ],
+          "pinyinPlain": [
+            "yi",
+            "qi"
+          ],
+          "tones": [
+            1,
+            3
+          ],
+          "translation": "ensemble"
+        },
+        {
+          "simplified": "在",
+          "traditional": "在",
+          "pinyin": [
+            "zài"
+          ],
+          "pinyinPlain": [
+            "zai"
+          ],
+          "tones": [
+            4
+          ],
+          "translation": "à, dans (localisation)"
+        },
+        {
+          "simplified": "食堂",
+          "traditional": "食堂",
+          "pinyin": [
+            "shí",
+            "táng"
+          ],
+          "pinyinPlain": [
+            "shi",
+            "tang"
+          ],
+          "tones": [
+            2,
+            2
+          ],
+          "translation": "cantine"
+        },
+        {
+          "simplified": "吃",
+          "traditional": "喫",
+          "pinyin": [
+            "chī"
+          ],
+          "pinyinPlain": [
+            "chi"
+          ],
+          "tones": [
+            1
+          ],
+          "translation": "manger"
+        },
+        {
+          "simplified": "午饭",
+          "traditional": "午飯",
+          "pinyin": [
+            "wǔ",
+            "fàn"
+          ],
+          "pinyinPlain": [
+            "wu",
+            "fan"
+          ],
+          "tones": [
+            3,
+            4
+          ],
+          "translation": "déjeuner"
+        },
+        {
+          "simplified": "。",
+          "traditional": "。",
+          "pinyin": [
+            "。"
+          ],
+          "pinyinPlain": [
+            "。"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "start": 22.968,
+      "end": 29.616
+    },
+    {
+      "translation": "L'après-midi, nous étudions le chinois et les mathématiques.",
+      "words": [
+        {
+          "simplified": "下午",
+          "traditional": "下午",
+          "pinyin": [
+            "xià",
+            "wǔ"
+          ],
+          "pinyinPlain": [
+            "xia",
+            "wu"
+          ],
+          "tones": [
+            4,
+            3
+          ],
+          "translation": "après-midi"
+        },
+        {
+          "simplified": "我们",
+          "traditional": "我們",
+          "pinyin": [
+            "wǒ",
+            "men"
+          ],
+          "pinyinPlain": [
+            "wo",
+            "men"
+          ],
+          "tones": [
+            3,
+            0
+          ],
+          "translation": "nous"
+        },
+        {
+          "simplified": "学习",
+          "traditional": "學習",
+          "pinyin": [
+            "xué",
+            "xí"
+          ],
+          "pinyinPlain": [
+            "xue",
+            "xi"
+          ],
+          "tones": [
+            2,
+            2
+          ],
+          "translation": "étudier"
+        },
+        {
+          "simplified": "汉语",
+          "traditional": "漢語",
+          "pinyin": [
+            "hàn",
+            "yǔ"
+          ],
+          "pinyinPlain": [
+            "han",
+            "yu"
+          ],
+          "tones": [
+            4,
+            3
+          ],
+          "translation": "chinois (langue)"
+        },
+        {
+          "simplified": "和",
+          "traditional": "和",
+          "pinyin": [
+            "hé"
+          ],
+          "pinyinPlain": [
+            "he"
+          ],
+          "tones": [
+            2
+          ],
+          "translation": "et"
+        },
+        {
+          "simplified": "数学",
+          "traditional": "數學",
+          "pinyin": [
+            "shù",
+            "xué"
+          ],
+          "pinyinPlain": [
+            "shu",
+            "xue"
+          ],
+          "tones": [
+            4,
+            2
+          ],
+          "translation": "mathématiques"
+        },
+        {
+          "simplified": "。",
+          "traditional": "。",
+          "pinyin": [
+            "。"
+          ],
+          "pinyinPlain": [
+            "。"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "start": 29.616,
+      "end": 34.464
+    },
+    {
+      "translation": "Le soir, je fais mes devoirs, puis je regarde un peu la télé.",
+      "words": [
+        {
+          "simplified": "晚上",
+          "traditional": "晚上",
+          "pinyin": [
+            "wǎn",
+            "shàng"
+          ],
+          "pinyinPlain": [
+            "wan",
+            "shang"
+          ],
+          "tones": [
+            3,
+            4
+          ],
+          "translation": "le soir"
+        },
+        {
+          "simplified": "我",
+          "traditional": "我",
+          "pinyin": [
+            "wǒ"
+          ],
+          "pinyinPlain": [
+            "wo"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "je, moi"
+        },
+        {
+          "simplified": "做作业",
+          "traditional": "做作業",
+          "pinyin": [
+            "zuò",
+            "zuò",
+            "yè"
+          ],
+          "pinyinPlain": [
+            "zuo",
+            "zuo",
+            "ye"
+          ],
+          "tones": [
+            4,
+            4,
+            4
+          ],
+          "translation": "faire ses devoirs"
+        },
+        {
+          "simplified": "，",
+          "traditional": "，",
+          "pinyin": [
+            "，"
+          ],
+          "pinyinPlain": [
+            "，"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        },
+        {
+          "simplified": "然后",
+          "traditional": "然後",
+          "pinyin": [
+            "rán",
+            "hòu"
+          ],
+          "pinyinPlain": [
+            "ran",
+            "hou"
+          ],
+          "tones": [
+            2,
+            4
+          ],
+          "translation": "ensuite, puis"
+        },
+        {
+          "simplified": "看",
+          "traditional": "看",
+          "pinyin": [
+            "kàn"
+          ],
+          "pinyinPlain": [
+            "kan"
+          ],
+          "tones": [
+            4
+          ],
+          "translation": "regarder"
+        },
+        {
+          "simplified": "一会儿",
+          "traditional": "一會兒",
+          "pinyin": [
+            "yī",
+            "huì",
+            "ér"
+          ],
+          "pinyinPlain": [
+            "yi",
+            "hui",
+            "er"
+          ],
+          "tones": [
+            1,
+            4,
+            2
+          ],
+          "translation": "un petit moment"
+        },
+        {
+          "simplified": "电视",
+          "traditional": "電視",
+          "pinyin": [
+            "diàn",
+            "shì"
+          ],
+          "pinyinPlain": [
+            "dian",
+            "shi"
+          ],
+          "tones": [
+            4,
+            4
+          ],
+          "translation": "télévision"
+        },
+        {
+          "simplified": "。",
+          "traditional": "。",
+          "pinyin": [
+            "。"
+          ],
+          "pinyinPlain": [
+            "。"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "start": 34.464,
+      "end": 40.152
+    },
+    {
+      "translation": "Je me couche à dix heures, car je dois encore me lever tôt demain.",
+      "words": [
+        {
+          "simplified": "我",
+          "traditional": "我",
+          "pinyin": [
+            "wǒ"
+          ],
+          "pinyinPlain": [
+            "wo"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "je, moi"
+        },
+        {
+          "simplified": "十点",
+          "traditional": "十點",
+          "pinyin": [
+            "shí",
+            "diǎn"
+          ],
+          "pinyinPlain": [
+            "shi",
+            "dian"
+          ],
+          "tones": [
+            2,
+            3
+          ],
+          "translation": "dix heures"
+        },
+        {
+          "simplified": "睡觉",
+          "traditional": "睡覺",
+          "pinyin": [
+            "shuì",
+            "jué"
+          ],
+          "pinyinPlain": [
+            "shui",
+            "jue"
+          ],
+          "tones": [
+            4,
+            2
+          ],
+          "translation": "dormir, se coucher"
+        },
+        {
+          "simplified": "，",
+          "traditional": "，",
+          "pinyin": [
+            "，"
+          ],
+          "pinyinPlain": [
+            "，"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        },
+        {
+          "simplified": "因为",
+          "traditional": "因爲",
+          "pinyin": [
+            "yīn",
+            "wèi"
+          ],
+          "pinyinPlain": [
+            "yin",
+            "wei"
+          ],
+          "tones": [
+            1,
+            4
+          ],
+          "translation": "parce que, car"
+        },
+        {
+          "simplified": "明天",
+          "traditional": "明天",
+          "pinyin": [
+            "míng",
+            "tiān"
+          ],
+          "pinyinPlain": [
+            "ming",
+            "tian"
+          ],
+          "tones": [
+            2,
+            1
+          ],
+          "translation": "demain"
+        },
+        {
+          "simplified": "还要",
+          "traditional": "還要",
+          "pinyin": [
+            "hái",
+            "yào"
+          ],
+          "pinyinPlain": [
+            "hai",
+            "yao"
+          ],
+          "tones": [
+            2,
+            4
+          ],
+          "translation": "devoir encore"
+        },
+        {
+          "simplified": "早起",
+          "traditional": "早起",
+          "pinyin": [
+            "zǎo",
+            "qǐ"
+          ],
+          "pinyinPlain": [
+            "zao",
+            "qi"
+          ],
+          "tones": [
+            3,
+            3
+          ],
+          "translation": "se lever tôt"
+        },
+        {
+          "simplified": "。",
+          "traditional": "。",
+          "pinyin": [
+            "。"
+          ],
+          "pinyinPlain": [
+            "。"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "start": 40.152,
+      "end": 45.888
+    }
+  ]
+}

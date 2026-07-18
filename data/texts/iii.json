@@ -1,0 +1,833 @@
+{
+  "id": "iii",
+  "title": "在学校食堂",
+  "titleTranslation": "À la cantine de l’école",
+  "level": "",
+  "audio": "audio/iii.mp3",
+  "duration": 25.056,
+  "sentences": [
+    {
+      "translation": "À la cantine de l’école",
+      "words": [
+        {
+          "simplified": "在",
+          "traditional": "在",
+          "pinyin": [
+            "zài"
+          ],
+          "pinyinPlain": [
+            "zai"
+          ],
+          "tones": [
+            4
+          ],
+          "translation": "à"
+        },
+        {
+          "simplified": "学校",
+          "traditional": "學校",
+          "pinyin": [
+            "xué",
+            "xiào"
+          ],
+          "pinyinPlain": [
+            "xue",
+            "xiao"
+          ],
+          "tones": [
+            2,
+            4
+          ],
+          "translation": "école"
+        },
+        {
+          "simplified": "食堂",
+          "traditional": "食堂",
+          "pinyin": [
+            "shí",
+            "táng"
+          ],
+          "pinyinPlain": [
+            "shi",
+            "tang"
+          ],
+          "tones": [
+            2,
+            2
+          ],
+          "translation": "cantine"
+        }
+      ],
+      "start": 0.0,
+      "end": 3.072
+    },
+    {
+      "translation": "Aujourd’hui, qu’est-ce que vous voulez manger ?",
+      "words": [
+        {
+          "simplified": "今天",
+          "traditional": "今天",
+          "pinyin": [
+            "jīn",
+            "tiān"
+          ],
+          "pinyinPlain": [
+            "jin",
+            "tian"
+          ],
+          "tones": [
+            1,
+            1
+          ],
+          "translation": "aujourd’hui"
+        },
+        {
+          "simplified": "你们",
+          "traditional": "你們",
+          "pinyin": [
+            "nǐ",
+            "men"
+          ],
+          "pinyinPlain": [
+            "ni",
+            "men"
+          ],
+          "tones": [
+            3,
+            0
+          ],
+          "translation": "vous"
+        },
+        {
+          "simplified": "想",
+          "traditional": "想",
+          "pinyin": [
+            "xiǎng"
+          ],
+          "pinyinPlain": [
+            "xiang"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "vouloir"
+        },
+        {
+          "simplified": "吃",
+          "traditional": "喫",
+          "pinyin": [
+            "chī"
+          ],
+          "pinyinPlain": [
+            "chi"
+          ],
+          "tones": [
+            1
+          ],
+          "translation": "manger"
+        },
+        {
+          "simplified": "什么",
+          "traditional": "什麼",
+          "pinyin": [
+            "shén",
+            "me"
+          ],
+          "pinyinPlain": [
+            "shen",
+            "me"
+          ],
+          "tones": [
+            2,
+            0
+          ],
+          "translation": "quoi"
+        },
+        {
+          "simplified": "？",
+          "traditional": "？",
+          "pinyin": [
+            "？"
+          ],
+          "pinyinPlain": [
+            "？"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "老师",
+      "speakerTranslation": "Professeur",
+      "speakerWord": {
+        "simplified": "老师",
+        "traditional": "老師",
+        "pinyin": [
+          "lǎo",
+          "shī"
+        ],
+        "pinyinPlain": [
+          "lao",
+          "shi"
+        ],
+        "tones": [
+          3,
+          1
+        ],
+        "translation": "Professeur"
+      },
+      "start": 3.072,
+      "end": 6.504
+    },
+    {
+      "translation": "Je voudrais du riz et du poulet.",
+      "words": [
+        {
+          "simplified": "我",
+          "traditional": "我",
+          "pinyin": [
+            "wǒ"
+          ],
+          "pinyinPlain": [
+            "wo"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "je"
+        },
+        {
+          "simplified": "想",
+          "traditional": "想",
+          "pinyin": [
+            "xiǎng"
+          ],
+          "pinyinPlain": [
+            "xiang"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "vouloir"
+        },
+        {
+          "simplified": "吃",
+          "traditional": "喫",
+          "pinyin": [
+            "chī"
+          ],
+          "pinyinPlain": [
+            "chi"
+          ],
+          "tones": [
+            1
+          ],
+          "translation": "manger"
+        },
+        {
+          "simplified": "米饭",
+          "traditional": "米飯",
+          "pinyin": [
+            "mǐ",
+            "fàn"
+          ],
+          "pinyinPlain": [
+            "mi",
+            "fan"
+          ],
+          "tones": [
+            3,
+            4
+          ],
+          "translation": "riz cuit"
+        },
+        {
+          "simplified": "和",
+          "traditional": "和",
+          "pinyin": [
+            "hé"
+          ],
+          "pinyinPlain": [
+            "he"
+          ],
+          "tones": [
+            2
+          ],
+          "translation": "et"
+        },
+        {
+          "simplified": "鸡肉",
+          "traditional": "雞肉",
+          "pinyin": [
+            "jī",
+            "ròu"
+          ],
+          "pinyinPlain": [
+            "ji",
+            "rou"
+          ],
+          "tones": [
+            1,
+            4
+          ],
+          "translation": "poulet"
+        },
+        {
+          "simplified": "。",
+          "traditional": "。",
+          "pinyin": [
+            "。"
+          ],
+          "pinyinPlain": [
+            "。"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "小明",
+      "speakerTranslation": "Xiaoming",
+      "speakerWord": {
+        "simplified": "小明",
+        "traditional": "小明",
+        "pinyin": [
+          "xiǎo",
+          "míng"
+        ],
+        "pinyinPlain": [
+          "xiao",
+          "ming"
+        ],
+        "tones": [
+          3,
+          2
+        ],
+        "translation": "Xiaoming"
+      },
+      "start": 6.504,
+      "end": 10.272
+    },
+    {
+      "translation": "Je voudrais des nouilles et des légumes.",
+      "words": [
+        {
+          "simplified": "我",
+          "traditional": "我",
+          "pinyin": [
+            "wǒ"
+          ],
+          "pinyinPlain": [
+            "wo"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "je"
+        },
+        {
+          "simplified": "想",
+          "traditional": "想",
+          "pinyin": [
+            "xiǎng"
+          ],
+          "pinyinPlain": [
+            "xiang"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "vouloir"
+        },
+        {
+          "simplified": "吃",
+          "traditional": "喫",
+          "pinyin": [
+            "chī"
+          ],
+          "pinyinPlain": [
+            "chi"
+          ],
+          "tones": [
+            1
+          ],
+          "translation": "manger"
+        },
+        {
+          "simplified": "面条",
+          "traditional": "面條",
+          "pinyin": [
+            "miàn",
+            "tiáo"
+          ],
+          "pinyinPlain": [
+            "mian",
+            "tiao"
+          ],
+          "tones": [
+            4,
+            2
+          ],
+          "translation": "nouilles"
+        },
+        {
+          "simplified": "和",
+          "traditional": "和",
+          "pinyin": [
+            "hé"
+          ],
+          "pinyinPlain": [
+            "he"
+          ],
+          "tones": [
+            2
+          ],
+          "translation": "et"
+        },
+        {
+          "simplified": "菜",
+          "traditional": "菜",
+          "pinyin": [
+            "cài"
+          ],
+          "pinyinPlain": [
+            "cai"
+          ],
+          "tones": [
+            4
+          ],
+          "translation": "légumes"
+        },
+        {
+          "simplified": "。",
+          "traditional": "。",
+          "pinyin": [
+            "。"
+          ],
+          "pinyinPlain": [
+            "。"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "小红",
+      "speakerTranslation": "Xiaohong",
+      "speakerWord": {
+        "simplified": "小红",
+        "traditional": "小紅",
+        "pinyin": [
+          "xiǎo",
+          "hóng"
+        ],
+        "pinyinPlain": [
+          "xiao",
+          "hong"
+        ],
+        "tones": [
+          3,
+          2
+        ],
+        "translation": "Xiaohong"
+      },
+      "start": 10.272,
+      "end": 13.8
+    },
+    {
+      "translation": "Très bien. Vous voulez aussi de la soupe ?",
+      "words": [
+        {
+          "simplified": "好",
+          "traditional": "好",
+          "pinyin": [
+            "hǎo"
+          ],
+          "pinyinPlain": [
+            "hao"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "d’accord"
+        },
+        {
+          "simplified": "。",
+          "traditional": "。",
+          "pinyin": [
+            "。"
+          ],
+          "pinyinPlain": [
+            "。"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        },
+        {
+          "simplified": "你们",
+          "traditional": "你們",
+          "pinyin": [
+            "nǐ",
+            "men"
+          ],
+          "pinyinPlain": [
+            "ni",
+            "men"
+          ],
+          "tones": [
+            3,
+            0
+          ],
+          "translation": "vous"
+        },
+        {
+          "simplified": "还",
+          "traditional": "還",
+          "pinyin": [
+            "hái"
+          ],
+          "pinyinPlain": [
+            "hai"
+          ],
+          "tones": [
+            2
+          ],
+          "translation": "aussi"
+        },
+        {
+          "simplified": "要",
+          "traditional": "要",
+          "pinyin": [
+            "yào"
+          ],
+          "pinyinPlain": [
+            "yao"
+          ],
+          "tones": [
+            4
+          ],
+          "translation": "vouloir"
+        },
+        {
+          "simplified": "汤",
+          "traditional": "湯",
+          "pinyin": [
+            "tāng"
+          ],
+          "pinyinPlain": [
+            "tang"
+          ],
+          "tones": [
+            1
+          ],
+          "translation": "soupe"
+        },
+        {
+          "simplified": "吗",
+          "traditional": "嗎",
+          "pinyin": [
+            "ma"
+          ],
+          "pinyinPlain": [
+            "ma"
+          ],
+          "tones": [
+            0
+          ],
+          "translation": "particule interrogative"
+        },
+        {
+          "simplified": "？",
+          "traditional": "？",
+          "pinyin": [
+            "？"
+          ],
+          "pinyinPlain": [
+            "？"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "老师",
+      "speakerTranslation": "Professeur",
+      "speakerWord": {
+        "simplified": "老师",
+        "traditional": "老師",
+        "pinyin": [
+          "lǎo",
+          "shī"
+        ],
+        "pinyinPlain": [
+          "lao",
+          "shi"
+        ],
+        "tones": [
+          3,
+          1
+        ],
+        "translation": "Professeur"
+      },
+      "start": 13.8,
+      "end": 18.144
+    },
+    {
+      "translation": "Oui, je voudrais un bol de soupe.",
+      "words": [
+        {
+          "simplified": "要",
+          "traditional": "要",
+          "pinyin": [
+            "yào"
+          ],
+          "pinyinPlain": [
+            "yao"
+          ],
+          "tones": [
+            4
+          ],
+          "translation": "oui"
+        },
+        {
+          "simplified": "，",
+          "traditional": "，",
+          "pinyin": [
+            "，"
+          ],
+          "pinyinPlain": [
+            "，"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        },
+        {
+          "simplified": "我",
+          "traditional": "我",
+          "pinyin": [
+            "wǒ"
+          ],
+          "pinyinPlain": [
+            "wo"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "je"
+        },
+        {
+          "simplified": "要",
+          "traditional": "要",
+          "pinyin": [
+            "yào"
+          ],
+          "pinyinPlain": [
+            "yao"
+          ],
+          "tones": [
+            4
+          ],
+          "translation": "vouloir"
+        },
+        {
+          "simplified": "一",
+          "traditional": "一",
+          "pinyin": [
+            "yī"
+          ],
+          "pinyinPlain": [
+            "yi"
+          ],
+          "tones": [
+            1
+          ],
+          "translation": "un"
+        },
+        {
+          "simplified": "碗",
+          "traditional": "碗",
+          "pinyin": [
+            "wǎn"
+          ],
+          "pinyinPlain": [
+            "wan"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "bol"
+        },
+        {
+          "simplified": "汤",
+          "traditional": "湯",
+          "pinyin": [
+            "tāng"
+          ],
+          "pinyinPlain": [
+            "tang"
+          ],
+          "tones": [
+            1
+          ],
+          "translation": "soupe"
+        },
+        {
+          "simplified": "。",
+          "traditional": "。",
+          "pinyin": [
+            "。"
+          ],
+          "pinyinPlain": [
+            "。"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "小明",
+      "speakerTranslation": "Xiaoming",
+      "speakerWord": {
+        "simplified": "小明",
+        "traditional": "小明",
+        "pinyin": [
+          "xiǎo",
+          "míng"
+        ],
+        "pinyinPlain": [
+          "xiao",
+          "ming"
+        ],
+        "tones": [
+          3,
+          2
+        ],
+        "translation": "Xiaoming"
+      },
+      "start": 18.144,
+      "end": 21.648
+    },
+    {
+      "translation": "Je n’en veux pas, merci.",
+      "words": [
+        {
+          "simplified": "我",
+          "traditional": "我",
+          "pinyin": [
+            "wǒ"
+          ],
+          "pinyinPlain": [
+            "wo"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "je"
+        },
+        {
+          "simplified": "不",
+          "traditional": "不",
+          "pinyin": [
+            "bù"
+          ],
+          "pinyinPlain": [
+            "bu"
+          ],
+          "tones": [
+            4
+          ],
+          "translation": "ne…pas"
+        },
+        {
+          "simplified": "要",
+          "traditional": "要",
+          "pinyin": [
+            "yào"
+          ],
+          "pinyinPlain": [
+            "yao"
+          ],
+          "tones": [
+            4
+          ],
+          "translation": "vouloir"
+        },
+        {
+          "simplified": "，",
+          "traditional": "，",
+          "pinyin": [
+            "，"
+          ],
+          "pinyinPlain": [
+            "，"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        },
+        {
+          "simplified": "谢谢",
+          "traditional": "謝謝",
+          "pinyin": [
+            "xiè",
+            "xiè"
+          ],
+          "pinyinPlain": [
+            "xie",
+            "xie"
+          ],
+          "tones": [
+            4,
+            4
+          ],
+          "translation": "merci"
+        },
+        {
+          "simplified": "。",
+          "traditional": "。",
+          "pinyin": [
+            "。"
+          ],
+          "pinyinPlain": [
+            "。"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "小红",
+      "speakerTranslation": "Xiaohong",
+      "speakerWord": {
+        "simplified": "小红",
+        "traditional": "小紅",
+        "pinyin": [
+          "xiǎo",
+          "hóng"
+        ],
+        "pinyinPlain": [
+          "xiao",
+          "hong"
+        ],
+        "tones": [
+          3,
+          2
+        ],
+        "translation": "Xiaohong"
+      },
+      "start": 21.648,
+      "end": 25.056
+    }
+  ]
+}

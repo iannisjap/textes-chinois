@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lecture</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Bandeau sticky : traduction de la phrase en cours ou du mot pressé -->
+  <div class="top-bar" id="top-bar">
+    <a href="index.html" class="back-link" title="Retour à l'accueil">←</a>
+    <div class="top-bar-content">
+      <div class="sentence-translation" id="sentence-translation">—</div>
+    </div>
+    <button class="options-toggle" id="options-toggle" title="Options" aria-label="Ouvrir les options">⚙</button>
+  </div>
+
+  <main class="reader-main">
+    <div class="text-body" id="text-body">
+      <p class="loading">Chargement…</p>
+    </div>
+  </main>
+
+  <!-- Lecteur audio -->
+  <div class="audio-bar" id="audio-bar">
+    <button class="play-btn" id="play-btn" aria-label="Lecture">▶</button>
+    <span class="time-current" id="time-current">0:00</span>
+    <input type="range" class="progress" id="progress" min="0" max="1000" value="0">
+    <span class="time-total" id="time-total">0:00</span>
+    <div class="speed-control">
+      <label for="speed-select">Vitesse</label>
+      <select id="speed-select">
+        <option value="0.5">0.5×</option>
+        <option value="0.75">0.75×</option>
+        <option value="1" selected>1×</option>
+        <option value="1.25">1.25×</option>
+        <option value="1.5">1.5×</option>
+      </select>
+    </div>
+  </div>
+  <audio id="audio" preload="auto"></audio>
+
+  <!-- Panneau d'options -->
+  <div class="options-overlay" id="options-overlay" hidden></div>
+  <aside class="options-panel" id="options-panel" hidden>
+    <div class="options-header">
+      <h2>Options de lecture</h2>
+      <button class="options-close" id="options-close" aria-label="Fermer les options">✕</button>
+    </div>
+
+    <div class="option-group">
+      <label>Taille du texte</label>
+      <div class="option-row">
+        <button id="font-size-minus" class="chip-btn">A−</button>
+        <span id="font-size-value">28px</span>
+        <button id="font-size-plus" class="chip-btn">A+</button>
+      </div>
+    </div>
+
+    <div class="option-group">
+      <label>Taille du pinyin</label>
+      <div class="option-row">
+        <button id="pinyin-size-minus" class="chip-btn">A−</button>
+        <span id="pinyin-size-value">42%</span>
+        <button id="pinyin-size-plus" class="chip-btn">A+</button>
+      </div>
+    </div>
+
+    <div class="option-group">
+      <label for="font-family-select">Police</label>
+      <select id="font-family-select">
+        <option value="sans">Noto Sans SC (par défaut)</option>
+        <option value="serif">Noto Serif SC</option>
+        <option value="kai">Kaiti (楷体)</option>
+        <option value="system">Police système</option>
+      </select>
+    </div>
+
+    <div class="option-group toggle-row">
+      <label for="toggle-pinyin">Afficher le pinyin</label>
+      <input type="checkbox" id="toggle-pinyin" checked>
+    </div>
+
+    <div class="option-group">
+      <label for="pinyin-style-select">Au-dessus des caractères</label>
+      <select id="pinyin-style-select">
+        <option value="full">Pinyin avec ton (wǒ)</option>
+        <option value="plain">Pinyin sans ton (wo)</option>
+        <option value="tone-mark">Ton seul (accent ˇ)</option>
+        <option value="tone-only">Ton seul (chiffre 3)</option>
+      </select>
+    </div>
+
+    <div class="option-group toggle-row">
+      <label for="toggle-tone-colors">Couleurs par ton</label>
+      <input type="checkbox" id="toggle-tone-colors" checked>
+    </div>
+
+    <div class="tone-colors-grid" id="tone-legend">
+      <div class="tone-color-row"><input type="color" id="tone-color-1"><span>1er ton</span></div>
+      <div class="tone-color-row"><input type="color" id="tone-color-2"><span>2e ton</span></div>
+      <div class="tone-color-row"><input type="color" id="tone-color-3"><span>3e ton</span></div>
+      <div class="tone-color-row"><input type="color" id="tone-color-4"><span>4e ton</span></div>
+      <div class="tone-color-row"><input type="color" id="tone-color-0"><span>neutre</span></div>
+      <button class="chip-btn tone-colors-reset" id="tone-colors-reset">Réinitialiser</button>
+    </div>
+
+    <div class="option-group toggle-row">
+      <label for="toggle-traditional">Caractères traditionnels</label>
+      <input type="checkbox" id="toggle-traditional">
+    </div>
+  </aside>
+
+  <script src="js/reader.js" type="module"></script>
+</body>
+</html>

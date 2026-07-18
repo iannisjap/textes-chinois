@@ -1,0 +1,212 @@
+{
+  "id": "nourriture",
+  "title": "早餐",
+  "titleTranslation": "Le petit-déjeuner",
+  "titleWords": [
+    {
+      "hanzi": "早餐",
+      "translation": "petit-déjeuner"
+    }
+  ],
+  "level": "",
+  "sentences": [
+    {
+      "translation": "Bonjour ! Qu’est-ce que tu manges au petit-déjeuner ?",
+      "words": [
+        {
+          "hanzi": "你",
+          "translation": "tu"
+        },
+        {
+          "hanzi": "好",
+          "translation": "bien"
+        },
+        {
+          "hanzi": "！",
+          "translation": ""
+        },
+        {
+          "hanzi": "，",
+          "translation": "",
+          "virtual": true
+        },
+        {
+          "hanzi": "你",
+          "translation": "tu"
+        },
+        {
+          "hanzi": "早饭",
+          "translation": "petit-déjeuner"
+        },
+        {
+          "hanzi": "吃",
+          "translation": "manger"
+        },
+        {
+          "hanzi": "什么",
+          "translation": "quoi"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "小明",
+      "speakerTranslation": "Xiaoming"
+    },
+    {
+      "translation": "Je mange du pain et un œuf, et je bois du lait.",
+      "words": [
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "吃",
+          "translation": "manger"
+        },
+        {
+          "hanzi": "面包",
+          "translation": "pain"
+        },
+        {
+          "hanzi": "和",
+          "translation": "et"
+        },
+        {
+          "hanzi": "一个",
+          "translation": "un"
+        },
+        {
+          "hanzi": "鸡蛋",
+          "translation": "œuf"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "，",
+          "translation": "",
+          "virtual": true
+        },
+        {
+          "hanzi": "还",
+          "translation": "aussi"
+        },
+        {
+          "hanzi": "喝",
+          "translation": "boire"
+        },
+        {
+          "hanzi": "牛奶",
+          "translation": "lait"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小红",
+      "speakerTranslation": "Xiaohong"
+    },
+    {
+      "translation": "Tu bois du thé ?",
+      "words": [
+        {
+          "hanzi": "你",
+          "translation": "tu"
+        },
+        {
+          "hanzi": "喝",
+          "translation": "boire"
+        },
+        {
+          "hanzi": "茶",
+          "translation": "thé"
+        },
+        {
+          "hanzi": "吗",
+          "translation": "particule interrogative"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "小明",
+      "speakerTranslation": "Xiaoming"
+    },
+    {
+      "translation": "Non, le matin je ne bois pas de thé.",
+      "words": [
+        {
+          "hanzi": "不",
+          "translation": "non"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "，",
+          "translation": "",
+          "virtual": true
+        },
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "早上",
+          "translation": "matin"
+        },
+        {
+          "hanzi": "不",
+          "translation": "ne…pas"
+        },
+        {
+          "hanzi": "喝",
+          "translation": "boire"
+        },
+        {
+          "hanzi": "茶",
+          "translation": "thé"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小红",
+      "speakerTranslation": "Xiaohong"
+    },
+    {
+      "translation": "Moi, j’aime boire du thé.",
+      "words": [
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "喜欢",
+          "translation": "aimer"
+        },
+        {
+          "hanzi": "喝",
+          "translation": "boire"
+        },
+        {
+          "hanzi": "茶",
+          "translation": "thé"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小明",
+      "speakerTranslation": "Xiaoming"
+    }
+  ]
+}

@@ -1,0 +1,706 @@
+{
+  "id": "nourriture",
+  "title": "早餐",
+  "titleTranslation": "Le petit-déjeuner",
+  "level": "",
+  "audio": "audio/nourriture.mp3",
+  "duration": 22.032,
+  "sentences": [
+    {
+      "translation": "Le petit-déjeuner",
+      "words": [
+        {
+          "simplified": "早餐",
+          "traditional": "早餐",
+          "pinyin": [
+            "zǎo",
+            "cān"
+          ],
+          "pinyinPlain": [
+            "zao",
+            "can"
+          ],
+          "tones": [
+            3,
+            1
+          ],
+          "translation": "petit-déjeuner"
+        }
+      ],
+      "start": 0.0,
+      "end": 2.088
+    },
+    {
+      "translation": "Bonjour ! Qu’est-ce que tu manges au petit-déjeuner ?",
+      "words": [
+        {
+          "simplified": "你",
+          "traditional": "你",
+          "pinyin": [
+            "nǐ"
+          ],
+          "pinyinPlain": [
+            "ni"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "tu"
+        },
+        {
+          "simplified": "好",
+          "traditional": "好",
+          "pinyin": [
+            "hǎo"
+          ],
+          "pinyinPlain": [
+            "hao"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "bien"
+        },
+        {
+          "simplified": "！",
+          "traditional": "！",
+          "pinyin": [
+            "！"
+          ],
+          "pinyinPlain": [
+            "！"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        },
+        {
+          "simplified": "你",
+          "traditional": "你",
+          "pinyin": [
+            "nǐ"
+          ],
+          "pinyinPlain": [
+            "ni"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "tu"
+        },
+        {
+          "simplified": "早饭",
+          "traditional": "早飯",
+          "pinyin": [
+            "zǎo",
+            "fàn"
+          ],
+          "pinyinPlain": [
+            "zao",
+            "fan"
+          ],
+          "tones": [
+            3,
+            4
+          ],
+          "translation": "petit-déjeuner"
+        },
+        {
+          "simplified": "吃",
+          "traditional": "喫",
+          "pinyin": [
+            "chī"
+          ],
+          "pinyinPlain": [
+            "chi"
+          ],
+          "tones": [
+            1
+          ],
+          "translation": "manger"
+        },
+        {
+          "simplified": "什么",
+          "traditional": "什麼",
+          "pinyin": [
+            "shén",
+            "me"
+          ],
+          "pinyinPlain": [
+            "shen",
+            "me"
+          ],
+          "tones": [
+            2,
+            0
+          ],
+          "translation": "quoi"
+        },
+        {
+          "simplified": "？",
+          "traditional": "？",
+          "pinyin": [
+            "？"
+          ],
+          "pinyinPlain": [
+            "？"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "小明",
+      "speakerTranslation": "Xiaoming",
+      "speakerWord": {
+        "simplified": "小明",
+        "traditional": "小明",
+        "pinyin": [
+          "xiǎo",
+          "míng"
+        ],
+        "pinyinPlain": [
+          "xiao",
+          "ming"
+        ],
+        "tones": [
+          3,
+          2
+        ],
+        "translation": "Xiaoming"
+      },
+      "start": 2.088,
+      "end": 6.912
+    },
+    {
+      "translation": "Je mange du pain et un œuf, et je bois du lait.",
+      "words": [
+        {
+          "simplified": "我",
+          "traditional": "我",
+          "pinyin": [
+            "wǒ"
+          ],
+          "pinyinPlain": [
+            "wo"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "je"
+        },
+        {
+          "simplified": "吃",
+          "traditional": "喫",
+          "pinyin": [
+            "chī"
+          ],
+          "pinyinPlain": [
+            "chi"
+          ],
+          "tones": [
+            1
+          ],
+          "translation": "manger"
+        },
+        {
+          "simplified": "面包",
+          "traditional": "面包",
+          "pinyin": [
+            "miàn",
+            "bāo"
+          ],
+          "pinyinPlain": [
+            "mian",
+            "bao"
+          ],
+          "tones": [
+            4,
+            1
+          ],
+          "translation": "pain"
+        },
+        {
+          "simplified": "和",
+          "traditional": "和",
+          "pinyin": [
+            "hé"
+          ],
+          "pinyinPlain": [
+            "he"
+          ],
+          "tones": [
+            2
+          ],
+          "translation": "et"
+        },
+        {
+          "simplified": "一个",
+          "traditional": "一個",
+          "pinyin": [
+            "yī",
+            "gè"
+          ],
+          "pinyinPlain": [
+            "yi",
+            "ge"
+          ],
+          "tones": [
+            1,
+            4
+          ],
+          "translation": "un"
+        },
+        {
+          "simplified": "鸡蛋",
+          "traditional": "雞蛋",
+          "pinyin": [
+            "jī",
+            "dàn"
+          ],
+          "pinyinPlain": [
+            "ji",
+            "dan"
+          ],
+          "tones": [
+            1,
+            4
+          ],
+          "translation": "œuf"
+        },
+        {
+          "simplified": "，",
+          "traditional": "，",
+          "pinyin": [
+            "，"
+          ],
+          "pinyinPlain": [
+            "，"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        },
+        {
+          "simplified": "还",
+          "traditional": "還",
+          "pinyin": [
+            "hái"
+          ],
+          "pinyinPlain": [
+            "hai"
+          ],
+          "tones": [
+            2
+          ],
+          "translation": "aussi"
+        },
+        {
+          "simplified": "喝",
+          "traditional": "喝",
+          "pinyin": [
+            "hē"
+          ],
+          "pinyinPlain": [
+            "he"
+          ],
+          "tones": [
+            1
+          ],
+          "translation": "boire"
+        },
+        {
+          "simplified": "牛奶",
+          "traditional": "牛奶",
+          "pinyin": [
+            "niú",
+            "nǎi"
+          ],
+          "pinyinPlain": [
+            "niu",
+            "nai"
+          ],
+          "tones": [
+            2,
+            3
+          ],
+          "translation": "lait"
+        },
+        {
+          "simplified": "。",
+          "traditional": "。",
+          "pinyin": [
+            "。"
+          ],
+          "pinyinPlain": [
+            "。"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "小红",
+      "speakerTranslation": "Xiaohong",
+      "speakerWord": {
+        "simplified": "小红",
+        "traditional": "小紅",
+        "pinyin": [
+          "xiǎo",
+          "hóng"
+        ],
+        "pinyinPlain": [
+          "xiao",
+          "hong"
+        ],
+        "tones": [
+          3,
+          2
+        ],
+        "translation": "Xiaohong"
+      },
+      "start": 6.912,
+      "end": 12.528
+    },
+    {
+      "translation": "Tu bois du thé ?",
+      "words": [
+        {
+          "simplified": "你",
+          "traditional": "你",
+          "pinyin": [
+            "nǐ"
+          ],
+          "pinyinPlain": [
+            "ni"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "tu"
+        },
+        {
+          "simplified": "喝",
+          "traditional": "喝",
+          "pinyin": [
+            "hē"
+          ],
+          "pinyinPlain": [
+            "he"
+          ],
+          "tones": [
+            1
+          ],
+          "translation": "boire"
+        },
+        {
+          "simplified": "茶",
+          "traditional": "茶",
+          "pinyin": [
+            "chá"
+          ],
+          "pinyinPlain": [
+            "cha"
+          ],
+          "tones": [
+            2
+          ],
+          "translation": "thé"
+        },
+        {
+          "simplified": "吗",
+          "traditional": "嗎",
+          "pinyin": [
+            "ma"
+          ],
+          "pinyinPlain": [
+            "ma"
+          ],
+          "tones": [
+            0
+          ],
+          "translation": "particule interrogative"
+        },
+        {
+          "simplified": "？",
+          "traditional": "？",
+          "pinyin": [
+            "？"
+          ],
+          "pinyinPlain": [
+            "？"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "小明",
+      "speakerTranslation": "Xiaoming",
+      "speakerWord": {
+        "simplified": "小明",
+        "traditional": "小明",
+        "pinyin": [
+          "xiǎo",
+          "míng"
+        ],
+        "pinyinPlain": [
+          "xiao",
+          "ming"
+        ],
+        "tones": [
+          3,
+          2
+        ],
+        "translation": "Xiaoming"
+      },
+      "start": 12.528,
+      "end": 15.168
+    },
+    {
+      "translation": "Non, le matin je ne bois pas de thé.",
+      "words": [
+        {
+          "simplified": "不",
+          "traditional": "不",
+          "pinyin": [
+            "bù"
+          ],
+          "pinyinPlain": [
+            "bu"
+          ],
+          "tones": [
+            4
+          ],
+          "translation": "non"
+        },
+        {
+          "simplified": "，",
+          "traditional": "，",
+          "pinyin": [
+            "，"
+          ],
+          "pinyinPlain": [
+            "，"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        },
+        {
+          "simplified": "我",
+          "traditional": "我",
+          "pinyin": [
+            "wǒ"
+          ],
+          "pinyinPlain": [
+            "wo"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "je"
+        },
+        {
+          "simplified": "早上",
+          "traditional": "早上",
+          "pinyin": [
+            "zǎo",
+            "shàng"
+          ],
+          "pinyinPlain": [
+            "zao",
+            "shang"
+          ],
+          "tones": [
+            3,
+            4
+          ],
+          "translation": "matin"
+        },
+        {
+          "simplified": "不",
+          "traditional": "不",
+          "pinyin": [
+            "bù"
+          ],
+          "pinyinPlain": [
+            "bu"
+          ],
+          "tones": [
+            4
+          ],
+          "translation": "ne…pas"
+        },
+        {
+          "simplified": "喝",
+          "traditional": "喝",
+          "pinyin": [
+            "hē"
+          ],
+          "pinyinPlain": [
+            "he"
+          ],
+          "tones": [
+            1
+          ],
+          "translation": "boire"
+        },
+        {
+          "simplified": "茶",
+          "traditional": "茶",
+          "pinyin": [
+            "chá"
+          ],
+          "pinyinPlain": [
+            "cha"
+          ],
+          "tones": [
+            2
+          ],
+          "translation": "thé"
+        },
+        {
+          "simplified": "。",
+          "traditional": "。",
+          "pinyin": [
+            "。"
+          ],
+          "pinyinPlain": [
+            "。"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "小红",
+      "speakerTranslation": "Xiaohong",
+      "speakerWord": {
+        "simplified": "小红",
+        "traditional": "小紅",
+        "pinyin": [
+          "xiǎo",
+          "hóng"
+        ],
+        "pinyinPlain": [
+          "xiao",
+          "hong"
+        ],
+        "tones": [
+          3,
+          2
+        ],
+        "translation": "Xiaohong"
+      },
+      "start": 15.168,
+      "end": 19.128
+    },
+    {
+      "translation": "Moi, j’aime boire du thé.",
+      "words": [
+        {
+          "simplified": "我",
+          "traditional": "我",
+          "pinyin": [
+            "wǒ"
+          ],
+          "pinyinPlain": [
+            "wo"
+          ],
+          "tones": [
+            3
+          ],
+          "translation": "je"
+        },
+        {
+          "simplified": "喜欢",
+          "traditional": "喜歡",
+          "pinyin": [
+            "xǐ",
+            "huān"
+          ],
+          "pinyinPlain": [
+            "xi",
+            "huan"
+          ],
+          "tones": [
+            3,
+            1
+          ],
+          "translation": "aimer"
+        },
+        {
+          "simplified": "喝",
+          "traditional": "喝",
+          "pinyin": [
+            "hē"
+          ],
+          "pinyinPlain": [
+            "he"
+          ],
+          "tones": [
+            1
+          ],
+          "translation": "boire"
+        },
+        {
+          "simplified": "茶",
+          "traditional": "茶",
+          "pinyin": [
+            "chá"
+          ],
+          "pinyinPlain": [
+            "cha"
+          ],
+          "tones": [
+            2
+          ],
+          "translation": "thé"
+        },
+        {
+          "simplified": "。",
+          "traditional": "。",
+          "pinyin": [
+            "。"
+          ],
+          "pinyinPlain": [
+            "。"
+          ],
+          "tones": [
+            null
+          ],
+          "translation": ""
+        }
+      ],
+      "speaker": "小明",
+      "speakerTranslation": "Xiaoming",
+      "speakerWord": {
+        "simplified": "小明",
+        "traditional": "小明",
+        "pinyin": [
+          "xiǎo",
+          "míng"
+        ],
+        "pinyinPlain": [
+          "xiao",
+          "ming"
+        ],
+        "tones": [
+          3,
+          2
+        ],
+        "translation": "Xiaoming"
+      },
+      "start": 19.128,
+      "end": 22.032
+    }
+  ]
+}

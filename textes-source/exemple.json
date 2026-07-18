@@ -1,0 +1,120 @@
+{
+  "id": "ma-journee",
+  "title": "我的一天",
+  "titleTranslation": "Ma journée",
+  "titleWords": [
+    {"hanzi": "我", "translation": "je, moi (ici : mon, dans « 我的 »)"},
+    {"hanzi": "的", "translation": "particule possessive (« de »)"},
+    {"hanzi": "一天", "translation": "une journée, un jour"}
+  ],
+  "level": "HSK 2-3",
+  "sentences": [
+    {
+      "translation": "Je me lève à sept heures tous les jours.",
+      "words": [
+        {"hanzi": "我", "translation": "je, moi"},
+        {"hanzi": "每天", "translation": "chaque jour, tous les jours"},
+        {"hanzi": "七点", "translation": "sept heures"},
+        {"hanzi": "起床", "translation": "se lever (du lit)"},
+        {"hanzi": "。", "translation": ""}
+      ]
+    },
+    {
+      "translation": "Après m'être levé, je me brosse d'abord les dents, puis je me lave le visage.",
+      "words": [
+        {"hanzi": "起床", "translation": "se lever (du lit)"},
+        {"hanzi": "以后", "translation": "après"},
+        {"hanzi": "，", "translation": ""},
+        {"hanzi": "我", "translation": "je, moi"},
+        {"hanzi": "先", "translation": "d'abord"},
+        {"hanzi": "刷牙", "translation": "se brosser les dents"},
+        {"hanzi": "，", "translation": ""},
+        {"hanzi": "然后", "translation": "ensuite, puis"},
+        {"hanzi": "洗脸", "translation": "se laver le visage"},
+        {"hanzi": "。", "translation": ""}
+      ]
+    },
+    {
+      "translation": "Je prends le petit-déjeuner à la maison, puis je vais à l'école à vélo.",
+      "words": [
+        {"hanzi": "我", "translation": "je, moi"},
+        {"hanzi": "在家", "translation": "à la maison"},
+        {"hanzi": "吃", "translation": "manger"},
+        {"hanzi": "早饭", "translation": "petit-déjeuner"},
+        {"hanzi": "，", "translation": ""},
+        {"hanzi": "然后", "translation": "ensuite, puis"},
+        {"hanzi": "骑自行车", "translation": "aller à vélo (litt. monter à vélo)"},
+        {"hanzi": "去", "translation": "aller à"},
+        {"hanzi": "学校", "translation": "école"},
+        {"hanzi": "。", "translation": ""}
+      ]
+    },
+    {
+      "translation": "L'école commence les cours à huit heures et demie.",
+      "words": [
+        {"hanzi": "学校", "translation": "école"},
+        {"hanzi": "八点半", "translation": "huit heures et demie"},
+        {"hanzi": "开始", "translation": "commencer"},
+        {"hanzi": "上课", "translation": "avoir cours, commencer les cours"},
+        {"hanzi": "。", "translation": ""}
+      ]
+    },
+    {
+      "translation": "À midi, je déjeune à la cantine avec mes camarades de classe.",
+      "words": [
+        {"hanzi": "中午", "translation": "midi"},
+        {"hanzi": "，", "translation": ""},
+        {"hanzi": "我", "translation": "je, moi"},
+        {"hanzi": "和", "translation": "et, avec"},
+        {"hanzi": "同学们", "translation": "camarades de classe"},
+        {"hanzi": "一起", "translation": "ensemble"},
+        {"hanzi": "，", "translation": "", "virtual": true},
+        {"hanzi": "在", "translation": "à, dans (localisation)"},
+        {"hanzi": "食堂", "translation": "cantine"},
+        {"hanzi": "吃", "translation": "manger"},
+        {"hanzi": "午饭", "translation": "déjeuner"},
+        {"hanzi": "。", "translation": ""}
+      ]
+    },
+    {
+      "translation": "L'après-midi, nous étudions le chinois et les mathématiques.",
+      "words": [
+        {"hanzi": "下午", "translation": "après-midi"},
+        {"hanzi": "我们", "translation": "nous"},
+        {"hanzi": "学习", "translation": "étudier"},
+        {"hanzi": "汉语", "translation": "chinois (langue)"},
+        {"hanzi": "和", "translation": "et"},
+        {"hanzi": "数学", "translation": "mathématiques"},
+        {"hanzi": "。", "translation": ""}
+      ]
+    },
+    {
+      "translation": "Le soir, je fais mes devoirs, puis je regarde un peu la télé.",
+      "words": [
+        {"hanzi": "晚上", "translation": "le soir"},
+        {"hanzi": "我", "translation": "je, moi"},
+        {"hanzi": "做作业", "translation": "faire ses devoirs"},
+        {"hanzi": "，", "translation": ""},
+        {"hanzi": "然后", "translation": "ensuite, puis"},
+        {"hanzi": "看", "translation": "regarder"},
+        {"hanzi": "一会儿", "translation": "un petit moment"},
+        {"hanzi": "电视", "translation": "télévision"},
+        {"hanzi": "。", "translation": ""}
+      ]
+    },
+    {
+      "translation": "Je me couche à dix heures, car je dois encore me lever tôt demain.",
+      "words": [
+        {"hanzi": "我", "translation": "je, moi"},
+        {"hanzi": "十点", "translation": "dix heures"},
+        {"hanzi": "睡觉", "translation": "dormir, se coucher"},
+        {"hanzi": "，", "translation": ""},
+        {"hanzi": "因为", "translation": "parce que, car"},
+        {"hanzi": "明天", "translation": "demain"},
+        {"hanzi": "还要", "translation": "devoir encore"},
+        {"hanzi": "早起", "translation": "se lever tôt"},
+        {"hanzi": "。", "translation": ""}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ma-journee",
+    "title": "我的一天",
+    "titleTranslation": "Ma journée",
+    "level": "HSK 2-3",
+    "duration": 45.888,
+    "file": "texts/ma-journee.json"
+  },
+  {
+    "id": "iii",
+    "title": "在学校食堂",
+    "titleTranslation": "À la cantine de l’école",
+    "level": "",
+    "duration": 25.056,
+    "file": "texts/iii.json"
+  },
+  {
+    "id": "nourriture",
+    "title": "早餐",
+    "titleTranslation": "Le petit-déjeuner",
+    "level": "",
+    "duration": 22.032,
+    "file": "texts/nourriture.json"
+  }
+]

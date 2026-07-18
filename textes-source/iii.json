@@ -1,0 +1,247 @@
+{
+  "id": "iii",
+  "title": "在学校食堂",
+  "titleTranslation": "À la cantine de l’école",
+  "titleWords": [
+    {
+      "hanzi": "在",
+      "translation": "à"
+    },
+    {
+      "hanzi": "学校",
+      "translation": "école"
+    },
+    {
+      "hanzi": "食堂",
+      "translation": "cantine"
+    }
+  ],
+  "level": "",
+  "sentences": [
+    {
+      "translation": "Aujourd’hui, qu’est-ce que vous voulez manger ?",
+      "words": [
+        {
+          "hanzi": "今天",
+          "translation": "aujourd’hui"
+        },
+        {
+          "hanzi": "你们",
+          "translation": "vous"
+        },
+        {
+          "hanzi": "想",
+          "translation": "vouloir"
+        },
+        {
+          "hanzi": "吃",
+          "translation": "manger"
+        },
+        {
+          "hanzi": "什么",
+          "translation": "quoi"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "老师",
+      "speakerTranslation": "Professeur"
+    },
+    {
+      "translation": "Je voudrais du riz et du poulet.",
+      "words": [
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "想",
+          "translation": "vouloir"
+        },
+        {
+          "hanzi": "吃",
+          "translation": "manger"
+        },
+        {
+          "hanzi": "米饭",
+          "translation": "riz cuit"
+        },
+        {
+          "hanzi": "和",
+          "translation": "et"
+        },
+        {
+          "hanzi": "鸡肉",
+          "translation": "poulet"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小明",
+      "speakerTranslation": "Xiaoming"
+    },
+    {
+      "translation": "Je voudrais des nouilles et des légumes.",
+      "words": [
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "想",
+          "translation": "vouloir"
+        },
+        {
+          "hanzi": "吃",
+          "translation": "manger"
+        },
+        {
+          "hanzi": "面条",
+          "translation": "nouilles"
+        },
+        {
+          "hanzi": "和",
+          "translation": "et"
+        },
+        {
+          "hanzi": "菜",
+          "translation": "légumes"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小红",
+      "speakerTranslation": "Xiaohong"
+    },
+    {
+      "translation": "Très bien. Vous voulez aussi de la soupe ?",
+      "words": [
+        {
+          "hanzi": "好",
+          "translation": "d’accord"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        },
+        {
+          "hanzi": "，",
+          "translation": "",
+          "virtual": true
+        },
+        {
+          "hanzi": "你们",
+          "translation": "vous"
+        },
+        {
+          "hanzi": "还",
+          "translation": "aussi"
+        },
+        {
+          "hanzi": "要",
+          "translation": "vouloir"
+        },
+        {
+          "hanzi": "汤",
+          "translation": "soupe"
+        },
+        {
+          "hanzi": "吗",
+          "translation": "particule interrogative"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "老师",
+      "speakerTranslation": "Professeur"
+    },
+    {
+      "translation": "Oui, je voudrais un bol de soupe.",
+      "words": [
+        {
+          "hanzi": "要",
+          "translation": "oui"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "，",
+          "translation": "",
+          "virtual": true
+        },
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "要",
+          "translation": "vouloir"
+        },
+        {
+          "hanzi": "一",
+          "translation": "un"
+        },
+        {
+          "hanzi": "碗",
+          "translation": "bol"
+        },
+        {
+          "hanzi": "汤",
+          "translation": "soupe"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小明",
+      "speakerTranslation": "Xiaoming"
+    },
+    {
+      "translation": "Je n’en veux pas, merci.",
+      "words": [
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "不",
+          "translation": "ne…pas"
+        },
+        {
+          "hanzi": "要",
+          "translation": "vouloir"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "，",
+          "translation": "",
+          "virtual": true
+        },
+        {
+          "hanzi": "谢谢",
+          "translation": "merci"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小红",
+      "speakerTranslation": "Xiaohong"
+    }
+  ]
+}
