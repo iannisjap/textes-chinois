@@ -16,7 +16,7 @@
       "translation": "cantine"
     }
   ],
-  "level": "",
+  "level": "hsk1",
   "sentences": [
     {
       "translation": "Aujourd’hui, qu’est-ce que vous voulez manger ?",
@@ -131,11 +131,6 @@
           "translation": ""
         },
         {
-          "hanzi": "，",
-          "translation": "",
-          "virtual": true
-        },
-        {
           "hanzi": "你们",
           "translation": "vous"
         },
@@ -173,11 +168,6 @@
         {
           "hanzi": "，",
           "translation": ""
-        },
-        {
-          "hanzi": "，",
-          "translation": "",
-          "virtual": true
         },
         {
           "hanzi": "我",
@@ -227,11 +217,6 @@
           "translation": ""
         },
         {
-          "hanzi": "，",
-          "translation": "",
-          "virtual": true
-        },
-        {
           "hanzi": "谢谢",
           "translation": "merci"
         },
@@ -243,5 +228,8 @@
       "speaker": "小红",
       "speakerTranslation": "Xiaohong"
     }
-  ]
+  ],
+  "serie": "nourriture",
+  "rate": "-40%",
+  "markup": "<titre traduction=\"À la cantine de l’école\">在{à} 学校{école} 食堂{cantine}</titre>\n\n<dialogue personnage=\"老师\" traduction-personnage=\"Professeur\" traduction=\"Aujourd’hui, qu’est-ce que vous voulez manger ?\">\n今天{aujourd’hui} 你们{vous} 想{vouloir} 吃{manger} 什么{quoi} ？\n</dialogue>\n\n<dialogue personnage=\"小明\" traduction-personnage=\"Xiaoming\" traduction=\"Je voudrais du riz et du poulet.\">\n我{je} 想{vouloir} 吃{manger} 米饭{riz cuit} 和{et} 鸡肉{poulet} 。\n</dialogue>\n\n<dialogue personnage=\"小红\" traduction-personnage=\"Xiaohong\" traduction=\"Je voudrais des nouilles et des légumes.\">\n我{je} 想{vouloir} 吃{manger} 面条{nouilles} 和{et} 菜{légumes} 。\n</dialogue>\n\n<dialogue personnage=\"老师\" traduction-personnage=\"Professeur\" traduction=\"Très bien. Vous voulez aussi de la soupe ?\">\n好{d’accord} 。 <pause/> 你们{vous} 还{aussi} 要{vouloir} 汤{soupe} 吗{particule interrogative} ？\n</dialogue>\n\n<dialogue personnage=\"小明\" traduction-personnage=\"Xiaoming\" traduction=\"Oui, je voudrais un bol de soupe.\">\n要{oui} ， <pause/> 我{je} 要{vouloir} 一{un} 碗{bol} 汤{soupe} 。\n</dialogue>\n\n<dialogue personnage=\"小红\" traduction-personnage=\"Xiaohong\" traduction=\"Je n’en veux pas, merci.\">\n我{je} 不{ne…pas} 要{vouloir} ， <pause/> 谢谢{merci} 。\n</dialogue>"
 }

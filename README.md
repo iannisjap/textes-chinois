@@ -66,7 +66,7 @@ texte à la main :
 1. **Écrire le fichier source** dans `textes-source/mon-texte.json` :
    un texte segmenté en phrases, chaque phrase segmentée en mots, avec la
    traduction française de la phrase et la traduction contextuelle de
-   chaque mot (voir [textes-source/exemple.json](textes-source/exemple.json)
+   chaque mot (voir [textes-source/ma-journee.json](textes-source/ma-journee.json)
    comme modèle). Le pinyin, les tons, et les caractères traditionnels sont
    calculés automatiquement — pas besoin de les écrire à la main.
 

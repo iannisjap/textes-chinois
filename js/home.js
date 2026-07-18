@@ -19,55 +19,95 @@ async function toggleEditorLink() {
   }
 }
 
+let catalog = [];
+let currentLevel = ''; // '' = tous les niveaux
+
 function textCard(entry) {
   const a = document.createElement('a');
   a.className = 'text-card';
   a.href = `reader.html?id=${encodeURIComponent(entry.id)}`;
   a.innerHTML = `
-    <div>
-      <div class="text-card-title">${entry.title}</div>
-      <div class="text-card-sub">${entry.titleTranslation || ''}</div>
+    <div class="text-card-title">${entry.title}</div>
+    <div class="text-card-sub">${entry.titleTranslation || ''}</div>
+    <div class="text-card-meta">
+      <span>${entry.level || ''}</span>
+      <span>${formatDuration(entry.duration || 0)}</span>
     </div>
-    <div class="text-card-meta">${entry.level || ''}<br>${formatDuration(entry.duration || 0)}</div>
   `;
   return a;
+}
+
+function renderFilter() {
+  const bar = document.getElementById('level-filter');
+  const levels = [...new Set(catalog.map((e) => e.level).filter(Boolean))]
+    .sort((a, b) => a.localeCompare(b, 'fr', { numeric: true }));
+  if (!levels.length) {
+    bar.hidden = true;
+    return;
+  }
+  bar.hidden = false;
+  bar.innerHTML = '';
+  for (const level of ['', ...levels]) {
+    const btn = document.createElement('button');
+    btn.className = 'filter-chip';
+    btn.type = 'button';
+    btn.textContent = level || 'Tous';
+    btn.classList.toggle('active', level === currentLevel);
+    btn.addEventListener('click', () => {
+      currentLevel = level;
+      renderFilter();
+      renderList();
+    });
+    bar.appendChild(btn);
+  }
+}
+
+function renderList() {
+  const list = document.getElementById('text-list');
+  const entries = currentLevel ? catalog.filter((e) => e.level === currentLevel) : catalog;
+  if (!entries.length) {
+    list.innerHTML = '<p class="loading">Aucun texte pour ce niveau.</p>';
+    return;
+  }
+
+  // Groupe par série (dossier). Les textes sans série sont regroupés en
+  // dernier, sans en-tête si aucune série n'existe.
+  const groups = new Map();
+  for (const entry of entries) {
+    const key = entry.serie || '';
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(entry);
+  }
+  const keys = [...groups.keys()].sort((a, b) => {
+    if (!a) return 1;
+    if (!b) return -1;
+    return a.localeCompare(b, 'fr');
+  });
+
+  list.innerHTML = '';
+  const hasSeries = keys.some((k) => k);
+  for (const key of keys) {
+    if (hasSeries) {
+      const h = document.createElement('h2');
+      h.className = 'serie-heading';
+      h.textContent = key || 'Autres textes';
+      list.appendChild(h);
+    }
+    for (const entry of groups.get(key)) list.appendChild(textCard(entry));
+  }
 }
 
 async function loadCatalog() {
   const list = document.getElementById('text-list');
   try {
     const res = await fetch('data/catalog.json');
-    const catalog = await res.json();
+    catalog = await res.json();
     if (!catalog.length) {
       list.innerHTML = '<p class="loading">Aucun texte disponible pour le moment.</p>';
       return;
     }
-
-    // Groupe par série (dossier). Les textes sans série sont regroupés en
-    // dernier, sans en-tête si aucune série n'existe.
-    const groups = new Map();
-    for (const entry of catalog) {
-      const key = entry.serie || '';
-      if (!groups.has(key)) groups.set(key, []);
-      groups.get(key).push(entry);
-    }
-    const keys = [...groups.keys()].sort((a, b) => {
-      if (!a) return 1;
-      if (!b) return -1;
-      return a.localeCompare(b, 'fr');
-    });
-
-    list.innerHTML = '';
-    const hasSeries = keys.some((k) => k);
-    for (const key of keys) {
-      if (hasSeries) {
-        const h = document.createElement('h2');
-        h.className = 'serie-heading';
-        h.textContent = key || 'Autres textes';
-        list.appendChild(h);
-      }
-      for (const entry of groups.get(key)) list.appendChild(textCard(entry));
-    }
+    renderFilter();
+    renderList();
   } catch (err) {
     list.innerHTML = '<p class="loading">Impossible de charger le catalogue de textes.</p>';
     console.error(err);

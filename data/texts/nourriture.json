@@ -3,6 +3,7 @@
   "title": "早餐",
   "titleTranslation": "Le petit-déjeuner",
   "level": "",
+  "serie": "nourriture",
   "audio": "audio/nourriture.mp3",
   "duration": 22.032,
   "sentences": [

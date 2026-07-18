@@ -1,0 +1,87 @@
+{
+  "id": "xiao-dui-hua",
+  "title": "小对话",
+  "titleTranslation": "Un petit dialogue",
+  "titleWords": [
+    {
+      "hanzi": "小",
+      "translation": "petit"
+    },
+    {
+      "hanzi": "对话",
+      "translation": "dialogue"
+    }
+  ],
+  "level": "",
+  "sentences": [
+    {
+      "translation": "Bonjour ! Comment vas-tu aujourd’hui ?",
+      "words": [
+        {
+          "hanzi": "你",
+          "translation": "tu"
+        },
+        {
+          "hanzi": "好",
+          "translation": "bien"
+        },
+        {
+          "hanzi": "！",
+          "translation": ""
+        },
+        {
+          "hanzi": "你",
+          "translation": "tu"
+        },
+        {
+          "hanzi": "今天",
+          "translation": "aujourd’hui"
+        },
+        {
+          "hanzi": "怎么样",
+          "translation": "comment vas-tu"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "小明",
+      "speakerTranslation": "Xiaoming"
+    },
+    {
+      "translation": "Je vais très bien, merci.",
+      "words": [
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "很",
+          "translation": "très"
+        },
+        {
+          "hanzi": "好",
+          "translation": "bien"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "谢谢",
+          "translation": "merci"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小丽",
+      "speakerTranslation": "Xiaoli"
+    }
+  ],
+  "serie": "dossier 1",
+  "rate": "-40%",
+  "markup": "<titre traduction=\"Un petit dialogue\">小{petit} 对话{dialogue}</titre>\n\n<dialogue personnage=\"小明\" traduction-personnage=\"Xiaoming\" traduction=\"Bonjour ! Comment vas-tu aujourd’hui ?\">\n你{tu} 好{bien}！<pause/> 你{tu} 今天{aujourd’hui} 怎么样{comment vas-tu}？\n</dialogue>\n\n<dialogue personnage=\"小丽\" traduction-personnage=\"Xiaoli\" traduction=\"Je vais très bien, merci.\">\n我{je} 很{très} 好{bien}， 谢谢{merci}。\n</dialogue>"
+}

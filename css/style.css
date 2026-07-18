@@ -77,20 +77,55 @@ body {
   font-size: 0.9rem;
 }
 
+/* Barre de filtre par niveau */
+.level-filter {
+  max-width: 1020px;
+  margin: 0 auto 1.25rem;
+  padding: 0 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+}
+.filter-chip {
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--card-bg);
+  color: var(--fg-muted);
+  padding: 0.35rem 0.9rem;
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+.filter-chip:hover { border-color: var(--accent); }
+.filter-chip.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: white;
+}
+
+/* Grille de textes : 3 cases par ligne (2 puis 1 sur petits écrans) */
 .home-list {
-  max-width: 640px;
+  max-width: 1020px;
   margin: 0 auto;
   padding: 0 1.25rem 3rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.9rem;
+  align-items: stretch;
+}
+.home-list .serie-heading, .home-list .loading { grid-column: 1 / -1; }
+@media (max-width: 840px) {
+  .home-list { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 540px) {
+  .home-list { grid-template-columns: 1fr; }
 }
 
 .text-card {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 1rem;
+  flex-direction: column;
+  gap: 0.3rem;
   background: var(--card-bg);
   border: 1px solid var(--border);
   border-radius: 12px;
@@ -101,8 +136,15 @@ body {
 }
 .text-card:hover { border-color: var(--accent); transform: translateY(-1px); }
 .text-card-title { font-size: 1.3rem; font-weight: 500; }
-.text-card-sub { color: var(--fg-muted); font-size: 0.9rem; margin-top: 0.15rem; }
-.text-card-meta { font-size: 0.8rem; color: var(--fg-muted); white-space: nowrap; }
+.text-card-sub { color: var(--fg-muted); font-size: 0.9rem; flex: 1; }
+.text-card-meta {
+  font-size: 0.8rem;
+  color: var(--fg-muted);
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-top: 0.35rem;
+}
 .loading { color: var(--fg-muted); text-align: center; padding: 2rem; }
 
 /* ---------- Bandeau sticky ---------- */

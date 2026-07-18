@@ -26,11 +26,6 @@
           "translation": ""
         },
         {
-          "hanzi": "，",
-          "translation": "",
-          "virtual": true
-        },
-        {
           "hanzi": "你",
           "translation": "tu"
         },
@@ -84,11 +79,6 @@
         {
           "hanzi": "，",
           "translation": ""
-        },
-        {
-          "hanzi": "，",
-          "translation": "",
-          "virtual": true
         },
         {
           "hanzi": "还",
@@ -149,11 +139,6 @@
           "translation": ""
         },
         {
-          "hanzi": "，",
-          "translation": "",
-          "virtual": true
-        },
-        {
           "hanzi": "我",
           "translation": "je"
         },
@@ -208,5 +193,8 @@
       "speaker": "小明",
       "speakerTranslation": "Xiaoming"
     }
-  ]
+  ],
+  "serie": "nourriture",
+  "rate": "-40%",
+  "markup": "<titre traduction=\"Le petit-déjeuner\">早餐{petit-déjeuner}</titre>\n\n<dialogue personnage=\"小明\" traduction-personnage=\"Xiaoming\" traduction=\"Bonjour ! Qu’est-ce que tu manges au petit-déjeuner ?\">\n你{tu} 好{bien} ！ <pause/> 你{tu} 早饭{petit-déjeuner} 吃{manger} 什么{quoi} ？\n</dialogue>\n\n<dialogue personnage=\"小红\" traduction-personnage=\"Xiaohong\" traduction=\"Je mange du pain et un œuf, et je bois du lait.\">\n我{je} 吃{manger} 面包{pain} 和{et} 一个{un} 鸡蛋{œuf} ， <pause/> 还{aussi} 喝{boire} 牛奶{lait} 。\n</dialogue>\n\n<dialogue personnage=\"小明\" traduction-personnage=\"Xiaoming\" traduction=\"Tu bois du thé ?\">\n你{tu} 喝{boire} 茶{thé} 吗{particule interrogative} ？\n</dialogue>\n\n<dialogue personnage=\"小红\" traduction-personnage=\"Xiaohong\" traduction=\"Non, le matin je ne bois pas de thé.\">\n不{non} ， <pause/> 我{je} 早上{matin} 不{ne…pas} 喝{boire} 茶{thé} 。\n</dialogue>\n\n<dialogue personnage=\"小明\" traduction-personnage=\"Xiaoming\" traduction=\"Moi, j’aime boire du thé.\">\n我{je} 喜欢{aimer} 喝{boire} 茶{thé} 。\n</dialogue>"
 }
