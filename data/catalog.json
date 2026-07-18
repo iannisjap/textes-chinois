@@ -29,7 +29,7 @@
     "id": "nourriture",
     "title": "早餐",
     "titleTranslation": "Le petit-déjeuner",
-    "level": "",
+    "level": "HSK 1",
     "serie": "nourriture",
     "duration": 22.032,
     "file": "texts/nourriture.json"
