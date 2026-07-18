@@ -20,7 +20,26 @@ async function toggleEditorLink() {
 }
 
 let catalog = [];
-let currentLevel = ''; // '' = tous les niveaux
+let currentCategory = ''; // '' = toutes les catégories
+let currentHsk = null; // null = tous les HSK de la catégorie active
+
+// Catégories pédagogiques, dérivées du niveau HSK du texte :
+//   Débutant = HSK 1-2, Intermédiaire = HSK 3-4, Avancé = HSK 5-6,
+//   Expert = textes sans niveau HSK renseigné.
+const CATEGORY_ORDER = ['Débutant', 'Intermédiaire', 'Avancé', 'Expert'];
+
+function hskOf(level) {
+  const m = /([1-6])/.exec(level || '');
+  return m ? parseInt(m[1], 10) : null;
+}
+
+function categoryOf(entry) {
+  const n = hskOf(entry.level);
+  if (n === null) return 'Expert';
+  if (n <= 2) return 'Débutant';
+  if (n <= 4) return 'Intermédiaire';
+  return 'Avancé';
+}
 
 function textCard(entry) {
   const a = document.createElement('a');
@@ -37,44 +56,66 @@ function textCard(entry) {
   return a;
 }
 
-const LEVEL_ORDER = ['Débutant', 'Intermédiaire', 'Avancé', 'Expert'];
+function filterChip(label, active, onClick) {
+  const btn = document.createElement('button');
+  btn.className = 'filter-chip';
+  btn.type = 'button';
+  btn.textContent = label;
+  btn.classList.toggle('active', active);
+  btn.addEventListener('click', onClick);
+  return btn;
+}
 
 function renderFilter() {
   const bar = document.getElementById('level-filter');
-  const levels = [...new Set(catalog.map((e) => e.level).filter(Boolean))]
-    .sort((a, b) => {
-      // ordre pédagogique pour les niveaux connus, alphabétique pour le reste
-      const ia = LEVEL_ORDER.indexOf(a);
-      const ib = LEVEL_ORDER.indexOf(b);
-      if (ia !== -1 && ib !== -1) return ia - ib;
-      if (ia !== -1) return -1;
-      if (ib !== -1) return 1;
-      return a.localeCompare(b, 'fr', { numeric: true });
-    });
-  if (!levels.length) {
+  const present = new Set(catalog.map(categoryOf));
+  const categories = CATEGORY_ORDER.filter((c) => present.has(c));
+  if (categories.length < 2) {
     bar.hidden = true;
     return;
   }
   bar.hidden = false;
   bar.innerHTML = '';
-  for (const level of ['', ...levels]) {
-    const btn = document.createElement('button');
-    btn.className = 'filter-chip';
-    btn.type = 'button';
-    btn.textContent = level || 'Tous';
-    btn.classList.toggle('active', level === currentLevel);
-    btn.addEventListener('click', () => {
-      currentLevel = level;
+  for (const category of ['', ...categories]) {
+    bar.appendChild(filterChip(category || 'Tous', category === currentCategory, () => {
+      currentCategory = category;
+      currentHsk = null;
       renderFilter();
       renderList();
-    });
-    bar.appendChild(btn);
+    }));
+  }
+
+  // Sous-filtre : les niveaux HSK présents dans la catégorie active
+  // (ex. Débutant -> HSK 1 / HSK 2). Rien pour Expert (pas de HSK).
+  if (currentCategory && currentCategory !== 'Expert') {
+    const hskLevels = [...new Set(
+      catalog.filter((e) => categoryOf(e) === currentCategory).map((e) => hskOf(e.level))
+    )].filter((n) => n !== null).sort();
+    if (hskLevels.length > 1) {
+      const sub = document.createElement('div');
+      sub.className = 'sub-filter';
+      sub.appendChild(filterChip('Tous', currentHsk === null, () => {
+        currentHsk = null;
+        renderFilter();
+        renderList();
+      }));
+      for (const n of hskLevels) {
+        sub.appendChild(filterChip(`HSK ${n}`, currentHsk === n, () => {
+          currentHsk = n;
+          renderFilter();
+          renderList();
+        }));
+      }
+      bar.appendChild(sub);
+    }
   }
 }
 
 function renderList() {
   const list = document.getElementById('text-list');
-  const entries = currentLevel ? catalog.filter((e) => e.level === currentLevel) : catalog;
+  let entries = catalog;
+  if (currentCategory) entries = entries.filter((e) => categoryOf(e) === currentCategory);
+  if (currentHsk !== null) entries = entries.filter((e) => hskOf(e.level) === currentHsk);
   if (!entries.length) {
     list.innerHTML = '<p class="loading">Aucun texte pour ce niveau.</p>';
     return;

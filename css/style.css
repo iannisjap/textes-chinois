@@ -525,3 +525,13 @@ rt.tone-mark {
   white-space: pre-wrap;
   color: var(--fg-muted);
 }
+
+/* Sous-filtre HSK affiché sous les catégories */
+.sub-filter {
+  flex-basis: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 0.4rem;
+}
+.sub-filter .filter-chip { font-size: 0.78rem; padding: 0.25rem 0.75rem; }

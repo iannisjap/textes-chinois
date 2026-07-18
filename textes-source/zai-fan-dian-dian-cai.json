@@ -1,0 +1,452 @@
+{
+  "id": "zai-fan-dian-dian-cai",
+  "title": "在饭店点菜",
+  "titleTranslation": "Commander au restaurant",
+  "titleWords": [
+    {
+      "hanzi": "在",
+      "translation": "à"
+    },
+    {
+      "hanzi": "饭店",
+      "translation": "restaurant"
+    },
+    {
+      "hanzi": "点菜",
+      "translation": "commander"
+    }
+  ],
+  "level": "HSK 1",
+  "sentences": [
+    {
+      "translation": "Voici le menu. Qu’est-ce que vous voulez manger ?",
+      "words": [
+        {
+          "hanzi": "这",
+          "translation": "ceci"
+        },
+        {
+          "hanzi": "是",
+          "translation": "être"
+        },
+        {
+          "hanzi": "菜单",
+          "translation": "menu"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        },
+        {
+          "hanzi": "你们",
+          "translation": "vous"
+        },
+        {
+          "hanzi": "要",
+          "translation": "vouloir"
+        },
+        {
+          "hanzi": "吃",
+          "translation": "manger"
+        },
+        {
+          "hanzi": "点儿",
+          "translation": "un peu de"
+        },
+        {
+          "hanzi": "什么",
+          "translation": "quoi"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "服务员",
+      "speakerTranslation": "Serveuse"
+    },
+    {
+      "translation": "Apportez-nous un canard laqué de Pékin et des œufs brouillés à la tomate.",
+      "words": [
+        {
+          "hanzi": "来",
+          "translation": "apporter"
+        },
+        {
+          "hanzi": "一",
+          "translation": "un"
+        },
+        {
+          "hanzi": "只",
+          "translation": "classificateur"
+        },
+        {
+          "hanzi": "北京",
+          "translation": "Pékin"
+        },
+        {
+          "hanzi": "烤鸭",
+          "translation": "canard laqué"
+        },
+        {
+          "hanzi": "、",
+          "translation": ""
+        },
+        {
+          "hanzi": "，",
+          "translation": "",
+          "virtual": true
+        },
+        {
+          "hanzi": "一",
+          "translation": "un"
+        },
+        {
+          "hanzi": "个",
+          "translation": "classificateur"
+        },
+        {
+          "hanzi": "西红柿",
+          "translation": "tomate"
+        },
+        {
+          "hanzi": "炒",
+          "translation": "faire sauter"
+        },
+        {
+          "hanzi": "鸡蛋",
+          "translation": "œufs"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小丽妈妈",
+      "speakerTranslation": "Maman de Xiaoli"
+    },
+    {
+      "translation": "Nous prendrons un plat froid : une salade de concombre.",
+      "words": [
+        {
+          "hanzi": "要",
+          "translation": "prendre"
+        },
+        {
+          "hanzi": "一",
+          "translation": "un"
+        },
+        {
+          "hanzi": "个",
+          "translation": "classificateur"
+        },
+        {
+          "hanzi": "凉菜",
+          "translation": "plat froid"
+        },
+        {
+          "hanzi": "——",
+          "translation": ""
+        },
+        {
+          "hanzi": "，",
+          "translation": "",
+          "virtual": true
+        },
+        {
+          "hanzi": "拌黄瓜",
+          "translation": "salade de concombre"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小丽",
+      "speakerTranslation": "Xiaoli"
+    },
+    {
+      "translation": "Et aussi une soupe aigre-piquante.",
+      "words": [
+        {
+          "hanzi": "再",
+          "translation": "aussi"
+        },
+        {
+          "hanzi": "要",
+          "translation": "prendre"
+        },
+        {
+          "hanzi": "一",
+          "translation": "un"
+        },
+        {
+          "hanzi": "个",
+          "translation": "classificateur"
+        },
+        {
+          "hanzi": "酸辣汤",
+          "translation": "soupe aigre-piquante"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "大龙",
+      "speakerTranslation": "Dalong"
+    },
+    {
+      "translation": "Que désirez-vous comme féculents ?",
+      "words": [
+        {
+          "hanzi": "主食",
+          "translation": "féculents"
+        },
+        {
+          "hanzi": "点",
+          "translation": "commander"
+        },
+        {
+          "hanzi": "什么",
+          "translation": "quoi"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "服务员",
+      "speakerTranslation": "Serveuse"
+    },
+    {
+      "translation": "Deux bols de riz et une assiette de raviolis.",
+      "words": [
+        {
+          "hanzi": "两",
+          "translation": "deux"
+        },
+        {
+          "hanzi": "碗",
+          "translation": "bols de"
+        },
+        {
+          "hanzi": "米饭",
+          "translation": "riz"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "一",
+          "translation": "une"
+        },
+        {
+          "hanzi": "盘",
+          "translation": "assiette de"
+        },
+        {
+          "hanzi": "饺子",
+          "translation": "raviolis"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小丽妈妈",
+      "speakerTranslation": "Maman de Xiaoli"
+    },
+    {
+      "translation": "Que voulez-vous boire ?",
+      "words": [
+        {
+          "hanzi": "喝",
+          "translation": "boire"
+        },
+        {
+          "hanzi": "点儿",
+          "translation": "un peu de"
+        },
+        {
+          "hanzi": "什么",
+          "translation": "quelle"
+        },
+        {
+          "hanzi": "饮料",
+          "translation": "boisson"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "服务员",
+      "speakerTranslation": "Serveuse"
+    },
+    {
+      "translation": "Je voudrais un verre de Coca. Vous préférez du Coca ou du thé ?",
+      "words": [
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "要",
+          "translation": "vouloir"
+        },
+        {
+          "hanzi": "一",
+          "translation": "un"
+        },
+        {
+          "hanzi": "杯",
+          "translation": "verre de"
+        },
+        {
+          "hanzi": "可乐",
+          "translation": "Coca"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "你们",
+          "translation": "vous"
+        },
+        {
+          "hanzi": "喝",
+          "translation": "boire"
+        },
+        {
+          "hanzi": "可乐",
+          "translation": "Coca"
+        },
+        {
+          "hanzi": "还是",
+          "translation": "ou bien"
+        },
+        {
+          "hanzi": "茶",
+          "translation": "thé"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "大龙",
+      "speakerTranslation": "Dalong"
+    },
+    {
+      "translation": "Un thé, et aussi une bouteille d’eau.",
+      "words": [
+        {
+          "hanzi": "来",
+          "translation": "apporter"
+        },
+        {
+          "hanzi": "一",
+          "translation": "une"
+        },
+        {
+          "hanzi": "杯",
+          "translation": "tasse de"
+        },
+        {
+          "hanzi": "茶",
+          "translation": "thé"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "再",
+          "translation": "aussi"
+        },
+        {
+          "hanzi": "要",
+          "translation": "prendre"
+        },
+        {
+          "hanzi": "一",
+          "translation": "une"
+        },
+        {
+          "hanzi": "瓶",
+          "translation": "bouteille de"
+        },
+        {
+          "hanzi": "水",
+          "translation": "eau"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小丽",
+      "speakerTranslation": "Xiaoli"
+    },
+    {
+      "translation": "Y a-t-il des aliments ou des saveurs que vous évitez ?",
+      "words": [
+        {
+          "hanzi": "有",
+          "translation": "avoir"
+        },
+        {
+          "hanzi": "什么",
+          "translation": "quelles"
+        },
+        {
+          "hanzi": "忌口",
+          "translation": "restrictions alimentaires"
+        },
+        {
+          "hanzi": "的",
+          "translation": "particule"
+        },
+        {
+          "hanzi": "吗",
+          "translation": "particule interrogative"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "服务员",
+      "speakerTranslation": "Serveuse"
+    },
+    {
+      "translation": "Pas trop épicé.",
+      "words": [
+        {
+          "hanzi": "别",
+          "translation": "ne pas"
+        },
+        {
+          "hanzi": "太",
+          "translation": "trop"
+        },
+        {
+          "hanzi": "辣",
+          "translation": "épicé"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小丽妈妈",
+      "speakerTranslation": "Maman de Xiaoli"
+    }
+  ],
+  "serie": "nourriture",
+  "rate": "-40%",
+  "markup": "<titre traduction=\"Commander au restaurant\">在{à} 饭店{restaurant} 点菜{commander}</titre>\n<dialogue personnage=\"服务员\" traduction-personnage=\"Serveuse\" traduction=\"Voici le menu. Qu’est-ce que vous voulez manger ?\">\n这{ceci} 是{être} 菜单{menu}。<pause/> 你们{vous} 要{vouloir} 吃{manger} 点儿{un peu de} 什么{quoi}？\n</dialogue>\n\n<dialogue personnage=\"小丽妈妈\" traduction-personnage=\"Maman de Xiaoli\" traduction=\"Apportez-nous un canard laqué de Pékin et des œufs brouillés à la tomate.\">\n来{apporter} 一{un} 只{classificateur} 北京{Pékin} 烤鸭{canard laqué}、<pause/> 一{un} 个{classificateur} 西红柿{tomate} 炒{faire sauter} 鸡蛋{œufs}。\n</dialogue>\n\n<dialogue personnage=\"小丽\" traduction-personnage=\"Xiaoli\" traduction=\"Nous prendrons un plat froid : une salade de concombre.\">\n要{prendre} 一{un} 个{classificateur} 凉菜{plat froid}——<pause/> 拌黄瓜{salade de concombre}。\n</dialogue>\n\n<dialogue personnage=\"大龙\" traduction-personnage=\"Dalong\" traduction=\"Et aussi une soupe aigre-piquante.\">\n再{aussi} 要{prendre} 一{un} 个{classificateur} 酸辣汤{soupe aigre-piquante}。\n</dialogue>\n\n<dialogue personnage=\"服务员\" traduction-personnage=\"Serveuse\" traduction=\"Que désirez-vous comme féculents ?\">\n主食{féculents} 点{commander} 什么{quoi}？\n</dialogue>\n\n<dialogue personnage=\"小丽妈妈\" traduction-personnage=\"Maman de Xiaoli\" traduction=\"Deux bols de riz et une assiette de raviolis.\">\n两{deux} 碗{bols de} 米饭{riz}，<pause/> 一{une} 盘{assiette de} 饺子{raviolis}。\n</dialogue>\n\n<dialogue personnage=\"服务员\" traduction-personnage=\"Serveuse\" traduction=\"Que voulez-vous boire ?\">\n喝{boire} 点儿{un peu de} 什么{quelle} 饮料{boisson}？\n</dialogue>\n\n<dialogue personnage=\"大龙\" traduction-personnage=\"Dalong\" traduction=\"Je voudrais un verre de Coca. Vous préférez du Coca ou du thé ?\">\n我{je} 要{vouloir} 一{un} 杯{verre de} 可乐{Coca}，<pause/> 你们{vous} 喝{boire} 可乐{Coca} 还是{ou bien} 茶{thé}？\n</dialogue>\n\n<dialogue personnage=\"小丽\" traduction-personnage=\"Xiaoli\" traduction=\"Un thé, et aussi une bouteille d’eau.\">\n来{apporter} 一{une} 杯{tasse de} 茶{thé}，<pause/> 再{aussi} 要{prendre} 一{une} 瓶{bouteille de} 水{eau}。\n</dialogue>\n\n<dialogue personnage=\"服务员\" traduction-personnage=\"Serveuse\" traduction=\"Y a-t-il des aliments ou des saveurs que vous évitez ?\">\n有{avoir} 什么{quelles} 忌口{restrictions alimentaires} 的{particule} 吗{particule interrogative}？\n</dialogue>\n\n<dialogue personnage=\"小丽妈妈\" traduction-personnage=\"Maman de Xiaoli\" traduction=\"Pas trop épicé.\">\n别{ne pas} 太{trop} 辣{épicé}。\n</dialogue>"
+}

@@ -20,7 +20,7 @@
     "id": "iii",
     "title": "在学校食堂",
     "titleTranslation": "À la cantine de l’école",
-    "level": "hsk1",
+    "level": "HSK 1",
     "serie": "nourriture",
     "duration": 25.056,
     "file": "texts/iii.json"
@@ -33,5 +33,14 @@
     "serie": "nourriture",
     "duration": 22.032,
     "file": "texts/nourriture.json"
+  },
+  {
+    "id": "zai-fan-dian-dian-cai",
+    "title": "在饭店点菜",
+    "titleTranslation": "Commander au restaurant",
+    "level": "HSK 1",
+    "serie": "nourriture",
+    "duration": 47.688,
+    "file": "texts/zai-fan-dian-dian-cai.json"
   }
 ]
