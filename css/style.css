@@ -258,8 +258,18 @@ rt {
 /* Les seuls accents de ton sont très courts. Une ligne compacte évite que
    Ruby les éloigne des hanzi quand leur taille est augmentée. */
 rt.tone-mark {
-  line-height: 0.4;
-  transform: translateY(0.18em);
+  /* Les accents seuls sont bien plus petits qu'une syllabe pinyin : on les
+     agrandit par rapport à la taille de pinyin choisie. */
+  font-size: calc(var(--pinyin-size, 42%) * 1.8);
+  line-height: 0.25;
+}
+/* Les transforms sont ignorés sur rt (ruby-text) : c'est le span interne,
+   en inline-block, qui descend le glyphe vers les caractères chinois. Les
+   accents (ˉˊˇˋ) sont dessinés en haut de leur cadratin, d'où le décalage
+   important nécessaire pour les coller visuellement aux hanzi. */
+rt.tone-mark span {
+  display: inline-block;
+  transform: translateY(0.55em);
 }
 
 /* ---------- Lecteur audio ---------- */

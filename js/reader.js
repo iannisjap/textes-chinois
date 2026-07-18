@@ -101,8 +101,18 @@ function appendWordCharacters(wordEl, word, prefs) {
       hanziSpan.className = 'char-hanzi';
       hanziSpan.textContent = ch;
       const rt = document.createElement('rt');
-      if (prefs.pinyinStyle === 'tone-mark') rt.className = 'tone-mark';
-      rt.textContent = pinyin;
+      if (prefs.pinyinStyle === 'tone-mark') {
+        // Le glyphe accent est enveloppé dans un span : les transforms CSS
+        // sont ignorés sur les éléments ruby-text (rt), mais pas sur un
+        // inline-block interne — nécessaire pour rapprocher l'accent des
+        // caractères chinois (voir rt.tone-mark span dans style.css).
+        rt.className = 'tone-mark';
+        const glyph = document.createElement('span');
+        glyph.textContent = pinyin;
+        rt.appendChild(glyph);
+      } else {
+        rt.textContent = pinyin;
+      }
       ruby.appendChild(hanziSpan);
       ruby.appendChild(rt);
       charEl.appendChild(ruby);
