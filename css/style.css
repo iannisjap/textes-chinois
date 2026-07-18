@@ -206,6 +206,7 @@ body {
 
 .sentence {
   display: inline;
+  cursor: pointer;
 }
 .speaker-label {
   color: var(--accent);
@@ -239,7 +240,7 @@ body {
 
 .punctuation {
   display: inline-block;
-  cursor: default;
+  cursor: pointer;
 }
 
 .char {

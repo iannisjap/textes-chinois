@@ -152,6 +152,9 @@ function renderText() {
     const sEl = document.createElement('span');
     sEl.className = 'sentence';
     sEl.dataset.index = String(sIndex);
+    sEl.addEventListener('pointerdown', () => {
+      document.getElementById('audio').currentTime = sentence.start;
+    });
 
     sentence.words.forEach((word, wIndex) => {
       const isPunctuation = word.tones.every((tone) => tone === null || tone === undefined);
@@ -169,6 +172,7 @@ function renderText() {
         // la masque. Pas de croix.
         wordEl.addEventListener('pointerdown', (e) => {
           e.preventDefault();
+          e.stopPropagation();
           onWordPress(sIndex, wIndex, wordEl);
         });
         wordEl.addEventListener('contextmenu', (e) => e.preventDefault());
