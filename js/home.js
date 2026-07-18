@@ -37,10 +37,20 @@ function textCard(entry) {
   return a;
 }
 
+const LEVEL_ORDER = ['Débutant', 'Intermédiaire', 'Avancé', 'Expert'];
+
 function renderFilter() {
   const bar = document.getElementById('level-filter');
   const levels = [...new Set(catalog.map((e) => e.level).filter(Boolean))]
-    .sort((a, b) => a.localeCompare(b, 'fr', { numeric: true }));
+    .sort((a, b) => {
+      // ordre pédagogique pour les niveaux connus, alphabétique pour le reste
+      const ia = LEVEL_ORDER.indexOf(a);
+      const ib = LEVEL_ORDER.indexOf(b);
+      if (ia !== -1 && ib !== -1) return ia - ib;
+      if (ia !== -1) return -1;
+      if (ib !== -1) return 1;
+      return a.localeCompare(b, 'fr', { numeric: true });
+    });
   if (!levels.length) {
     bar.hidden = true;
     return;
