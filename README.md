@@ -1,28 +1,67 @@
 # Lecteur de textes chinois
 
-Site statique de lecture de textes en chinois mandarin avec audio synchronisé,
+Site de lecture de textes en chinois mandarin avec audio synchronisé,
 pinyin, coloration des tons, et bascule simplifié/traditionnel.
+
+Deux modes :
+
+- **En local** : le serveur `tools/local_server.py` sert le site ET une API
+  d'édition — création, modification, suppression de textes depuis
+  `editeur.html`, plus un bouton de publication.
+- **En public** : la version statique (lecture seule, sans éditeur) est
+  poussée sur GitHub (`iannisjap/textes-chinois`) via le bouton « Publier »
+  de l'éditeur. Le `.gitignore` exclut `editeur.html`, `js/editor.js` et
+  `tools/` du dépôt, et le lien « Créer un texte en local » de l'accueil se
+  masque automatiquement quand l'API locale ne répond pas.
 
 ## Structure
 
 ```
 site/
-  index.html          page d'accueil (liste des textes)
+  index.html          page d'accueil (textes groupés par série)
   reader.html          page de lecture
+  editeur.html         éditeur local (création/édition/suppression/publication)
   css/style.css
   js/home.js            logique de la page d'accueil
   js/reader.js          logique de lecture (rendu texte, audio, options)
+  js/editor.js          logique de l'éditeur local
   data/catalog.json     liste des textes disponibles (générée automatiquement)
   data/texts/<id>.json  texte structuré (schéma détaillé plus bas)
   data/audio/<id>.mp3   audio unique du texte, généré par le pipeline
-  textes-source/        fichiers source « simples » (à écrire pour un nouveau texte)
+  textes-source/        sources éditables (markup, série, vitesse) — gérées par l'éditeur
   tools/build_text.py   génère audio + JSON final à partir d'un fichier source
+  tools/local_server.py serveur local : site + API d'édition + publication git
 ```
 
-Le site est 100% statique (HTML/CSS/JS vanilla) : il suffit de le déployer
-tel quel sur Netlify (ou n'importe quel hébergeur statique).
+## Utilisation quotidienne (éditeur local)
 
-## Ajouter un nouveau texte
+```zsh
+cd site
+../pipeline-texte-vers-mp3/.venv-tts/bin/python tools/local_server.py
+# puis ouvrir http://127.0.0.1:8743/editeur.html
+```
+
+Dans l'éditeur :
+
+- **Créer** : remplir le markup (balises `<titre>`, `<phrase>`, `<dialogue>`,
+  `<pause/>` — aide intégrée dans la page) et cliquer « Générer ».
+  L'**identifiant est déduit automatiquement du titre** (pinyin :
+  我的一天 → `wo-de-yi-tian`), pas besoin de le choisir.
+- **Série / dossier** : champ libre avec autocomplétion des séries
+  existantes ; l'accueil et l'éditeur regroupent les textes par série.
+- **Vitesse de diction** : choix de 0.5× à 1× (défaut 0.6×), mémorisée par
+  texte et réutilisée à chaque régénération.
+- **Modifier** : bouton « Modifier » d'un texte → le formulaire se remplit
+  (markup, série, niveau, vitesse) ; « Générer » régénère JSON + audio.
+- **Supprimer** : bouton « Supprimer » (avec confirmation) — efface la
+  source, le JSON, l'audio et l'entrée du catalogue.
+- **Publier** : commit + push de la version statique vers
+  `github.com/iannisjap/textes-chinois` (message de commit facultatif).
+
+## Ajouter un nouveau texte à la main (sans l'éditeur)
+
+L'éditeur ci-dessus est la méthode normale. Il reste possible de créer un
+texte à la main :
 
 1. **Écrire le fichier source** dans `textes-source/mon-texte.json` :
    un texte segmenté en phrases, chaque phrase segmentée en mots, avec la
@@ -150,34 +189,22 @@ Ce mot est envoyé au moteur TTS (donc audible comme une pause) mais
 lecteur ne le voit jamais. Place-le entre deux mots de la liste `words` de
 la phrase source, à l'endroit où tu veux la respiration.
 
-## Prévisualiser en local
+## Serveur local et publication
 
-```zsh
-cd site
-npx http-server -p 8743 -c-1
-```
+Le serveur local (`tools/local_server.py`, lancé avec le venv du pipeline —
+voir « Utilisation quotidienne ») sert le site sur `http://127.0.0.1:8743`
+avec support des requêtes HTTP Range (indispensables pour le seek audio :
+clic sur un mot, barre de progression), et expose l'API d'édition, limitée à
+la machine locale.
 
-Puis ouvrir `http://localhost:8743`.
+La publication (`bouton « Publier »` de l'éditeur, ou `git push` à la main
+depuis `site/`) pousse la version statique sur
+`github.com/iannisjap/textes-chinois`. Ce dépôt est en lecture seule pour les
+visiteurs : `.gitignore` en exclut l'éditeur (`editeur.html`, `js/editor.js`)
+et les outils (`tools/`) ; GitHub Pages (ou tout hébergeur statique, qui
+supportent les Range requests nativement) peut servir ce dépôt tel quel.
 
-**Important** : ne pas utiliser `python3 -m http.server` pour tester — il ne
-supporte pas les requêtes HTTP Range, ce qui casse le déplacement dans la
-barre de progression audio. Netlify supporte les Range requests nativement,
-donc ce n'est un problème qu'en local ; `http-server` (ou `npx serve`) les
-supporte aussi.
-
-## Éditeur et génération en local
-
-Pour créer un texte depuis le navigateur, lance le serveur local avec le même
-environnement Python que le générateur :
-
-```zsh
-cd site
-../pipeline-texte-vers-mp3/.venv-tts/bin/python tools/local_server.py
-```
-
-Ouvre ensuite `http://127.0.0.1:8743/editeur.html`. Le serveur est limité à
-la machine locale ; il écrit le fichier source, génère l'audio et met à jour
-le catalogue.
+## Format du markup de l'éditeur
 
 Dans l'éditeur, les espaces séparent les mots cliquables et
 `每天{chaque jour}` donne une traduction au mot `每天`. Les blocs acceptés sont :
