@@ -148,7 +148,6 @@ function renderText() {
       if (sentence.speakerWord) {
         appendWordCharacters(speakerEl, sentence.speakerWord, prefs);
         speakerEl.addEventListener('pointerdown', (e) => {
-          e.preventDefault();
           showWordInfo(sentence.speakerWord);
         });
         speakerEl.addEventListener('pointerup', hideWordInfo);
@@ -182,7 +181,6 @@ function renderText() {
         // pointerdown l'affiche, le relâchement (géré globalement, cf. plus bas)
         // la masque. Pas de croix.
         wordEl.addEventListener('pointerdown', (e) => {
-          e.preventDefault();
           e.stopPropagation();
           onWordPress(sIndex, wIndex, wordEl);
         });

@@ -211,7 +211,8 @@ body {
   color: var(--accent);
   font-weight: 600;
   cursor: pointer;
-  user-select: none;
+  user-select: text;
+  -webkit-user-select: text;
 }
 /* Le fond est un calque explicitement placé derrière les hanzi : il ne peut
    jamais recouvrir les traits des caractères, ni le pinyin. */
@@ -235,8 +236,8 @@ body {
 .word {
   display: inline-block;
   cursor: pointer;
-  user-select: none;
-  -webkit-user-select: none;
+  user-select: text;
+  -webkit-user-select: text;
   touch-action: manipulation;
 }
 /* Retour visuel du mot pressé : même bande, teintée accent (pas de contour). */
