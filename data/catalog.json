@@ -51,5 +51,14 @@
     "serie": "salutations",
     "duration": 107.112,
     "file": "texts/peng-you-zhi-jian-de-wen-hou.json"
+  },
+  {
+    "id": "xiao-lin-de-xin-sheng-huo",
+    "title": "小林的新生活",
+    "titleTranslation": "La nouvelle vie de Xiaolin",
+    "level": "HSK 2",
+    "serie": "dossier 2",
+    "duration": 824.064,
+    "file": "texts/xiao-lin-de-xin-sheng-huo.json"
   }
 ]

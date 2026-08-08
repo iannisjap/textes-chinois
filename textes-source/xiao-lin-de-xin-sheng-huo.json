@@ -1,0 +1,5754 @@
+{
+  "id": "xiao-lin-de-xin-sheng-huo",
+  "title": "小林的新生活",
+  "titleTranslation": "La nouvelle vie de Xiaolin",
+  "titleWords": [
+    {
+      "hanzi": "小林",
+      "translation": ""
+    },
+    {
+      "hanzi": "的",
+      "translation": ""
+    },
+    {
+      "hanzi": "新",
+      "translation": ""
+    },
+    {
+      "hanzi": "生活",
+      "translation": ""
+    }
+  ],
+  "level": "HSK 2",
+  "sentences": [
+    {
+      "translation": "En septembre de cette année, Xiaolin arrive à Pékin pour étudier le chinois.",
+      "words": [
+        {
+          "hanzi": "今年",
+          "translation": "cette année"
+        },
+        {
+          "hanzi": "九月",
+          "translation": "septembre"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "小林",
+          "translation": "Xiaolin"
+        },
+        {
+          "hanzi": "来",
+          "translation": "venir"
+        },
+        {
+          "hanzi": "北京",
+          "translation": "Pékin"
+        },
+        {
+          "hanzi": "学习",
+          "translation": "étudier"
+        },
+        {
+          "hanzi": "中文",
+          "translation": "chinois"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Il est étudiant, grand, un peu mince, avec les cheveux courts et des lunettes.",
+      "words": [
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "是",
+          "translation": "être"
+        },
+        {
+          "hanzi": "学生",
+          "translation": "étudiant"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "个子",
+          "translation": "taille"
+        },
+        {
+          "hanzi": "高",
+          "translation": "grand"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "有点儿",
+          "translation": "un peu"
+        },
+        {
+          "hanzi": "瘦",
+          "translation": "mince"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "头发",
+          "translation": "cheveux"
+        },
+        {
+          "hanzi": "短",
+          "translation": "courts"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "戴",
+          "translation": "porter"
+        },
+        {
+          "hanzi": "眼镜",
+          "translation": "lunettes"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Lundi matin, il va en cours et rencontre Zhang Li.",
+      "words": [
+        {
+          "hanzi": "星期一",
+          "translation": "lundi"
+        },
+        {
+          "hanzi": "上午",
+          "translation": "matinée"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "去",
+          "translation": "aller"
+        },
+        {
+          "hanzi": "上课",
+          "translation": "aller en cours"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "见到",
+          "translation": "rencontrer"
+        },
+        {
+          "hanzi": "张丽",
+          "translation": "Zhang Li"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Comment ça va ces derniers temps ?",
+      "words": [
+        {
+          "hanzi": "最近",
+          "translation": "ces derniers temps"
+        },
+        {
+          "hanzi": "怎么样",
+          "translation": "comment ça va"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "张丽",
+      "speakerTranslation": "Zhang Li"
+    },
+    {
+      "translation": "Très bien. Je viens d'arriver à Pékin.",
+      "words": [
+        {
+          "hanzi": "很好",
+          "translation": "très bien"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        },
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "刚",
+          "translation": "venir de"
+        },
+        {
+          "hanzi": "来",
+          "translation": "venir"
+        },
+        {
+          "hanzi": "北京",
+          "translation": "Pékin"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小林",
+      "speakerTranslation": "Xiaolin"
+    },
+    {
+      "translation": "Quels sont tes loisirs ?",
+      "words": [
+        {
+          "hanzi": "你",
+          "translation": "tu"
+        },
+        {
+          "hanzi": "的",
+          "translation": "de"
+        },
+        {
+          "hanzi": "爱好",
+          "translation": "loisirs"
+        },
+        {
+          "hanzi": "是",
+          "translation": "être"
+        },
+        {
+          "hanzi": "什么",
+          "translation": "quoi"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "张丽",
+      "speakerTranslation": "Zhang Li"
+    },
+    {
+      "translation": "J'aime courir, nager, faire du vélo et la photographie.",
+      "words": [
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "喜欢",
+          "translation": "aimer"
+        },
+        {
+          "hanzi": "跑步",
+          "translation": "courir"
+        },
+        {
+          "hanzi": "、游泳",
+          "translation": "nager"
+        },
+        {
+          "hanzi": "、骑自行车",
+          "translation": "faire du vélo"
+        },
+        {
+          "hanzi": "和",
+          "translation": "et"
+        },
+        {
+          "hanzi": "摄影",
+          "translation": "photographie"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小林",
+      "speakerTranslation": "Xiaolin"
+    },
+    {
+      "translation": "Tu prends souvent des photos ?",
+      "words": [
+        {
+          "hanzi": "你",
+          "translation": "tu"
+        },
+        {
+          "hanzi": "经常",
+          "translation": "souvent"
+        },
+        {
+          "hanzi": "拍照",
+          "translation": "prendre des photos"
+        },
+        {
+          "hanzi": "吗",
+          "translation": "est-ce que"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "张丽",
+      "speakerTranslation": "Zhang Li"
+    },
+    {
+      "translation": "Oui. Le week-end, je vais parfois à proximité pour prendre des photos.",
+      "words": [
+        {
+          "hanzi": "经常",
+          "translation": "souvent"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        },
+        {
+          "hanzi": "周末",
+          "translation": "week-end"
+        },
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "有时候",
+          "translation": "parfois"
+        },
+        {
+          "hanzi": "去",
+          "translation": "aller"
+        },
+        {
+          "hanzi": "附近",
+          "translation": "à proximité"
+        },
+        {
+          "hanzi": "拍照",
+          "translation": "prendre des photos"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小林",
+      "speakerTranslation": "Xiaolin"
+    },
+    {
+      "translation": "Moi, j'aime particulièrement chanter et danser. Je joue aussi du piano.",
+      "words": [
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "特别",
+          "translation": "particulièrement"
+        },
+        {
+          "hanzi": "喜欢",
+          "translation": "aimer"
+        },
+        {
+          "hanzi": "唱歌",
+          "translation": "chanter"
+        },
+        {
+          "hanzi": "和",
+          "translation": "et"
+        },
+        {
+          "hanzi": "跳舞",
+          "translation": "danser"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        },
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "也",
+          "translation": "aussi"
+        },
+        {
+          "hanzi": "弹钢琴",
+          "translation": "jouer du piano"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "张丽",
+      "speakerTranslation": "Zhang Li"
+    },
+    {
+      "translation": "Après le cours, ils parlent encore de sport.",
+      "words": [
+        {
+          "hanzi": "上课",
+          "translation": "cours"
+        },
+        {
+          "hanzi": "以后",
+          "translation": "après"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "他们",
+          "translation": "ils"
+        },
+        {
+          "hanzi": "还",
+          "translation": "encore"
+        },
+        {
+          "hanzi": "说",
+          "translation": "parler"
+        },
+        {
+          "hanzi": "运动",
+          "translation": "sport"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Tu joues au basket ?",
+      "words": [
+        {
+          "hanzi": "你",
+          "translation": "tu"
+        },
+        {
+          "hanzi": "打",
+          "translation": "jouer"
+        },
+        {
+          "hanzi": "篮球",
+          "translation": "basket-ball"
+        },
+        {
+          "hanzi": "吗",
+          "translation": "est-ce que"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "张丽",
+      "speakerTranslation": "Zhang Li"
+    },
+    {
+      "translation": "Un peu, mais je joue mal.",
+      "words": [
+        {
+          "hanzi": "打",
+          "translation": "jouer"
+        },
+        {
+          "hanzi": "一点儿",
+          "translation": "un peu"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "但是",
+          "translation": "mais"
+        },
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "打",
+          "translation": "jouer"
+        },
+        {
+          "hanzi": "得",
+          "translation": "degré"
+        },
+        {
+          "hanzi": "不好",
+          "translation": "mal"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小林",
+      "speakerTranslation": "Xiaolin"
+    },
+    {
+      "translation": "Je ne joue jamais au basket. Je joue parfois au ping-pong, au badminton et au tennis.",
+      "words": [
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "从来不",
+          "translation": "ne jamais"
+        },
+        {
+          "hanzi": "打",
+          "translation": "jouer"
+        },
+        {
+          "hanzi": "篮球",
+          "translation": "basket-ball"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        },
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "有时候",
+          "translation": "parfois"
+        },
+        {
+          "hanzi": "打",
+          "translation": "jouer"
+        },
+        {
+          "hanzi": "乒乓球",
+          "translation": "tennis de table"
+        },
+        {
+          "hanzi": "、羽毛球",
+          "translation": "badminton"
+        },
+        {
+          "hanzi": "和",
+          "translation": "et"
+        },
+        {
+          "hanzi": "网球",
+          "translation": "tennis"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "张丽",
+      "speakerTranslation": "Zhang Li"
+    },
+    {
+      "translation": "J'aime aussi le football, le baseball et la randonnée.",
+      "words": [
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "也",
+          "translation": "aussi"
+        },
+        {
+          "hanzi": "喜欢",
+          "translation": "aimer"
+        },
+        {
+          "hanzi": "足球",
+          "translation": "football"
+        },
+        {
+          "hanzi": "、棒球",
+          "translation": "baseball"
+        },
+        {
+          "hanzi": "和",
+          "translation": "et"
+        },
+        {
+          "hanzi": "爬山",
+          "translation": "faire de la randonnée"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小林",
+      "speakerTranslation": "Xiaolin"
+    },
+    {
+      "translation": "La semaine suivante, ils regardent leur emploi du temps.",
+      "words": [
+        {
+          "hanzi": "下周",
+          "translation": "la semaine prochaine"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "他们",
+          "translation": "ils"
+        },
+        {
+          "hanzi": "看",
+          "translation": "regarder"
+        },
+        {
+          "hanzi": "日程",
+          "translation": "emploi du temps"
+        },
+        {
+          "hanzi": "和",
+          "translation": "et"
+        },
+        {
+          "hanzi": "安排",
+          "translation": "programme"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Lundi prochain, tu as le temps ?",
+      "words": [
+        {
+          "hanzi": "下周一",
+          "translation": "lundi prochain"
+        },
+        {
+          "hanzi": "你",
+          "translation": "tu"
+        },
+        {
+          "hanzi": "有",
+          "translation": "avoir"
+        },
+        {
+          "hanzi": "时间",
+          "translation": "temps"
+        },
+        {
+          "hanzi": "吗",
+          "translation": "est-ce que"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "张丽",
+      "speakerTranslation": "Zhang Li"
+    },
+    {
+      "translation": "Non. À trois heures de l'après-midi j'ai cours, puis à cinq heures je vais à la salle de sport.",
+      "words": [
+        {
+          "hanzi": "没有",
+          "translation": "non"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        },
+        {
+          "hanzi": "下午",
+          "translation": "après-midi"
+        },
+        {
+          "hanzi": "三点",
+          "translation": "trois heures"
+        },
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "上课",
+          "translation": "avoir cours"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "然后",
+          "translation": "ensuite"
+        },
+        {
+          "hanzi": "五点",
+          "translation": "cinq heures"
+        },
+        {
+          "hanzi": "去",
+          "translation": "aller"
+        },
+        {
+          "hanzi": "健身房",
+          "translation": "salle de sport"
+        },
+        {
+          "hanzi": "健身",
+          "translation": "faire du fitness"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小林",
+      "speakerTranslation": "Xiaolin"
+    },
+    {
+      "translation": "Et mercredi prochain ?",
+      "words": [
+        {
+          "hanzi": "下周三",
+          "translation": "mercredi prochain"
+        },
+        {
+          "hanzi": "呢",
+          "translation": "et alors"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "张丽",
+      "speakerTranslation": "Zhang Li"
+    },
+    {
+      "translation": "Pas de problème. Nous pouvons aller ensemble à la piscine couverte.",
+      "words": [
+        {
+          "hanzi": "没问题",
+          "translation": "pas de problème"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        },
+        {
+          "hanzi": "我们",
+          "translation": "nous"
+        },
+        {
+          "hanzi": "可以",
+          "translation": "pouvoir"
+        },
+        {
+          "hanzi": "一起",
+          "translation": "ensemble"
+        },
+        {
+          "hanzi": "去",
+          "translation": "aller"
+        },
+        {
+          "hanzi": "游泳馆",
+          "translation": "piscine couverte"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小林",
+      "speakerTranslation": "Xiaolin"
+    },
+    {
+      "translation": "Combien de temps veux-tu nager ?",
+      "words": [
+        {
+          "hanzi": "你",
+          "translation": "tu"
+        },
+        {
+          "hanzi": "想",
+          "translation": "vouloir"
+        },
+        {
+          "hanzi": "游泳",
+          "translation": "nager"
+        },
+        {
+          "hanzi": "多长时间",
+          "translation": "combien de temps"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "张丽",
+      "speakerTranslation": "Zhang Li"
+    },
+    {
+      "translation": "Environ une heure.",
+      "words": [
+        {
+          "hanzi": "大概",
+          "translation": "environ"
+        },
+        {
+          "hanzi": "一个",
+          "translation": "un"
+        },
+        {
+          "hanzi": "小时",
+          "translation": "heure"
+        },
+        {
+          "hanzi": "左右",
+          "translation": "environ"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小林",
+      "speakerTranslation": "Xiaolin"
+    },
+    {
+      "translation": "Samedi est l'anniversaire de Zhang Li.",
+      "words": [
+        {
+          "hanzi": "星期六",
+          "translation": "samedi"
+        },
+        {
+          "hanzi": "是",
+          "translation": "être"
+        },
+        {
+          "hanzi": "张丽",
+          "translation": "Zhang Li"
+        },
+        {
+          "hanzi": "的",
+          "translation": "de"
+        },
+        {
+          "hanzi": "生日",
+          "translation": "anniversaire"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Viens à ma fête d'anniversaire.",
+      "words": [
+        {
+          "hanzi": "你",
+          "translation": "tu"
+        },
+        {
+          "hanzi": "来",
+          "translation": "venir"
+        },
+        {
+          "hanzi": "参加",
+          "translation": "participer à"
+        },
+        {
+          "hanzi": "我",
+          "translation": "mon"
+        },
+        {
+          "hanzi": "的",
+          "translation": "de"
+        },
+        {
+          "hanzi": "生日",
+          "translation": "anniversaire"
+        },
+        {
+          "hanzi": "晚会",
+          "translation": "fête"
+        },
+        {
+          "hanzi": "吧",
+          "translation": "invitation"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "张丽",
+      "speakerTranslation": "Zhang Li"
+    },
+    {
+      "translation": "Quand ?",
+      "words": [
+        {
+          "hanzi": "什么时候",
+          "translation": "quand"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "小林",
+      "speakerTranslation": "Xiaolin"
+    },
+    {
+      "translation": "Samedi à sept heures du soir.",
+      "words": [
+        {
+          "hanzi": "星期六",
+          "translation": "samedi"
+        },
+        {
+          "hanzi": "晚上",
+          "translation": "soir"
+        },
+        {
+          "hanzi": "七点",
+          "translation": "sept heures"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "张丽",
+      "speakerTranslation": "Zhang Li"
+    },
+    {
+      "translation": "Quelle est la date ?",
+      "words": [
+        {
+          "hanzi": "几月几号",
+          "translation": "quelle date"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "小林",
+      "speakerTranslation": "Xiaolin"
+    },
+    {
+      "translation": "Le 12 septembre.",
+      "words": [
+        {
+          "hanzi": "九月",
+          "translation": "septembre"
+        },
+        {
+          "hanzi": "十二号",
+          "translation": "le douze"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "张丽",
+      "speakerTranslation": "Zhang Li"
+    },
+    {
+      "translation": "Samedi matin, Xiaolin va faire les magasins pour acheter un cadeau.",
+      "words": [
+        {
+          "hanzi": "星期六",
+          "translation": "samedi"
+        },
+        {
+          "hanzi": "早上",
+          "translation": "matin tôt"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "小林",
+          "translation": "Xiaolin"
+        },
+        {
+          "hanzi": "去",
+          "translation": "aller"
+        },
+        {
+          "hanzi": "逛商店",
+          "translation": "faire les magasins"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "想买",
+          "translation": "vouloir acheter"
+        },
+        {
+          "hanzi": "一个",
+          "translation": "un"
+        },
+        {
+          "hanzi": "礼物",
+          "translation": "cadeau"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Il entre d'abord dans un magasin de vêtements.",
+      "words": [
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "先",
+          "translation": "d'abord"
+        },
+        {
+          "hanzi": "走",
+          "translation": "aller"
+        },
+        {
+          "hanzi": "进",
+          "translation": "entrer"
+        },
+        {
+          "hanzi": "一个",
+          "translation": "un"
+        },
+        {
+          "hanzi": "衣服",
+          "translation": "vêtements"
+        },
+        {
+          "hanzi": "商店",
+          "translation": "magasin"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Bienvenue. Que souhaitez-vous acheter ?",
+      "words": [
+        {
+          "hanzi": "欢迎光临",
+          "translation": "bienvenue"
+        },
+        {
+          "hanzi": "！",
+          "translation": ""
+        },
+        {
+          "hanzi": "您",
+          "translation": "vous"
+        },
+        {
+          "hanzi": "想买",
+          "translation": "vouloir acheter"
+        },
+        {
+          "hanzi": "什么",
+          "translation": "quoi"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "售货员",
+      "speakerTranslation": "Vendeuse"
+    },
+    {
+      "translation": "Je veux acheter un vêtement pour une fille.",
+      "words": [
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "想买",
+          "translation": "vouloir acheter"
+        },
+        {
+          "hanzi": "一件",
+          "translation": "une pièce de"
+        },
+        {
+          "hanzi": "衣服",
+          "translation": "vêtement"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "送",
+          "translation": "offrir"
+        },
+        {
+          "hanzi": "给",
+          "translation": "à"
+        },
+        {
+          "hanzi": "一个",
+          "translation": "une"
+        },
+        {
+          "hanzi": "女孩",
+          "translation": "fille"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小林",
+      "speakerTranslation": "Xiaolin"
+    },
+    {
+      "translation": "La vendeuse lui montre une chemise rouge, un tee-shirt blanc, un pull bleu et une doudoune noire.",
+      "words": [
+        {
+          "hanzi": "售货员",
+          "translation": "vendeuse"
+        },
+        {
+          "hanzi": "给",
+          "translation": "à"
+        },
+        {
+          "hanzi": "他",
+          "translation": "lui"
+        },
+        {
+          "hanzi": "看",
+          "translation": "montrer"
+        },
+        {
+          "hanzi": "一件",
+          "translation": "une pièce de"
+        },
+        {
+          "hanzi": "红色",
+          "translation": "rouge"
+        },
+        {
+          "hanzi": "衬衫",
+          "translation": "chemise"
+        },
+        {
+          "hanzi": "、一件",
+          "translation": "une pièce de"
+        },
+        {
+          "hanzi": "白色",
+          "translation": "blanc"
+        },
+        {
+          "hanzi": "T恤衫",
+          "translation": "tee-shirt"
+        },
+        {
+          "hanzi": "、一件",
+          "translation": "une pièce de"
+        },
+        {
+          "hanzi": "蓝色",
+          "translation": "bleu"
+        },
+        {
+          "hanzi": "毛衣",
+          "translation": "pull"
+        },
+        {
+          "hanzi": "和",
+          "translation": "et"
+        },
+        {
+          "hanzi": "一件",
+          "translation": "une pièce de"
+        },
+        {
+          "hanzi": "黑色",
+          "translation": "noir"
+        },
+        {
+          "hanzi": "羽绒服",
+          "translation": "doudoune"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Le pull est joli. Combien coûte-t-il ?",
+      "words": [
+        {
+          "hanzi": "这件",
+          "translation": "ce"
+        },
+        {
+          "hanzi": "毛衣",
+          "translation": "pull"
+        },
+        {
+          "hanzi": "很",
+          "translation": "très"
+        },
+        {
+          "hanzi": "好看",
+          "translation": "joli"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        },
+        {
+          "hanzi": "多少钱",
+          "translation": "combien ça coûte"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "小林",
+      "speakerTranslation": "Xiaolin"
+    },
+    {
+      "translation": "Trois cent quatre-vingts yuans.",
+      "words": [
+        {
+          "hanzi": "三百八十",
+          "translation": "trois cent quatre-vingts"
+        },
+        {
+          "hanzi": "块",
+          "translation": "yuans"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "售货员",
+      "speakerTranslation": "Vendeuse"
+    },
+    {
+      "translation": "C'est trop cher. Pouvez-vous faire un peu moins cher ?",
+      "words": [
+        {
+          "hanzi": "太贵了",
+          "translation": "c'est trop cher"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        },
+        {
+          "hanzi": "能便宜一点儿吗",
+          "translation": "pouvez-vous faire un peu moins cher"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "小林",
+      "speakerTranslation": "Xiaolin"
+    },
+    {
+      "translation": "Xiaolin ne connaît pas sa taille et pense que le vêtement risque de ne pas convenir.",
+      "words": [
+        {
+          "hanzi": "小林",
+          "translation": "Xiaolin"
+        },
+        {
+          "hanzi": "不",
+          "translation": "ne pas"
+        },
+        {
+          "hanzi": "知道",
+          "translation": "savoir"
+        },
+        {
+          "hanzi": "她",
+          "translation": "elle"
+        },
+        {
+          "hanzi": "穿",
+          "translation": "porter"
+        },
+        {
+          "hanzi": "几号",
+          "translation": "quelle taille"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "觉得",
+          "translation": "penser"
+        },
+        {
+          "hanzi": "衣服",
+          "translation": "vêtement"
+        },
+        {
+          "hanzi": "可能",
+          "translation": "peut-être"
+        },
+        {
+          "hanzi": "不",
+          "translation": "ne pas"
+        },
+        {
+          "hanzi": "合适",
+          "translation": "convenir"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Il regarde aussi un pantalon gris, une jupe jaune, une robe verte, un costume et un manteau épais.",
+      "words": [
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "也",
+          "translation": "aussi"
+        },
+        {
+          "hanzi": "看",
+          "translation": "regarder"
+        },
+        {
+          "hanzi": "一条",
+          "translation": "un"
+        },
+        {
+          "hanzi": "灰色",
+          "translation": "gris"
+        },
+        {
+          "hanzi": "裤子",
+          "translation": "pantalon"
+        },
+        {
+          "hanzi": "、一条",
+          "translation": "une"
+        },
+        {
+          "hanzi": "黄色",
+          "translation": "jaune"
+        },
+        {
+          "hanzi": "裙子",
+          "translation": "jupe"
+        },
+        {
+          "hanzi": "、一件",
+          "translation": "une pièce de"
+        },
+        {
+          "hanzi": "绿色",
+          "translation": "verte"
+        },
+        {
+          "hanzi": "连衣裙",
+          "translation": "robe"
+        },
+        {
+          "hanzi": "、一件",
+          "translation": "une pièce de"
+        },
+        {
+          "hanzi": "西服",
+          "translation": "costume"
+        },
+        {
+          "hanzi": "和",
+          "translation": "et"
+        },
+        {
+          "hanzi": "一件",
+          "translation": "une pièce de"
+        },
+        {
+          "hanzi": "厚",
+          "translation": "épais"
+        },
+        {
+          "hanzi": "大衣",
+          "translation": "manteau"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Il voit aussi une robe chinoise fine et une paire de chaussures, mais il n'achète rien.",
+      "words": [
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "还",
+          "translation": "aussi"
+        },
+        {
+          "hanzi": "看见",
+          "translation": "voir"
+        },
+        {
+          "hanzi": "一件",
+          "translation": "une pièce de"
+        },
+        {
+          "hanzi": "薄",
+          "translation": "fine"
+        },
+        {
+          "hanzi": "旗袍",
+          "translation": "robe chinoise"
+        },
+        {
+          "hanzi": "和",
+          "translation": "et"
+        },
+        {
+          "hanzi": "一双",
+          "translation": "une paire de"
+        },
+        {
+          "hanzi": "鞋",
+          "translation": "chaussures"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "但是",
+          "translation": "mais"
+        },
+        {
+          "hanzi": "没有",
+          "translation": "ne pas"
+        },
+        {
+          "hanzi": "买",
+          "translation": "acheter"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Finalement, il achète un petit cadeau lié à la photographie et paie avec WeChat Pay.",
+      "words": [
+        {
+          "hanzi": "最后",
+          "translation": "finalement"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "买",
+          "translation": "acheter"
+        },
+        {
+          "hanzi": "一个",
+          "translation": "un"
+        },
+        {
+          "hanzi": "摄影",
+          "translation": "photographie"
+        },
+        {
+          "hanzi": "的",
+          "translation": "de"
+        },
+        {
+          "hanzi": "小",
+          "translation": "petit"
+        },
+        {
+          "hanzi": "礼物",
+          "translation": "cadeau"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "用",
+          "translation": "avec"
+        },
+        {
+          "hanzi": "微信支付",
+          "translation": "WeChat Pay"
+        },
+        {
+          "hanzi": "付款",
+          "translation": "payer"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Comment souhaitez-vous payer ?",
+      "words": [
+        {
+          "hanzi": "怎么付款",
+          "translation": "comment payer"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "售货员",
+      "speakerTranslation": "Vendeuse"
+    },
+    {
+      "translation": "Je paie avec WeChat.",
+      "words": [
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "用",
+          "translation": "avec"
+        },
+        {
+          "hanzi": "微信支付",
+          "translation": "WeChat Pay"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小林",
+      "speakerTranslation": "Xiaolin"
+    },
+    {
+      "translation": "Veuillez scanner le code.",
+      "words": [
+        {
+          "hanzi": "请",
+          "translation": "s'il vous plaît"
+        },
+        {
+          "hanzi": "扫码",
+          "translation": "scanner le code"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "售货员",
+      "speakerTranslation": "Vendeuse"
+    },
+    {
+      "translation": "À la fête, Zhang Li présente sa famille et ses amis.",
+      "words": [
+        {
+          "hanzi": "晚会",
+          "translation": "fête"
+        },
+        {
+          "hanzi": "上",
+          "translation": "à"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "张丽",
+          "translation": "Zhang Li"
+        },
+        {
+          "hanzi": "给",
+          "translation": "à"
+        },
+        {
+          "hanzi": "小林",
+          "translation": "Xiaolin"
+        },
+        {
+          "hanzi": "介绍",
+          "translation": "présenter"
+        },
+        {
+          "hanzi": "她",
+          "translation": "sa"
+        },
+        {
+          "hanzi": "的",
+          "translation": "de"
+        },
+        {
+          "hanzi": "家庭",
+          "translation": "famille"
+        },
+        {
+          "hanzi": "和",
+          "translation": "et"
+        },
+        {
+          "hanzi": "朋友",
+          "translation": "amis"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Son grand frère est ingénieur, sa grande sœur est médecin et sa petite sœur est étudiante.",
+      "words": [
+        {
+          "hanzi": "她",
+          "translation": "son"
+        },
+        {
+          "hanzi": "哥哥",
+          "translation": "grand frère"
+        },
+        {
+          "hanzi": "是",
+          "translation": "être"
+        },
+        {
+          "hanzi": "工程师",
+          "translation": "ingénieur"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "姐姐",
+          "translation": "grande sœur"
+        },
+        {
+          "hanzi": "是",
+          "translation": "être"
+        },
+        {
+          "hanzi": "医生",
+          "translation": "médecin"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "妹妹",
+          "translation": "petite sœur"
+        },
+        {
+          "hanzi": "是",
+          "translation": "être"
+        },
+        {
+          "hanzi": "学生",
+          "translation": "étudiante"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Son petit frère est policier et ses parents sont à la retraite.",
+      "words": [
+        {
+          "hanzi": "她",
+          "translation": "son"
+        },
+        {
+          "hanzi": "弟弟",
+          "translation": "petit frère"
+        },
+        {
+          "hanzi": "是",
+          "translation": "être"
+        },
+        {
+          "hanzi": "警察",
+          "translation": "policier"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "父母",
+          "translation": "parents"
+        },
+        {
+          "hanzi": "已经",
+          "translation": "déjà"
+        },
+        {
+          "hanzi": "退休了",
+          "translation": "à la retraite"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Parmi ses amis, il y a une infirmière, un avocat, un employé, un manager, un acteur, un chanteur, un athlète, un serveur, une vendeuse, un patron et une femme au foyer.",
+      "words": [
+        {
+          "hanzi": "她",
+          "translation": "ses"
+        },
+        {
+          "hanzi": "的",
+          "translation": "de"
+        },
+        {
+          "hanzi": "朋友",
+          "translation": "amis"
+        },
+        {
+          "hanzi": "其中",
+          "translation": "parmi"
+        },
+        {
+          "hanzi": "有",
+          "translation": "il y a"
+        },
+        {
+          "hanzi": "护士",
+          "translation": "infirmière"
+        },
+        {
+          "hanzi": "、律师",
+          "translation": "avocat"
+        },
+        {
+          "hanzi": "、职员",
+          "translation": "employé"
+        },
+        {
+          "hanzi": "、经理",
+          "translation": "manager"
+        },
+        {
+          "hanzi": "、演员",
+          "translation": "acteur"
+        },
+        {
+          "hanzi": "、歌手",
+          "translation": "chanteur"
+        },
+        {
+          "hanzi": "、运动员",
+          "translation": "athlète"
+        },
+        {
+          "hanzi": "、服务员",
+          "translation": "serveur"
+        },
+        {
+          "hanzi": "、售货员",
+          "translation": "vendeuse"
+        },
+        {
+          "hanzi": "、老板",
+          "translation": "patron"
+        },
+        {
+          "hanzi": "和",
+          "translation": "et"
+        },
+        {
+          "hanzi": "主妇",
+          "translation": "femme au foyer"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Certains sont grands, d'autres petits ; certains sont minces, d'autres gros.",
+      "words": [
+        {
+          "hanzi": "有的",
+          "translation": "certains"
+        },
+        {
+          "hanzi": "人",
+          "translation": "personnes"
+        },
+        {
+          "hanzi": "个子",
+          "translation": "taille"
+        },
+        {
+          "hanzi": "高",
+          "translation": "grande"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "有的",
+          "translation": "d'autres"
+        },
+        {
+          "hanzi": "个子",
+          "translation": "taille"
+        },
+        {
+          "hanzi": "矮",
+          "translation": "petite"
+        },
+        {
+          "hanzi": "；",
+          "translation": ""
+        },
+        {
+          "hanzi": "有的",
+          "translation": "certains"
+        },
+        {
+          "hanzi": "瘦",
+          "translation": "minces"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "有的",
+          "translation": "d'autres"
+        },
+        {
+          "hanzi": "胖",
+          "translation": "gros"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Une jolie fille a les cheveux longs, de grands yeux, un petit nez et une petite bouche.",
+      "words": [
+        {
+          "hanzi": "一个",
+          "translation": "une"
+        },
+        {
+          "hanzi": "漂亮",
+          "translation": "jolie"
+        },
+        {
+          "hanzi": "女孩",
+          "translation": "fille"
+        },
+        {
+          "hanzi": "头发",
+          "translation": "cheveux"
+        },
+        {
+          "hanzi": "长",
+          "translation": "longs"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "眼睛",
+          "translation": "yeux"
+        },
+        {
+          "hanzi": "大",
+          "translation": "grands"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "鼻子",
+          "translation": "nez"
+        },
+        {
+          "hanzi": "小",
+          "translation": "petit"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "嘴",
+          "translation": "bouche"
+        },
+        {
+          "hanzi": "小",
+          "translation": "petite"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Un garçon séduisant a les cheveux courts, de petites oreilles et porte des lunettes.",
+      "words": [
+        {
+          "hanzi": "一个",
+          "translation": "un"
+        },
+        {
+          "hanzi": "帅",
+          "translation": "séduisant"
+        },
+        {
+          "hanzi": "男孩",
+          "translation": "garçon"
+        },
+        {
+          "hanzi": "头发",
+          "translation": "cheveux"
+        },
+        {
+          "hanzi": "短",
+          "translation": "courts"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "耳朵",
+          "translation": "oreilles"
+        },
+        {
+          "hanzi": "小",
+          "translation": "petites"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "戴",
+          "translation": "porter"
+        },
+        {
+          "hanzi": "眼镜",
+          "translation": "lunettes"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Il est intelligent et drôle, mais son frère dit parfois qu'il est bête.",
+      "words": [
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "很",
+          "translation": "très"
+        },
+        {
+          "hanzi": "聪明",
+          "translation": "intelligent"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "也",
+          "translation": "aussi"
+        },
+        {
+          "hanzi": "很",
+          "translation": "très"
+        },
+        {
+          "hanzi": "幽默",
+          "translation": "drôle"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "但是",
+          "translation": "mais"
+        },
+        {
+          "hanzi": "他",
+          "translation": "son"
+        },
+        {
+          "hanzi": "兄弟",
+          "translation": "frère"
+        },
+        {
+          "hanzi": "有时候",
+          "translation": "parfois"
+        },
+        {
+          "hanzi": "说",
+          "translation": "dire"
+        },
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "很",
+          "translation": "très"
+        },
+        {
+          "hanzi": "笨",
+          "translation": "bête"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Un enfant au visage rond est très mignon.",
+      "words": [
+        {
+          "hanzi": "一个",
+          "translation": "un"
+        },
+        {
+          "hanzi": "孩子",
+          "translation": "enfant"
+        },
+        {
+          "hanzi": "的",
+          "translation": "de"
+        },
+        {
+          "hanzi": "脸",
+          "translation": "visage"
+        },
+        {
+          "hanzi": "圆",
+          "translation": "rond"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "很",
+          "translation": "très"
+        },
+        {
+          "hanzi": "可爱",
+          "translation": "mignon"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "À huit heures, tout le monde mange.",
+      "words": [
+        {
+          "hanzi": "晚上",
+          "translation": "soir"
+        },
+        {
+          "hanzi": "八点",
+          "translation": "huit heures"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "大家",
+          "translation": "tout le monde"
+        },
+        {
+          "hanzi": "吃饭",
+          "translation": "manger"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Sur la table, il y a des plats froids, des plats chauds, de la soupe, des féculents, des boissons et de nombreux plats.",
+      "words": [
+        {
+          "hanzi": "桌子",
+          "translation": "table"
+        },
+        {
+          "hanzi": "上",
+          "translation": "sur"
+        },
+        {
+          "hanzi": "有",
+          "translation": "il y a"
+        },
+        {
+          "hanzi": "凉菜",
+          "translation": "plats froids"
+        },
+        {
+          "hanzi": "、热菜",
+          "translation": "plats chauds"
+        },
+        {
+          "hanzi": "、汤",
+          "translation": "soupe"
+        },
+        {
+          "hanzi": "、主食",
+          "translation": "féculents"
+        },
+        {
+          "hanzi": "、饮料",
+          "translation": "boissons"
+        },
+        {
+          "hanzi": "、酒水",
+          "translation": "boissons"
+        },
+        {
+          "hanzi": "和",
+          "translation": "et"
+        },
+        {
+          "hanzi": "很多",
+          "translation": "beaucoup de"
+        },
+        {
+          "hanzi": "菜",
+          "translation": "plats"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Les ingrédients comprennent du bœuf, du mouton, du porc, du poulet, du poisson et des légumes.",
+      "words": [
+        {
+          "hanzi": "食材",
+          "translation": "ingrédients"
+        },
+        {
+          "hanzi": "有",
+          "translation": "comprendre"
+        },
+        {
+          "hanzi": "牛肉",
+          "translation": "bœuf"
+        },
+        {
+          "hanzi": "、羊肉",
+          "translation": "mouton"
+        },
+        {
+          "hanzi": "、猪肉",
+          "translation": "porc"
+        },
+        {
+          "hanzi": "、鸡肉",
+          "translation": "poulet"
+        },
+        {
+          "hanzi": "、鱼",
+          "translation": "poisson"
+        },
+        {
+          "hanzi": "和",
+          "translation": "et"
+        },
+        {
+          "hanzi": "蔬菜",
+          "translation": "légumes"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Il y a aussi des tomates, des œufs, des piments, du brocoli, du tofu, des champignons, des pommes de terre, des concombres, du maïs, des oignons, du céleri, de la coriandre et de l'ail.",
+      "words": [
+        {
+          "hanzi": "还有",
+          "translation": "il y a aussi"
+        },
+        {
+          "hanzi": "西红柿",
+          "translation": "tomates"
+        },
+        {
+          "hanzi": "、鸡蛋",
+          "translation": "œufs"
+        },
+        {
+          "hanzi": "、辣椒",
+          "translation": "piments"
+        },
+        {
+          "hanzi": "、西兰花",
+          "translation": "brocoli"
+        },
+        {
+          "hanzi": "、豆腐",
+          "translation": "tofu"
+        },
+        {
+          "hanzi": "、蘑菇",
+          "translation": "champignons"
+        },
+        {
+          "hanzi": "、土豆",
+          "translation": "pommes de terre"
+        },
+        {
+          "hanzi": "、黄瓜",
+          "translation": "concombres"
+        },
+        {
+          "hanzi": "、玉米",
+          "translation": "maïs"
+        },
+        {
+          "hanzi": "、洋葱",
+          "translation": "oignons"
+        },
+        {
+          "hanzi": "、芹菜",
+          "translation": "céleri"
+        },
+        {
+          "hanzi": "、香菜",
+          "translation": "coriandre"
+        },
+        {
+          "hanzi": "和",
+          "translation": "et"
+        },
+        {
+          "hanzi": "蒜",
+          "translation": "ail"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Les plats sont des œufs sautés à la tomate, du canard laqué de Pékin, du concombre assaisonné, de la soupe aigre-piquante, du poulet Gong Bao et une salade de fruits.",
+      "words": [
+        {
+          "hanzi": "菜",
+          "translation": "plats"
+        },
+        {
+          "hanzi": "有",
+          "translation": "il y a"
+        },
+        {
+          "hanzi": "西红柿炒鸡蛋",
+          "translation": "œufs sautés à la tomate"
+        },
+        {
+          "hanzi": "、北京烤鸭",
+          "translation": "canard laqué de Pékin"
+        },
+        {
+          "hanzi": "、拌黄瓜",
+          "translation": "concombre assaisonné"
+        },
+        {
+          "hanzi": "、酸辣汤",
+          "translation": "soupe aigre-piquante"
+        },
+        {
+          "hanzi": "、宫保鸡丁",
+          "translation": "poulet Gong Bao"
+        },
+        {
+          "hanzi": "和",
+          "translation": "et"
+        },
+        {
+          "hanzi": "水果沙拉",
+          "translation": "salade de fruits"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Tu veux du riz ou des raviolis chinois ?",
+      "words": [
+        {
+          "hanzi": "你",
+          "translation": "tu"
+        },
+        {
+          "hanzi": "想要",
+          "translation": "vouloir"
+        },
+        {
+          "hanzi": "米饭",
+          "translation": "riz cuit"
+        },
+        {
+          "hanzi": "还是",
+          "translation": "ou"
+        },
+        {
+          "hanzi": "饺子",
+          "translation": "raviolis chinois"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "张丽",
+      "speakerTranslation": "Zhang Li"
+    },
+    {
+      "translation": "Une portion de raviolis et un bol de riz, s'il te plaît.",
+      "words": [
+        {
+          "hanzi": "请",
+          "translation": "s'il te plaît"
+        },
+        {
+          "hanzi": "给",
+          "translation": "donner"
+        },
+        {
+          "hanzi": "我",
+          "translation": "moi"
+        },
+        {
+          "hanzi": "一份",
+          "translation": "une portion de"
+        },
+        {
+          "hanzi": "饺子",
+          "translation": "raviolis"
+        },
+        {
+          "hanzi": "和",
+          "translation": "et"
+        },
+        {
+          "hanzi": "一碗",
+          "translation": "un bol de"
+        },
+        {
+          "hanzi": "米饭",
+          "translation": "riz"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小林",
+      "speakerTranslation": "Xiaolin"
+    },
+    {
+      "translation": "Tu bois quoi ?",
+      "words": [
+        {
+          "hanzi": "你",
+          "translation": "tu"
+        },
+        {
+          "hanzi": "喝",
+          "translation": "boire"
+        },
+        {
+          "hanzi": "什么",
+          "translation": "quoi"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "张丽",
+      "speakerTranslation": "Zhang Li"
+    },
+    {
+      "translation": "Une tasse de thé et une bouteille d'eau.",
+      "words": [
+        {
+          "hanzi": "一杯",
+          "translation": "une tasse de"
+        },
+        {
+          "hanzi": "茶",
+          "translation": "thé"
+        },
+        {
+          "hanzi": "和",
+          "translation": "et"
+        },
+        {
+          "hanzi": "一瓶",
+          "translation": "une bouteille de"
+        },
+        {
+          "hanzi": "水",
+          "translation": "eau"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小林",
+      "speakerTranslation": "Xiaolin"
+    },
+    {
+      "translation": "Xiaolin goûte plusieurs saveurs : acide, sucré, amer, épicé et salé.",
+      "words": [
+        {
+          "hanzi": "小林",
+          "translation": "Xiaolin"
+        },
+        {
+          "hanzi": "吃",
+          "translation": "goûter"
+        },
+        {
+          "hanzi": "到",
+          "translation": "à"
+        },
+        {
+          "hanzi": "很多",
+          "translation": "beaucoup de"
+        },
+        {
+          "hanzi": "味道",
+          "translation": "saveurs"
+        },
+        {
+          "hanzi": "：",
+          "translation": ""
+        },
+        {
+          "hanzi": "酸",
+          "translation": "acide"
+        },
+        {
+          "hanzi": "、甜",
+          "translation": "sucré"
+        },
+        {
+          "hanzi": "、苦",
+          "translation": "amer"
+        },
+        {
+          "hanzi": "、辣",
+          "translation": "épicé"
+        },
+        {
+          "hanzi": "、咸",
+          "translation": "salé"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "La soupe est un peu acide et épicée, mais elle est très bonne.",
+      "words": [
+        {
+          "hanzi": "汤",
+          "translation": "soupe"
+        },
+        {
+          "hanzi": "有一点儿",
+          "translation": "un peu"
+        },
+        {
+          "hanzi": "酸",
+          "translation": "acide"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "也",
+          "translation": "aussi"
+        },
+        {
+          "hanzi": "有一点儿",
+          "translation": "un peu"
+        },
+        {
+          "hanzi": "辣",
+          "translation": "épicée"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "但是",
+          "translation": "mais"
+        },
+        {
+          "hanzi": "味道",
+          "translation": "goût"
+        },
+        {
+          "hanzi": "很好",
+          "translation": "très bon"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小林",
+      "speakerTranslation": "Xiaolin"
+    },
+    {
+      "translation": "Il utilise des baguettes, une cuillère, une assiette, un verre et une serviette en papier.",
+      "words": [
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "用",
+          "translation": "utiliser"
+        },
+        {
+          "hanzi": "筷子",
+          "translation": "baguettes"
+        },
+        {
+          "hanzi": "、勺子",
+          "translation": "cuillère"
+        },
+        {
+          "hanzi": "、盘子",
+          "translation": "assiette"
+        },
+        {
+          "hanzi": "、杯子",
+          "translation": "verre"
+        },
+        {
+          "hanzi": "和",
+          "translation": "et"
+        },
+        {
+          "hanzi": "餐巾纸",
+          "translation": "serviette en papier"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Les couverts sont sur la table, avec plusieurs paires de baguettes.",
+      "words": [
+        {
+          "hanzi": "餐具",
+          "translation": "couverts"
+        },
+        {
+          "hanzi": "在",
+          "translation": "être sur"
+        },
+        {
+          "hanzi": "桌子",
+          "translation": "table"
+        },
+        {
+          "hanzi": "上",
+          "translation": "sur"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "还有",
+          "translation": "il y a aussi"
+        },
+        {
+          "hanzi": "几双",
+          "translation": "plusieurs paires de"
+        },
+        {
+          "hanzi": "筷子",
+          "translation": "baguettes"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Le lendemain, Xiaolin et Zhang Li vont au restaurant.",
+      "words": [
+        {
+          "hanzi": "第二天",
+          "translation": "le lendemain"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "小林",
+          "translation": "Xiaolin"
+        },
+        {
+          "hanzi": "和",
+          "translation": "et"
+        },
+        {
+          "hanzi": "张丽",
+          "translation": "Zhang Li"
+        },
+        {
+          "hanzi": "去",
+          "translation": "aller"
+        },
+        {
+          "hanzi": "饭馆儿",
+          "translation": "restaurant"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Bienvenue. Vous êtes combien ?",
+      "words": [
+        {
+          "hanzi": "欢迎光临",
+          "translation": "bienvenue"
+        },
+        {
+          "hanzi": "！",
+          "translation": ""
+        },
+        {
+          "hanzi": "几位",
+          "translation": "combien de personnes"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "服务员",
+      "speakerTranslation": "Serveur"
+    },
+    {
+      "translation": "Deux personnes.",
+      "words": [
+        {
+          "hanzi": "两位",
+          "translation": "deux personnes"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "张丽",
+      "speakerTranslation": "Zhang Li"
+    },
+    {
+      "translation": "Veuillez vous asseoir et attendre un instant.",
+      "words": [
+        {
+          "hanzi": "请",
+          "translation": "s'il vous plaît"
+        },
+        {
+          "hanzi": "坐",
+          "translation": "vous asseoir"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        },
+        {
+          "hanzi": "稍等",
+          "translation": "attendez un instant"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "服务员",
+      "speakerTranslation": "Serveur"
+    },
+    {
+      "translation": "Ils regardent le menu et commencent à commander.",
+      "words": [
+        {
+          "hanzi": "他们",
+          "translation": "ils"
+        },
+        {
+          "hanzi": "看",
+          "translation": "regarder"
+        },
+        {
+          "hanzi": "菜单",
+          "translation": "menu"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "开始",
+          "translation": "commencer"
+        },
+        {
+          "hanzi": "点菜",
+          "translation": "commander les plats"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Prenons une assiette de concombre, une soupe et des nouilles.",
+      "words": [
+        {
+          "hanzi": "来",
+          "translation": "prenons"
+        },
+        {
+          "hanzi": "一盘",
+          "translation": "une assiette de"
+        },
+        {
+          "hanzi": "黄瓜",
+          "translation": "concombre"
+        },
+        {
+          "hanzi": "、一份",
+          "translation": "une portion de"
+        },
+        {
+          "hanzi": "汤",
+          "translation": "soupe"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "再",
+          "translation": "puis"
+        },
+        {
+          "hanzi": "来",
+          "translation": "prendre"
+        },
+        {
+          "hanzi": "一份",
+          "translation": "une portion de"
+        },
+        {
+          "hanzi": "面条",
+          "translation": "nouilles"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "张丽",
+      "speakerTranslation": "Zhang Li"
+    },
+    {
+      "translation": "Ne mettez pas trop de sel, de piment ni de coriandre, s'il vous plaît.",
+      "words": [
+        {
+          "hanzi": "麻烦",
+          "translation": "je vous prie"
+        },
+        {
+          "hanzi": "少",
+          "translation": "peu"
+        },
+        {
+          "hanzi": "放",
+          "translation": "mettre"
+        },
+        {
+          "hanzi": "盐",
+          "translation": "sel"
+        },
+        {
+          "hanzi": "、辣椒",
+          "translation": "piment"
+        },
+        {
+          "hanzi": "和",
+          "translation": "et"
+        },
+        {
+          "hanzi": "香菜",
+          "translation": "coriandre"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小林",
+      "speakerTranslation": "Xiaolin"
+    },
+    {
+      "translation": "Pas de problème.",
+      "words": [
+        {
+          "hanzi": "没问题",
+          "translation": "pas de problème"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "服务员",
+      "speakerTranslation": "Serveur"
+    },
+    {
+      "translation": "Ils commandent aussi une théière et deux bouteilles d'eau minérale.",
+      "words": [
+        {
+          "hanzi": "他们",
+          "translation": "ils"
+        },
+        {
+          "hanzi": "还",
+          "translation": "aussi"
+        },
+        {
+          "hanzi": "下单",
+          "translation": "commander"
+        },
+        {
+          "hanzi": "一壶",
+          "translation": "une théière de"
+        },
+        {
+          "hanzi": "茶",
+          "translation": "thé"
+        },
+        {
+          "hanzi": "和",
+          "translation": "et"
+        },
+        {
+          "hanzi": "两瓶",
+          "translation": "deux bouteilles de"
+        },
+        {
+          "hanzi": "矿泉水",
+          "translation": "eau minérale"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "L'addition, s'il vous plaît.",
+      "words": [
+        {
+          "hanzi": "麻烦",
+          "translation": "je vous prie"
+        },
+        {
+          "hanzi": "结账",
+          "translation": "régler l'addition"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小林",
+      "speakerTranslation": "Xiaolin"
+    },
+    {
+      "translation": "En tout, cent vingt yuans.",
+      "words": [
+        {
+          "hanzi": "一共",
+          "translation": "en tout"
+        },
+        {
+          "hanzi": "一百二十",
+          "translation": "cent vingt"
+        },
+        {
+          "hanzi": "元",
+          "translation": "yuans"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "服务员",
+      "speakerTranslation": "Serveur"
+    },
+    {
+      "translation": "Je peux payer par carte ?",
+      "words": [
+        {
+          "hanzi": "可以",
+          "translation": "pouvoir"
+        },
+        {
+          "hanzi": "刷卡",
+          "translation": "payer par carte"
+        },
+        {
+          "hanzi": "吗",
+          "translation": "est-ce que"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "小林",
+      "speakerTranslation": "Xiaolin"
+    },
+    {
+      "translation": "Oui. Vous pouvez aussi payer en espèces ou avec WeChat.",
+      "words": [
+        {
+          "hanzi": "可以",
+          "translation": "oui"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        },
+        {
+          "hanzi": "也",
+          "translation": "aussi"
+        },
+        {
+          "hanzi": "可以",
+          "translation": "pouvoir"
+        },
+        {
+          "hanzi": "用",
+          "translation": "avec"
+        },
+        {
+          "hanzi": "现金",
+          "translation": "espèces"
+        },
+        {
+          "hanzi": "或者",
+          "translation": "ou"
+        },
+        {
+          "hanzi": "微信支付",
+          "translation": "WeChat Pay"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "服务员",
+      "speakerTranslation": "Serveur"
+    },
+    {
+      "translation": "Après le repas, ils vont acheter des aliments sains pour la salle de sport.",
+      "words": [
+        {
+          "hanzi": "吃饭",
+          "translation": "repas"
+        },
+        {
+          "hanzi": "以后",
+          "translation": "après"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "他们",
+          "translation": "ils"
+        },
+        {
+          "hanzi": "去",
+          "translation": "aller"
+        },
+        {
+          "hanzi": "买",
+          "translation": "acheter"
+        },
+        {
+          "hanzi": "适合健身吃的健康食物",
+          "translation": "des aliments sains adaptés à la musculation"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Ils achètent 500 grammes de bananes, des pommes, du pain, du lait, des œufs et de l'eau minérale.",
+      "words": [
+        {
+          "hanzi": "他们",
+          "translation": "ils"
+        },
+        {
+          "hanzi": "买",
+          "translation": "acheter"
+        },
+        {
+          "hanzi": "一斤",
+          "translation": "500 grammes de"
+        },
+        {
+          "hanzi": "香蕉",
+          "translation": "bananes"
+        },
+        {
+          "hanzi": "、苹果",
+          "translation": "pommes"
+        },
+        {
+          "hanzi": "、面包",
+          "translation": "pain"
+        },
+        {
+          "hanzi": "、牛奶",
+          "translation": "lait"
+        },
+        {
+          "hanzi": "、鸡蛋",
+          "translation": "œufs"
+        },
+        {
+          "hanzi": "和",
+          "translation": "et"
+        },
+        {
+          "hanzi": "矿泉水",
+          "translation": "eau minérale"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Les pommes sont à la fois rouges et grosses, et les bananes sont moins chères.",
+      "words": [
+        {
+          "hanzi": "苹果",
+          "translation": "pommes"
+        },
+        {
+          "hanzi": "又红又大",
+          "translation": "à la fois rouges et grosses"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "香蕉",
+          "translation": "bananes"
+        },
+        {
+          "hanzi": "比",
+          "translation": "comparées à"
+        },
+        {
+          "hanzi": "苹果",
+          "translation": "pommes"
+        },
+        {
+          "hanzi": "更",
+          "translation": "plus"
+        },
+        {
+          "hanzi": "便宜",
+          "translation": "bon marché"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Xiaolin choisit les moins chères.",
+      "words": [
+        {
+          "hanzi": "小林",
+          "translation": "Xiaolin"
+        },
+        {
+          "hanzi": "买",
+          "translation": "acheter"
+        },
+        {
+          "hanzi": "最便宜",
+          "translation": "les moins chères"
+        },
+        {
+          "hanzi": "的",
+          "translation": "celles"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Quelle est la date d'aujourd'hui ? Quel jour sommes-nous ?",
+      "words": [
+        {
+          "hanzi": "今天几月几号",
+          "translation": "quelle est la date aujourd'hui"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        },
+        {
+          "hanzi": "星期几",
+          "translation": "quel jour de la semaine"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "老师",
+      "speakerTranslation": "Professeur"
+    },
+    {
+      "translation": "Aujourd'hui, nous sommes vendredi 18 septembre.",
+      "words": [
+        {
+          "hanzi": "今天",
+          "translation": "aujourd'hui"
+        },
+        {
+          "hanzi": "是",
+          "translation": "être"
+        },
+        {
+          "hanzi": "九月",
+          "translation": "septembre"
+        },
+        {
+          "hanzi": "十八号",
+          "translation": "le dix-huit"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "星期五",
+          "translation": "vendredi"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小林",
+      "speakerTranslation": "Xiaolin"
+    },
+    {
+      "translation": "Hier était jeudi, avant-hier mercredi et il y a trois jours mardi.",
+      "words": [
+        {
+          "hanzi": "昨天",
+          "translation": "hier"
+        },
+        {
+          "hanzi": "是",
+          "translation": "était"
+        },
+        {
+          "hanzi": "星期四",
+          "translation": "jeudi"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "前天",
+          "translation": "avant-hier"
+        },
+        {
+          "hanzi": "是",
+          "translation": "était"
+        },
+        {
+          "hanzi": "星期三",
+          "translation": "mercredi"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "大前天",
+          "translation": "il y a trois jours"
+        },
+        {
+          "hanzi": "是",
+          "translation": "était"
+        },
+        {
+          "hanzi": "星期二",
+          "translation": "mardi"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Demain sera samedi, après-demain dimanche et dans trois jours lundi.",
+      "words": [
+        {
+          "hanzi": "明天",
+          "translation": "demain"
+        },
+        {
+          "hanzi": "是",
+          "translation": "sera"
+        },
+        {
+          "hanzi": "星期六",
+          "translation": "samedi"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "后天",
+          "translation": "après-demain"
+        },
+        {
+          "hanzi": "是",
+          "translation": "sera"
+        },
+        {
+          "hanzi": "星期天",
+          "translation": "dimanche"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "大后天",
+          "translation": "dans trois jours"
+        },
+        {
+          "hanzi": "是",
+          "translation": "sera"
+        },
+        {
+          "hanzi": "星期一",
+          "translation": "lundi"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "À l'écrit, dimanche peut aussi s'écrire 星期日.",
+      "words": [
+        {
+          "hanzi": "写",
+          "translation": "écrire"
+        },
+        {
+          "hanzi": "的",
+          "translation": "de"
+        },
+        {
+          "hanzi": "时候",
+          "translation": "lorsque"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "星期天",
+          "translation": "dimanche courant"
+        },
+        {
+          "hanzi": "也",
+          "translation": "aussi"
+        },
+        {
+          "hanzi": "可以",
+          "translation": "pouvoir"
+        },
+        {
+          "hanzi": "写",
+          "translation": "écrire"
+        },
+        {
+          "hanzi": "星期日",
+          "translation": "dimanche formel"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Le mois dernier, il connaissait peu de chinois ; ce mois-ci il comprend davantage ; le mois prochain il veut parler encore mieux.",
+      "words": [
+        {
+          "hanzi": "上个月",
+          "translation": "le mois dernier"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "会",
+          "translation": "maîtriser"
+        },
+        {
+          "hanzi": "的",
+          "translation": "de"
+        },
+        {
+          "hanzi": "中文",
+          "translation": "chinois"
+        },
+        {
+          "hanzi": "很少",
+          "translation": "peu"
+        },
+        {
+          "hanzi": "；",
+          "translation": ""
+        },
+        {
+          "hanzi": "这个月",
+          "translation": "ce mois-ci"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "懂",
+          "translation": "comprendre"
+        },
+        {
+          "hanzi": "得",
+          "translation": "degré"
+        },
+        {
+          "hanzi": "更多",
+          "translation": "davantage"
+        },
+        {
+          "hanzi": "；",
+          "translation": ""
+        },
+        {
+          "hanzi": "下个月",
+          "translation": "le mois prochain"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "想",
+          "translation": "vouloir"
+        },
+        {
+          "hanzi": "说",
+          "translation": "parler"
+        },
+        {
+          "hanzi": "得",
+          "translation": "degré"
+        },
+        {
+          "hanzi": "更",
+          "translation": "encore plus"
+        },
+        {
+          "hanzi": "好",
+          "translation": "bien"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "La semaine dernière, il a beaucoup étudié ; cette semaine, il a beaucoup de choses à faire ; la semaine prochaine, il veut se reposer.",
+      "words": [
+        {
+          "hanzi": "上个星期",
+          "translation": "la semaine dernière"
+        },
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "学习",
+          "translation": "étudier"
+        },
+        {
+          "hanzi": "很多",
+          "translation": "beaucoup"
+        },
+        {
+          "hanzi": "；",
+          "translation": ""
+        },
+        {
+          "hanzi": "这个星期",
+          "translation": "cette semaine"
+        },
+        {
+          "hanzi": "有",
+          "translation": "avoir"
+        },
+        {
+          "hanzi": "很多",
+          "translation": "beaucoup de"
+        },
+        {
+          "hanzi": "事",
+          "translation": "choses"
+        },
+        {
+          "hanzi": "；",
+          "translation": ""
+        },
+        {
+          "hanzi": "下个星期",
+          "translation": "la semaine prochaine"
+        },
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "想",
+          "translation": "vouloir"
+        },
+        {
+          "hanzi": "休息",
+          "translation": "se reposer"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Quelle année es-tu venu en Chine ?",
+      "words": [
+        {
+          "hanzi": "你",
+          "translation": "tu"
+        },
+        {
+          "hanzi": "哪一年",
+          "translation": "quelle année"
+        },
+        {
+          "hanzi": "来",
+          "translation": "venir"
+        },
+        {
+          "hanzi": "中国",
+          "translation": "Chine"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "老师",
+      "speakerTranslation": "Professeur"
+    },
+    {
+      "translation": "Je suis venu cette année.",
+      "words": [
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "今年",
+          "translation": "cette année"
+        },
+        {
+          "hanzi": "来",
+          "translation": "venir"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小林",
+      "speakerTranslation": "Xiaolin"
+    },
+    {
+      "translation": "L'année dernière, il était en France ; il y a deux ans, il travaillait ; il y a trois ans, il étudiait encore.",
+      "words": [
+        {
+          "hanzi": "去年",
+          "translation": "l'année dernière"
+        },
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "在",
+          "translation": "être en"
+        },
+        {
+          "hanzi": "法国",
+          "translation": "France"
+        },
+        {
+          "hanzi": "；",
+          "translation": ""
+        },
+        {
+          "hanzi": "前年",
+          "translation": "il y a deux ans"
+        },
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "上班",
+          "translation": "travailler"
+        },
+        {
+          "hanzi": "；",
+          "translation": ""
+        },
+        {
+          "hanzi": "大前年",
+          "translation": "il y a trois ans"
+        },
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "还",
+          "translation": "encore"
+        },
+        {
+          "hanzi": "在",
+          "translation": "être en train de"
+        },
+        {
+          "hanzi": "学习",
+          "translation": "étudier"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "L'année prochaine, il veut voyager ; dans deux ans, il veut mieux parler chinois ; dans trois ans, il veut revenir à Pékin.",
+      "words": [
+        {
+          "hanzi": "明年",
+          "translation": "l'année prochaine"
+        },
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "想",
+          "translation": "vouloir"
+        },
+        {
+          "hanzi": "旅行",
+          "translation": "voyager"
+        },
+        {
+          "hanzi": "；",
+          "translation": ""
+        },
+        {
+          "hanzi": "后年",
+          "translation": "dans deux ans"
+        },
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "想",
+          "translation": "vouloir"
+        },
+        {
+          "hanzi": "中文",
+          "translation": "chinois"
+        },
+        {
+          "hanzi": "说",
+          "translation": "parler"
+        },
+        {
+          "hanzi": "得",
+          "translation": "degré"
+        },
+        {
+          "hanzi": "更",
+          "translation": "encore plus"
+        },
+        {
+          "hanzi": "好",
+          "translation": "bien"
+        },
+        {
+          "hanzi": "；",
+          "translation": ""
+        },
+        {
+          "hanzi": "大后年",
+          "translation": "dans trois ans"
+        },
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "想",
+          "translation": "vouloir"
+        },
+        {
+          "hanzi": "再",
+          "translation": "de nouveau"
+        },
+        {
+          "hanzi": "来",
+          "translation": "venir"
+        },
+        {
+          "hanzi": "北京",
+          "translation": "Pékin"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Au Nouvel An et à Noël, il prévoit des fêtes avec ses amis.",
+      "words": [
+        {
+          "hanzi": "新年",
+          "translation": "Nouvel An"
+        },
+        {
+          "hanzi": "和",
+          "translation": "et"
+        },
+        {
+          "hanzi": "圣诞节",
+          "translation": "Noël"
+        },
+        {
+          "hanzi": "的",
+          "translation": "de"
+        },
+        {
+          "hanzi": "时候",
+          "translation": "moment"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "安排",
+          "translation": "prévoir"
+        },
+        {
+          "hanzi": "和",
+          "translation": "avec"
+        },
+        {
+          "hanzi": "朋友",
+          "translation": "amis"
+        },
+        {
+          "hanzi": "一起",
+          "translation": "ensemble"
+        },
+        {
+          "hanzi": "参加",
+          "translation": "participer à"
+        },
+        {
+          "hanzi": "晚会",
+          "translation": "fêtes"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Un jour, Zhang Li annonce que sa sœur va se marier.",
+      "words": [
+        {
+          "hanzi": "有一天",
+          "translation": "un jour"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "张丽",
+          "translation": "Zhang Li"
+        },
+        {
+          "hanzi": "说",
+          "translation": "annoncer"
+        },
+        {
+          "hanzi": "她",
+          "translation": "sa"
+        },
+        {
+          "hanzi": "姐姐",
+          "translation": "grande sœur"
+        },
+        {
+          "hanzi": "要",
+          "translation": "aller"
+        },
+        {
+          "hanzi": "结婚",
+          "translation": "se marier"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Quand aura lieu le mariage ?",
+      "words": [
+        {
+          "hanzi": "婚礼",
+          "translation": "mariage"
+        },
+        {
+          "hanzi": "是",
+          "translation": "être"
+        },
+        {
+          "hanzi": "什么时候",
+          "translation": "quand"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "小林",
+      "speakerTranslation": "Xiaolin"
+    },
+    {
+      "translation": "Le mois prochain. Tu peux venir y assister.",
+      "words": [
+        {
+          "hanzi": "下个月",
+          "translation": "le mois prochain"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        },
+        {
+          "hanzi": "你",
+          "translation": "tu"
+        },
+        {
+          "hanzi": "可以",
+          "translation": "pouvoir"
+        },
+        {
+          "hanzi": "来",
+          "translation": "venir"
+        },
+        {
+          "hanzi": "参加",
+          "translation": "assister à"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "张丽",
+      "speakerTranslation": "Zhang Li"
+    },
+    {
+      "translation": "Xiaolin prépare une enveloppe rouge et un cadeau pour la cérémonie.",
+      "words": [
+        {
+          "hanzi": "小林",
+          "translation": "Xiaolin"
+        },
+        {
+          "hanzi": "给",
+          "translation": "pour"
+        },
+        {
+          "hanzi": "婚礼",
+          "translation": "mariage"
+        },
+        {
+          "hanzi": "准备",
+          "translation": "préparer"
+        },
+        {
+          "hanzi": "一个",
+          "translation": "une"
+        },
+        {
+          "hanzi": "红包",
+          "translation": "enveloppe rouge"
+        },
+        {
+          "hanzi": "和",
+          "translation": "et"
+        },
+        {
+          "hanzi": "一个",
+          "translation": "un"
+        },
+        {
+          "hanzi": "礼物",
+          "translation": "cadeau"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Le moment venu, je te donnerai l'adresse.",
+      "words": [
+        {
+          "hanzi": "到时候",
+          "translation": "le moment venu"
+        },
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "给",
+          "translation": "donner"
+        },
+        {
+          "hanzi": "你",
+          "translation": "toi"
+        },
+        {
+          "hanzi": "地址",
+          "translation": "adresse"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "张丽",
+      "speakerTranslation": "Zhang Li"
+    },
+    {
+      "translation": "En hiver, les loisirs changent.",
+      "words": [
+        {
+          "hanzi": "冬天",
+          "translation": "hiver"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "大家",
+          "translation": "tout le monde"
+        },
+        {
+          "hanzi": "的",
+          "translation": "de"
+        },
+        {
+          "hanzi": "爱好",
+          "translation": "loisirs"
+        },
+        {
+          "hanzi": "有",
+          "translation": "avoir"
+        },
+        {
+          "hanzi": "一点儿",
+          "translation": "un peu"
+        },
+        {
+          "hanzi": "不同",
+          "translation": "différents"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Certains aiment patiner sur la glace, d'autres aiment la neige.",
+      "words": [
+        {
+          "hanzi": "有的",
+          "translation": "certains"
+        },
+        {
+          "hanzi": "人",
+          "translation": "personnes"
+        },
+        {
+          "hanzi": "喜欢",
+          "translation": "aimer"
+        },
+        {
+          "hanzi": "滑冰",
+          "translation": "faire du patin à glace"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "其他",
+          "translation": "d'autres"
+        },
+        {
+          "hanzi": "人",
+          "translation": "personnes"
+        },
+        {
+          "hanzi": "喜欢",
+          "translation": "aimer"
+        },
+        {
+          "hanzi": "雪",
+          "translation": "neige"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Au printemps, Xiaolin fait de la randonnée ; en été, il nage ; en automne, il fait du vélo ; en hiver, il va à la salle de sport.",
+      "words": [
+        {
+          "hanzi": "春天",
+          "translation": "printemps"
+        },
+        {
+          "hanzi": "小林",
+          "translation": "Xiaolin"
+        },
+        {
+          "hanzi": "爬山",
+          "translation": "faire de la randonnée"
+        },
+        {
+          "hanzi": "；",
+          "translation": ""
+        },
+        {
+          "hanzi": "夏天",
+          "translation": "été"
+        },
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "游泳",
+          "translation": "nager"
+        },
+        {
+          "hanzi": "；",
+          "translation": ""
+        },
+        {
+          "hanzi": "秋天",
+          "translation": "automne"
+        },
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "骑自行车",
+          "translation": "faire du vélo"
+        },
+        {
+          "hanzi": "；",
+          "translation": ""
+        },
+        {
+          "hanzi": "冬天",
+          "translation": "hiver"
+        },
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "去",
+          "translation": "aller"
+        },
+        {
+          "hanzi": "健身房",
+          "translation": "salle de sport"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Sur le terrain de sport, certains courent ; sur le terrain de football, certains jouent au football ; sur le terrain de basket, certains jouent au basket.",
+      "words": [
+        {
+          "hanzi": "操场",
+          "translation": "terrain de sport"
+        },
+        {
+          "hanzi": "上",
+          "translation": "sur"
+        },
+        {
+          "hanzi": "有人",
+          "translation": "des gens"
+        },
+        {
+          "hanzi": "跑步",
+          "translation": "courir"
+        },
+        {
+          "hanzi": "；",
+          "translation": ""
+        },
+        {
+          "hanzi": "足球场",
+          "translation": "terrain de football"
+        },
+        {
+          "hanzi": "上",
+          "translation": "sur"
+        },
+        {
+          "hanzi": "有人",
+          "translation": "des gens"
+        },
+        {
+          "hanzi": "踢",
+          "translation": "jouer"
+        },
+        {
+          "hanzi": "足球",
+          "translation": "football"
+        },
+        {
+          "hanzi": "；",
+          "translation": ""
+        },
+        {
+          "hanzi": "篮球场",
+          "translation": "terrain de basket"
+        },
+        {
+          "hanzi": "上",
+          "translation": "sur"
+        },
+        {
+          "hanzi": "有人",
+          "translation": "des gens"
+        },
+        {
+          "hanzi": "打",
+          "translation": "jouer"
+        },
+        {
+          "hanzi": "篮球",
+          "translation": "basket-ball"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Un athlète célèbre s'entraîne parfois près d'eux, et beaucoup de gens disent que c'est une star.",
+      "words": [
+        {
+          "hanzi": "一个",
+          "translation": "un"
+        },
+        {
+          "hanzi": "有名",
+          "translation": "célèbre"
+        },
+        {
+          "hanzi": "的",
+          "translation": "de"
+        },
+        {
+          "hanzi": "运动员",
+          "translation": "athlète"
+        },
+        {
+          "hanzi": "有时候",
+          "translation": "parfois"
+        },
+        {
+          "hanzi": "在",
+          "translation": "à"
+        },
+        {
+          "hanzi": "附近",
+          "translation": "à proximité"
+        },
+        {
+          "hanzi": "运动",
+          "translation": "faire du sport"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "很多人",
+          "translation": "beaucoup de gens"
+        },
+        {
+          "hanzi": "说",
+          "translation": "dire"
+        },
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "是",
+          "translation": "être"
+        },
+        {
+          "hanzi": "明星",
+          "translation": "star"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Dans la classe, le professeur organise un brainstorming sur les loisirs.",
+      "words": [
+        {
+          "hanzi": "班级",
+          "translation": "classe"
+        },
+        {
+          "hanzi": "里",
+          "translation": "dans"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "老师",
+          "translation": "professeur"
+        },
+        {
+          "hanzi": "做",
+          "translation": "faire"
+        },
+        {
+          "hanzi": "一个",
+          "translation": "un"
+        },
+        {
+          "hanzi": "爱好",
+          "translation": "loisirs"
+        },
+        {
+          "hanzi": "的",
+          "translation": "de"
+        },
+        {
+          "hanzi": "头脑风暴",
+          "translation": "brainstorming"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Le thème 1 concerne le sport et les mots nouveaux.",
+      "words": [
+        {
+          "hanzi": "话题一",
+          "translation": "thème 1"
+        },
+        {
+          "hanzi": "是",
+          "translation": "être"
+        },
+        {
+          "hanzi": "运动",
+          "translation": "sport"
+        },
+        {
+          "hanzi": "和",
+          "translation": "et"
+        },
+        {
+          "hanzi": "生词",
+          "translation": "mots nouveaux"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "À la fin, ils font une grande révision générale.",
+      "words": [
+        {
+          "hanzi": "最后",
+          "translation": "à la fin"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "大家",
+          "translation": "tout le monde"
+        },
+        {
+          "hanzi": "做",
+          "translation": "faire"
+        },
+        {
+          "hanzi": "一个",
+          "translation": "un"
+        },
+        {
+          "hanzi": "总动员",
+          "translation": "récapitulatif général"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "一起",
+          "translation": "ensemble"
+        },
+        {
+          "hanzi": "复习",
+          "translation": "réviser"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Le professeur demande à chacun de parler de son talent particulier.",
+      "words": [
+        {
+          "hanzi": "老师",
+          "translation": "professeur"
+        },
+        {
+          "hanzi": "请",
+          "translation": "demander à"
+        },
+        {
+          "hanzi": "每个人",
+          "translation": "chacun"
+        },
+        {
+          "hanzi": "说",
+          "translation": "parler de"
+        },
+        {
+          "hanzi": "自己",
+          "translation": "son propre"
+        },
+        {
+          "hanzi": "的",
+          "translation": "de"
+        },
+        {
+          "hanzi": "特长",
+          "translation": "talent particulier"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Mon talent particulier est la photographie.",
+      "words": [
+        {
+          "hanzi": "我",
+          "translation": "mon"
+        },
+        {
+          "hanzi": "的",
+          "translation": "de"
+        },
+        {
+          "hanzi": "特长",
+          "translation": "talent particulier"
+        },
+        {
+          "hanzi": "是",
+          "translation": "être"
+        },
+        {
+          "hanzi": "摄影",
+          "translation": "photographie"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小林",
+      "speakerTranslation": "Xiaolin"
+    },
+    {
+      "translation": "Moi, je chante et je danse bien.",
+      "words": [
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "唱歌",
+          "translation": "chanter"
+        },
+        {
+          "hanzi": "唱",
+          "translation": "chanter"
+        },
+        {
+          "hanzi": "得",
+          "translation": "degré"
+        },
+        {
+          "hanzi": "很好",
+          "translation": "très bien"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "跳舞",
+          "translation": "danser"
+        },
+        {
+          "hanzi": "也",
+          "translation": "aussi"
+        },
+        {
+          "hanzi": "跳",
+          "translation": "danser"
+        },
+        {
+          "hanzi": "得",
+          "translation": "degré"
+        },
+        {
+          "hanzi": "很好",
+          "translation": "très bien"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "张丽",
+      "speakerTranslation": "Zhang Li"
+    },
+    {
+      "translation": "Un autre étudiant est accro à Internet et surfe souvent sur Internet le soir.",
+      "words": [
+        {
+          "hanzi": "另一个",
+          "translation": "un autre"
+        },
+        {
+          "hanzi": "学生",
+          "translation": "étudiant"
+        },
+        {
+          "hanzi": "是",
+          "translation": "être"
+        },
+        {
+          "hanzi": "网虫",
+          "translation": "accro à Internet"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "晚上",
+          "translation": "soir"
+        },
+        {
+          "hanzi": "经常",
+          "translation": "souvent"
+        },
+        {
+          "hanzi": "上网",
+          "translation": "surfer sur Internet"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Une étudiante aime dessiner et écouter de la musique.",
+      "words": [
+        {
+          "hanzi": "一个",
+          "translation": "une"
+        },
+        {
+          "hanzi": "女学生",
+          "translation": "étudiante"
+        },
+        {
+          "hanzi": "喜欢",
+          "translation": "aimer"
+        },
+        {
+          "hanzi": "画画儿",
+          "translation": "dessiner"
+        },
+        {
+          "hanzi": "和",
+          "translation": "et"
+        },
+        {
+          "hanzi": "听音乐",
+          "translation": "écouter de la musique"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Un garçon est en train de jouer de la guitare, tandis qu'une fille joue justement du piano.",
+      "words": [
+        {
+          "hanzi": "一个",
+          "translation": "un"
+        },
+        {
+          "hanzi": "男孩",
+          "translation": "garçon"
+        },
+        {
+          "hanzi": "正在",
+          "translation": "être en train de"
+        },
+        {
+          "hanzi": "弹",
+          "translation": "jouer de"
+        },
+        {
+          "hanzi": "吉他",
+          "translation": "guitare"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "一个",
+          "translation": "une"
+        },
+        {
+          "hanzi": "女孩",
+          "translation": "fille"
+        },
+        {
+          "hanzi": "正",
+          "translation": "justement en train de"
+        },
+        {
+          "hanzi": "弹",
+          "translation": "jouer de"
+        },
+        {
+          "hanzi": "钢琴",
+          "translation": "piano"
+        },
+        {
+          "hanzi": "呢",
+          "translation": "action en cours"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Un lundi matin, Xiaolin se lève à sept heures et demie.",
+      "words": [
+        {
+          "hanzi": "一个",
+          "translation": "un"
+        },
+        {
+          "hanzi": "星期一",
+          "translation": "lundi"
+        },
+        {
+          "hanzi": "早上",
+          "translation": "matin"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "小林",
+          "translation": "Xiaolin"
+        },
+        {
+          "hanzi": "七点半",
+          "translation": "sept heures et demie"
+        },
+        {
+          "hanzi": "起床",
+          "translation": "se lever"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Il prend son petit-déjeuner à huit heures moins le quart et part à huit heures dix.",
+      "words": [
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "差一刻八点",
+          "translation": "huit heures moins le quart"
+        },
+        {
+          "hanzi": "吃",
+          "translation": "manger"
+        },
+        {
+          "hanzi": "早饭",
+          "translation": "petit-déjeuner"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "八点十分",
+          "translation": "huit heures dix"
+        },
+        {
+          "hanzi": "走",
+          "translation": "partir"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Le trajet dure moins de trente minutes, environ vingt-cinq minutes.",
+      "words": [
+        {
+          "hanzi": "路上",
+          "translation": "trajet"
+        },
+        {
+          "hanzi": "要",
+          "translation": "prendre"
+        },
+        {
+          "hanzi": "不到",
+          "translation": "moins de"
+        },
+        {
+          "hanzi": "三十",
+          "translation": "trente"
+        },
+        {
+          "hanzi": "分钟",
+          "translation": "minutes"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "大概",
+          "translation": "environ"
+        },
+        {
+          "hanzi": "二十五",
+          "translation": "vingt-cinq"
+        },
+        {
+          "hanzi": "分钟",
+          "translation": "minutes"
+        },
+        {
+          "hanzi": "左右",
+          "translation": "environ"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Il arrive vers neuf heures, à quelques secondes près.",
+      "words": [
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "九点",
+          "translation": "neuf heures"
+        },
+        {
+          "hanzi": "左右",
+          "translation": "environ"
+        },
+        {
+          "hanzi": "到",
+          "translation": "arriver"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "只",
+          "translation": "seulement"
+        },
+        {
+          "hanzi": "差",
+          "translation": "différer de"
+        },
+        {
+          "hanzi": "几",
+          "translation": "quelques"
+        },
+        {
+          "hanzi": "秒",
+          "translation": "secondes"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "À midi, il déjeune ; l'après-midi, il étudie ; le soir, il dîne ; la nuit, il dort.",
+      "words": [
+        {
+          "hanzi": "中午",
+          "translation": "midi"
+        },
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "吃",
+          "translation": "manger"
+        },
+        {
+          "hanzi": "午饭",
+          "translation": "déjeuner"
+        },
+        {
+          "hanzi": "；",
+          "translation": ""
+        },
+        {
+          "hanzi": "下午",
+          "translation": "après-midi"
+        },
+        {
+          "hanzi": "学习",
+          "translation": "étudier"
+        },
+        {
+          "hanzi": "；",
+          "translation": ""
+        },
+        {
+          "hanzi": "晚上",
+          "translation": "soir"
+        },
+        {
+          "hanzi": "吃",
+          "translation": "manger"
+        },
+        {
+          "hanzi": "晚饭",
+          "translation": "dîner"
+        },
+        {
+          "hanzi": "；",
+          "translation": ""
+        },
+        {
+          "hanzi": "夜里",
+          "translation": "nuit"
+        },
+        {
+          "hanzi": "睡觉",
+          "translation": "dormir"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Avant de dormir, il lave parfois ses vêtements dans sa chambre.",
+      "words": [
+        {
+          "hanzi": "睡觉",
+          "translation": "dormir"
+        },
+        {
+          "hanzi": "以前",
+          "translation": "avant"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "有时候",
+          "translation": "parfois"
+        },
+        {
+          "hanzi": "在",
+          "translation": "dans"
+        },
+        {
+          "hanzi": "房间",
+          "translation": "chambre"
+        },
+        {
+          "hanzi": "洗",
+          "translation": "laver"
+        },
+        {
+          "hanzi": "衣服",
+          "translation": "vêtements"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Depuis la dernière fois, il révise le chinois sans interruption.",
+      "words": [
+        {
+          "hanzi": "自从上次以后",
+          "translation": "depuis la dernière fois"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "一直",
+          "translation": "sans interruption"
+        },
+        {
+          "hanzi": "复习",
+          "translation": "réviser"
+        },
+        {
+          "hanzi": "中文",
+          "translation": "chinois"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "La dernière fois, il n'avait pas eu le temps de finir ses devoirs ; cette fois, il a assez de temps.",
+      "words": [
+        {
+          "hanzi": "上次",
+          "translation": "la dernière fois"
+        },
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "没来得及",
+          "translation": "ne pas avoir eu le temps"
+        },
+        {
+          "hanzi": "做完",
+          "translation": "finir"
+        },
+        {
+          "hanzi": "作业",
+          "translation": "devoirs"
+        },
+        {
+          "hanzi": "；",
+          "translation": ""
+        },
+        {
+          "hanzi": "这次",
+          "translation": "cette fois"
+        },
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "来得及",
+          "translation": "avoir assez de temps"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Un soir, il reçoit un appel : un ami arrive en avion.",
+      "words": [
+        {
+          "hanzi": "一天",
+          "translation": "un"
+        },
+        {
+          "hanzi": "晚上",
+          "translation": "soir"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "接",
+          "translation": "recevoir"
+        },
+        {
+          "hanzi": "电话",
+          "translation": "appel"
+        },
+        {
+          "hanzi": "：",
+          "translation": ""
+        },
+        {
+          "hanzi": "一个",
+          "translation": "un"
+        },
+        {
+          "hanzi": "朋友",
+          "translation": "ami"
+        },
+        {
+          "hanzi": "坐",
+          "translation": "prendre"
+        },
+        {
+          "hanzi": "飞机",
+          "translation": "avion"
+        },
+        {
+          "hanzi": "来",
+          "translation": "venir"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Peux-tu venir me chercher à l'aéroport ?",
+      "words": [
+        {
+          "hanzi": "你",
+          "translation": "tu"
+        },
+        {
+          "hanzi": "可以",
+          "translation": "pouvoir"
+        },
+        {
+          "hanzi": "来",
+          "translation": "venir"
+        },
+        {
+          "hanzi": "机场",
+          "translation": "aéroport"
+        },
+        {
+          "hanzi": "接",
+          "translation": "venir chercher"
+        },
+        {
+          "hanzi": "我",
+          "translation": "moi"
+        },
+        {
+          "hanzi": "吗",
+          "translation": "est-ce que"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "朋友",
+      "speakerTranslation": "Ami"
+    },
+    {
+      "translation": "Oui. D'abord je finis le travail, ensuite je viens te chercher.",
+      "words": [
+        {
+          "hanzi": "可以",
+          "translation": "oui"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        },
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "先",
+          "translation": "d'abord"
+        },
+        {
+          "hanzi": "下班",
+          "translation": "finir le travail"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "然后",
+          "translation": "ensuite"
+        },
+        {
+          "hanzi": "去",
+          "translation": "aller"
+        },
+        {
+          "hanzi": "接",
+          "translation": "chercher"
+        },
+        {
+          "hanzi": "你",
+          "translation": "toi"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小林",
+      "speakerTranslation": "Xiaolin"
+    },
+    {
+      "translation": "Ils ont un décalage horaire de plusieurs heures, alors son ami est très fatigué.",
+      "words": [
+        {
+          "hanzi": "他们",
+          "translation": "ils"
+        },
+        {
+          "hanzi": "有",
+          "translation": "avoir"
+        },
+        {
+          "hanzi": "几个",
+          "translation": "plusieurs"
+        },
+        {
+          "hanzi": "小时",
+          "translation": "heures"
+        },
+        {
+          "hanzi": "的",
+          "translation": "de"
+        },
+        {
+          "hanzi": "时差",
+          "translation": "décalage horaire"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "所以",
+          "translation": "donc"
+        },
+        {
+          "hanzi": "朋友",
+          "translation": "ami"
+        },
+        {
+          "hanzi": "很",
+          "translation": "très"
+        },
+        {
+          "hanzi": "累",
+          "translation": "fatigué"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "À l'aéroport, Xiaolin rencontre aussi une personne qu'il ne connaît pas.",
+      "words": [
+        {
+          "hanzi": "机场",
+          "translation": "aéroport"
+        },
+        {
+          "hanzi": "里",
+          "translation": "dans"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "小林",
+          "translation": "Xiaolin"
+        },
+        {
+          "hanzi": "也",
+          "translation": "aussi"
+        },
+        {
+          "hanzi": "见到",
+          "translation": "rencontrer"
+        },
+        {
+          "hanzi": "一个",
+          "translation": "une"
+        },
+        {
+          "hanzi": "不",
+          "translation": "ne pas"
+        },
+        {
+          "hanzi": "认识",
+          "translation": "connaître"
+        },
+        {
+          "hanzi": "的",
+          "translation": "de"
+        },
+        {
+          "hanzi": "人",
+          "translation": "personne"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Quel est votre nom de famille ?",
+      "words": [
+        {
+          "hanzi": "您",
+          "translation": "vous"
+        },
+        {
+          "hanzi": "贵姓",
+          "translation": "quel est votre nom de famille"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "小林",
+      "speakerTranslation": "Xiaolin"
+    },
+    {
+      "translation": "Mon nom de famille est Li.",
+      "words": [
+        {
+          "hanzi": "我",
+          "translation": "mon"
+        },
+        {
+          "hanzi": "姓",
+          "translation": "nom de famille"
+        },
+        {
+          "hanzi": "李",
+          "translation": "Li"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "客人",
+      "speakerTranslation": "Voyageur"
+    },
+    {
+      "translation": "Quel est votre numéro de téléphone ?",
+      "words": [
+        {
+          "hanzi": "您",
+          "translation": "votre"
+        },
+        {
+          "hanzi": "的",
+          "translation": "de"
+        },
+        {
+          "hanzi": "电话号码",
+          "translation": "numéro de téléphone"
+        },
+        {
+          "hanzi": "是",
+          "translation": "être"
+        },
+        {
+          "hanzi": "多少",
+          "translation": "combien"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "小林",
+      "speakerTranslation": "Xiaolin"
+    },
+    {
+      "translation": "Veuillez attendre un instant, je vais l'écrire.",
+      "words": [
+        {
+          "hanzi": "请等一下",
+          "translation": "attendez un instant"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        },
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "写",
+          "translation": "écrire"
+        },
+        {
+          "hanzi": "给",
+          "translation": "pour"
+        },
+        {
+          "hanzi": "你",
+          "translation": "vous"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "客人",
+      "speakerTranslation": "Voyageur"
+    },
+    {
+      "translation": "Quelques mois plus tard, Xiaolin connaît beaucoup mieux la vie à Pékin.",
+      "words": [
+        {
+          "hanzi": "几个月",
+          "translation": "quelques mois"
+        },
+        {
+          "hanzi": "以后",
+          "translation": "plus tard"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "小林",
+          "translation": "Xiaolin"
+        },
+        {
+          "hanzi": "更",
+          "translation": "davantage"
+        },
+        {
+          "hanzi": "了解",
+          "translation": "connaître"
+        },
+        {
+          "hanzi": "北京",
+          "translation": "Pékin"
+        },
+        {
+          "hanzi": "的",
+          "translation": "de"
+        },
+        {
+          "hanzi": "生活",
+          "translation": "vie"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Il va au cinéma, écoute de la musique, fait du shopping, du sport et participe à différentes activités.",
+      "words": [
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "去",
+          "translation": "aller"
+        },
+        {
+          "hanzi": "电影院",
+          "translation": "cinéma"
+        },
+        {
+          "hanzi": "、听音乐",
+          "translation": "écouter de la musique"
+        },
+        {
+          "hanzi": "、购物",
+          "translation": "faire du shopping"
+        },
+        {
+          "hanzi": "、运动",
+          "translation": "faire du sport"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "也",
+          "translation": "aussi"
+        },
+        {
+          "hanzi": "参加",
+          "translation": "participer à"
+        },
+        {
+          "hanzi": "不同",
+          "translation": "différentes"
+        },
+        {
+          "hanzi": "的",
+          "translation": "de"
+        },
+        {
+          "hanzi": "活动",
+          "translation": "activités"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Son emploi du temps est chargé, mais il aime cette nouvelle vie.",
+      "words": [
+        {
+          "hanzi": "他",
+          "translation": "son"
+        },
+        {
+          "hanzi": "的",
+          "translation": "de"
+        },
+        {
+          "hanzi": "日程",
+          "translation": "emploi du temps"
+        },
+        {
+          "hanzi": "很",
+          "translation": "très"
+        },
+        {
+          "hanzi": "满",
+          "translation": "chargé"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "但是",
+          "translation": "mais"
+        },
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "喜欢",
+          "translation": "aimer"
+        },
+        {
+          "hanzi": "这个",
+          "translation": "cette"
+        },
+        {
+          "hanzi": "新",
+          "translation": "nouvelle"
+        },
+        {
+          "hanzi": "生活",
+          "translation": "vie"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Quand il a un problème ou une question, il demande ; quand il est fatigué, il se repose.",
+      "words": [
+        {
+          "hanzi": "有",
+          "translation": "avoir"
+        },
+        {
+          "hanzi": "问题",
+          "translation": "problème ou question"
+        },
+        {
+          "hanzi": "的",
+          "translation": "de"
+        },
+        {
+          "hanzi": "时候",
+          "translation": "lorsque"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "问",
+          "translation": "demander"
+        },
+        {
+          "hanzi": "；",
+          "translation": ""
+        },
+        {
+          "hanzi": "累",
+          "translation": "fatigué"
+        },
+        {
+          "hanzi": "的",
+          "translation": "de"
+        },
+        {
+          "hanzi": "时候",
+          "translation": "lorsque"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "他",
+          "translation": "il"
+        },
+        {
+          "hanzi": "休息",
+          "translation": "se reposer"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ]
+    },
+    {
+      "translation": "Bien sûr. L'année prochaine, je serai encore ici.",
+      "words": [
+        {
+          "hanzi": "当然",
+          "translation": "bien sûr"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        },
+        {
+          "hanzi": "明年",
+          "translation": "l'année prochaine"
+        },
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "还",
+          "translation": "encore"
+        },
+        {
+          "hanzi": "在",
+          "translation": "être"
+        },
+        {
+          "hanzi": "这里",
+          "translation": "ici"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "小林",
+      "speakerTranslation": "Xiaolin"
+    }
+  ],
+  "serie": "dossier 2",
+  "rate": "-40%",
+  "markup": "<titre traduction=\"La nouvelle vie de Xiaolin\">小林 的 新 生活</titre>\n\n<phrase traduction=\"En septembre de cette année, Xiaolin arrive à Pékin pour étudier le chinois.\">今年{cette année} 九月{septembre}，<pause/> 小林{Xiaolin} 来{venir} 北京{Pékin} 学习{étudier} 中文{chinois}。</phrase>\n\n<phrase traduction=\"Il est étudiant, grand, un peu mince, avec les cheveux courts et des lunettes.\">他{il} 是{être} 学生{étudiant}，<pause/> 个子{taille} 高{grand}，<pause/> 有点儿{un peu} 瘦{mince}，<pause/> 头发{cheveux} 短{courts}，<pause/> 戴{porter} 眼镜{lunettes}。</phrase>\n\n<phrase traduction=\"Lundi matin, il va en cours et rencontre Zhang Li.\">星期一{lundi} 上午{matinée}，<pause/> 他{il} 去{aller} 上课{aller en cours}，<pause/> 见到{rencontrer} 张丽{Zhang Li}。</phrase>\n\n<dialogue personnage=\"张丽\" traduction-personnage=\"Zhang Li\" traduction=\"Comment ça va ces derniers temps ?\">\n最近{ces derniers temps} 怎么样{comment ça va}？\n</dialogue>\n\n<dialogue personnage=\"小林\" traduction-personnage=\"Xiaolin\" traduction=\"Très bien. Je viens d'arriver à Pékin.\">\n很好{très bien}。<pause/> 我{je} 刚{venir de} 来{venir} 北京{Pékin}。\n</dialogue>\n\n<dialogue personnage=\"张丽\" traduction-personnage=\"Zhang Li\" traduction=\"Quels sont tes loisirs ?\">\n你{tu} 的{de} 爱好{loisirs} 是{être} 什么{quoi}？\n</dialogue>\n\n<dialogue personnage=\"小林\" traduction-personnage=\"Xiaolin\" traduction=\"J'aime courir, nager, faire du vélo et la photographie.\">\n我{je} 喜欢{aimer} 跑步{courir}、游泳{nager}、骑自行车{faire du vélo} 和{et} 摄影{photographie}。\n</dialogue>\n\n<dialogue personnage=\"张丽\" traduction-personnage=\"Zhang Li\" traduction=\"Tu prends souvent des photos ?\">\n你{tu} 经常{souvent} 拍照{prendre des photos} 吗{est-ce que}？\n</dialogue>\n\n<dialogue personnage=\"小林\" traduction-personnage=\"Xiaolin\" traduction=\"Oui. Le week-end, je vais parfois à proximité pour prendre des photos.\">\n经常{souvent}。<pause/> 周末{week-end} 我{je} 有时候{parfois} 去{aller} 附近{à proximité} 拍照{prendre des photos}。\n</dialogue>\n\n<dialogue personnage=\"张丽\" traduction-personnage=\"Zhang Li\" traduction=\"Moi, j'aime particulièrement chanter et danser. Je joue aussi du piano.\">\n我{je} 特别{particulièrement} 喜欢{aimer} 唱歌{chanter} 和{et} 跳舞{danser}。<pause/> 我{je} 也{aussi} 弹钢琴{jouer du piano}。\n</dialogue>\n\n<phrase traduction=\"Après le cours, ils parlent encore de sport.\">上课{cours} 以后{après}，<pause/> 他们{ils} 还{encore} 说{parler} 运动{sport}。</phrase>\n\n<dialogue personnage=\"张丽\" traduction-personnage=\"Zhang Li\" traduction=\"Tu joues au basket ?\">\n你{tu} 打{jouer} 篮球{basket-ball} 吗{est-ce que}？\n</dialogue>\n\n<dialogue personnage=\"小林\" traduction-personnage=\"Xiaolin\" traduction=\"Un peu, mais je joue mal.\">\n打{jouer} 一点儿{un peu}，<pause/> 但是{mais} 我{je} 打{jouer} 得{degré} 不好{mal}。\n</dialogue>\n\n<dialogue personnage=\"张丽\" traduction-personnage=\"Zhang Li\" traduction=\"Je ne joue jamais au basket. Je joue parfois au ping-pong, au badminton et au tennis.\">\n我{je} 从来不{ne jamais} 打{jouer} 篮球{basket-ball}。<pause/> 我{je} 有时候{parfois} 打{jouer} 乒乓球{tennis de table}、羽毛球{badminton} 和{et} 网球{tennis}。\n</dialogue>\n\n<dialogue personnage=\"小林\" traduction-personnage=\"Xiaolin\" traduction=\"J'aime aussi le football, le baseball et la randonnée.\">\n我{je} 也{aussi} 喜欢{aimer} 足球{football}、棒球{baseball} 和{et} 爬山{faire de la randonnée}。\n</dialogue>\n\n<phrase traduction=\"La semaine suivante, ils regardent leur emploi du temps.\">下周{la semaine prochaine}，<pause/> 他们{ils} 看{regarder} 日程{emploi du temps} 和{et} 安排{programme}。</phrase>\n\n<dialogue personnage=\"张丽\" traduction-personnage=\"Zhang Li\" traduction=\"Lundi prochain, tu as le temps ?\">\n下周一{lundi prochain} 你{tu} 有{avoir} 时间{temps} 吗{est-ce que}？\n</dialogue>\n\n<dialogue personnage=\"小林\" traduction-personnage=\"Xiaolin\" traduction=\"Non. À trois heures de l'après-midi j'ai cours, puis à cinq heures je vais à la salle de sport.\">\n没有{non}。<pause/> 下午{après-midi} 三点{trois heures} 我{je} 上课{avoir cours}，<pause/> 然后{ensuite} 五点{cinq heures} 去{aller} 健身房{salle de sport} 健身{faire du fitness}。\n</dialogue>\n\n<dialogue personnage=\"张丽\" traduction-personnage=\"Zhang Li\" traduction=\"Et mercredi prochain ?\">\n下周三{mercredi prochain} 呢{et alors}？\n</dialogue>\n\n<dialogue personnage=\"小林\" traduction-personnage=\"Xiaolin\" traduction=\"Pas de problème. Nous pouvons aller ensemble à la piscine couverte.\">\n没问题{pas de problème}。<pause/> 我们{nous} 可以{pouvoir} 一起{ensemble} 去{aller} 游泳馆{piscine couverte}。\n</dialogue>\n\n<dialogue personnage=\"张丽\" traduction-personnage=\"Zhang Li\" traduction=\"Combien de temps veux-tu nager ?\">\n你{tu} 想{vouloir} 游泳{nager} 多长时间{combien de temps}？\n</dialogue>\n\n<dialogue personnage=\"小林\" traduction-personnage=\"Xiaolin\" traduction=\"Environ une heure.\">\n大概{environ} 一个{un} 小时{heure} 左右{environ}。\n</dialogue>\n\n<phrase traduction=\"Samedi est l'anniversaire de Zhang Li.\">星期六{samedi} 是{être} 张丽{Zhang Li} 的{de} 生日{anniversaire}。</phrase>\n\n<dialogue personnage=\"张丽\" traduction-personnage=\"Zhang Li\" traduction=\"Viens à ma fête d'anniversaire.\">\n你{tu} 来{venir} 参加{participer à} 我{mon} 的{de} 生日{anniversaire} 晚会{fête} 吧{invitation}。\n</dialogue>\n\n<dialogue personnage=\"小林\" traduction-personnage=\"Xiaolin\" traduction=\"Quand ?\">\n什么时候{quand}？\n</dialogue>\n\n<dialogue personnage=\"张丽\" traduction-personnage=\"Zhang Li\" traduction=\"Samedi à sept heures du soir.\">\n星期六{samedi} 晚上{soir} 七点{sept heures}。\n</dialogue>\n\n<dialogue personnage=\"小林\" traduction-personnage=\"Xiaolin\" traduction=\"Quelle est la date ?\">\n几月几号{quelle date}？\n</dialogue>\n\n<dialogue personnage=\"张丽\" traduction-personnage=\"Zhang Li\" traduction=\"Le 12 septembre.\">\n九月{septembre} 十二号{le douze}。\n</dialogue>\n\n<phrase traduction=\"Samedi matin, Xiaolin va faire les magasins pour acheter un cadeau.\">星期六{samedi} 早上{matin tôt}，<pause/> 小林{Xiaolin} 去{aller} 逛商店{faire les magasins}，<pause/> 想买{vouloir acheter} 一个{un} 礼物{cadeau}。</phrase>\n\n<phrase traduction=\"Il entre d'abord dans un magasin de vêtements.\">他{il} 先{d'abord} 走{aller} 进{entrer} 一个{un} 衣服{vêtements} 商店{magasin}。</phrase>\n\n<dialogue personnage=\"售货员\" traduction-personnage=\"Vendeuse\" traduction=\"Bienvenue. Que souhaitez-vous acheter ?\">\n欢迎光临{bienvenue}！<pause/> 您{vous} 想买{vouloir acheter} 什么{quoi}？\n</dialogue>\n\n<dialogue personnage=\"小林\" traduction-personnage=\"Xiaolin\" traduction=\"Je veux acheter un vêtement pour une fille.\">\n我{je} 想买{vouloir acheter} 一件{une pièce de} 衣服{vêtement}，<pause/> 送{offrir} 给{à} 一个{une} 女孩{fille}。\n</dialogue>\n\n<phrase traduction=\"La vendeuse lui montre une chemise rouge, un tee-shirt blanc, un pull bleu et une doudoune noire.\">售货员{vendeuse} 给{à} 他{lui} 看{montrer} 一件{une pièce de} 红色{rouge} 衬衫{chemise}、一件{une pièce de} 白色{blanc} T恤衫{tee-shirt}、一件{une pièce de} 蓝色{bleu} 毛衣{pull} 和{et} 一件{une pièce de} 黑色{noir} 羽绒服{doudoune}。</phrase>\n\n<dialogue personnage=\"小林\" traduction-personnage=\"Xiaolin\" traduction=\"Le pull est joli. Combien coûte-t-il ?\">\n这件{ce} 毛衣{pull} 很{très} 好看{joli}。<pause/> 多少钱{combien ça coûte}？\n</dialogue>\n\n<dialogue personnage=\"售货员\" traduction-personnage=\"Vendeuse\" traduction=\"Trois cent quatre-vingts yuans.\">\n三百八十{trois cent quatre-vingts} 块{yuans}。\n</dialogue>\n\n<dialogue personnage=\"小林\" traduction-personnage=\"Xiaolin\" traduction=\"C'est trop cher. Pouvez-vous faire un peu moins cher ?\">\n太贵了{c'est trop cher}。<pause/> 能便宜一点儿吗{pouvez-vous faire un peu moins cher}？\n</dialogue>\n\n<phrase traduction=\"Xiaolin ne connaît pas sa taille et pense que le vêtement risque de ne pas convenir.\">小林{Xiaolin} 不{ne pas} 知道{savoir} 她{elle} 穿{porter} 几号{quelle taille}，<pause/> 他{il} 觉得{penser} 衣服{vêtement} 可能{peut-être} 不{ne pas} 合适{convenir}。</phrase>\n\n<phrase traduction=\"Il regarde aussi un pantalon gris, une jupe jaune, une robe verte, un costume et un manteau épais.\">他{il} 也{aussi} 看{regarder} 一条{un} 灰色{gris} 裤子{pantalon}、一条{une} 黄色{jaune} 裙子{jupe}、一件{une pièce de} 绿色{verte} 连衣裙{robe}、一件{une pièce de} 西服{costume} 和{et} 一件{une pièce de} 厚{épais} 大衣{manteau}。</phrase>\n\n<phrase traduction=\"Il voit aussi une robe chinoise fine et une paire de chaussures, mais il n'achète rien.\">他{il} 还{aussi} 看见{voir} 一件{une pièce de} 薄{fine} 旗袍{robe chinoise} 和{et} 一双{une paire de} 鞋{chaussures}，<pause/> 但是{mais} 没有{ne pas} 买{acheter}。</phrase>\n\n<phrase traduction=\"Finalement, il achète un petit cadeau lié à la photographie et paie avec WeChat Pay.\">最后{finalement}，<pause/> 他{il} 买{acheter} 一个{un} 摄影{photographie} 的{de} 小{petit} 礼物{cadeau}，<pause/> 用{avec} 微信支付{WeChat Pay} 付款{payer}。</phrase>\n\n<dialogue personnage=\"售货员\" traduction-personnage=\"Vendeuse\" traduction=\"Comment souhaitez-vous payer ?\">\n怎么付款{comment payer}？\n</dialogue>\n\n<dialogue personnage=\"小林\" traduction-personnage=\"Xiaolin\" traduction=\"Je paie avec WeChat.\">\n我{je} 用{avec} 微信支付{WeChat Pay}。\n</dialogue>\n\n<dialogue personnage=\"售货员\" traduction-personnage=\"Vendeuse\" traduction=\"Veuillez scanner le code.\">\n请{s'il vous plaît} 扫码{scanner le code}。\n</dialogue>\n\n<phrase traduction=\"À la fête, Zhang Li présente sa famille et ses amis.\">晚会{fête} 上{à}，<pause/> 张丽{Zhang Li} 给{à} 小林{Xiaolin} 介绍{présenter} 她{sa} 的{de} 家庭{famille} 和{et} 朋友{amis}。</phrase>\n\n<phrase traduction=\"Son grand frère est ingénieur, sa grande sœur est médecin et sa petite sœur est étudiante.\">她{son} 哥哥{grand frère} 是{être} 工程师{ingénieur}，<pause/> 姐姐{grande sœur} 是{être} 医生{médecin}，<pause/> 妹妹{petite sœur} 是{être} 学生{étudiante}。</phrase>\n\n<phrase traduction=\"Son petit frère est policier et ses parents sont à la retraite.\">她{son} 弟弟{petit frère} 是{être} 警察{policier}，<pause/> 父母{parents} 已经{déjà} 退休了{à la retraite}。</phrase>\n\n<phrase traduction=\"Parmi ses amis, il y a une infirmière, un avocat, un employé, un manager, un acteur, un chanteur, un athlète, un serveur, une vendeuse, un patron et une femme au foyer.\">她{ses} 的{de} 朋友{amis} 其中{parmi} 有{il y a} 护士{infirmière}、律师{avocat}、职员{employé}、经理{manager}、演员{acteur}、歌手{chanteur}、运动员{athlète}、服务员{serveur}、售货员{vendeuse}、老板{patron} 和{et} 主妇{femme au foyer}。</phrase>\n\n<phrase traduction=\"Certains sont grands, d'autres petits ; certains sont minces, d'autres gros.\">有的{certains} 人{personnes} 个子{taille} 高{grande}，<pause/> 有的{d'autres} 个子{taille} 矮{petite}；<pause/> 有的{certains} 瘦{minces}，<pause/> 有的{d'autres} 胖{gros}。</phrase>\n\n<phrase traduction=\"Une jolie fille a les cheveux longs, de grands yeux, un petit nez et une petite bouche.\">一个{une} 漂亮{jolie} 女孩{fille} 头发{cheveux} 长{longs}，<pause/> 眼睛{yeux} 大{grands}，<pause/> 鼻子{nez} 小{petit}，<pause/> 嘴{bouche} 小{petite}。</phrase>\n\n<phrase traduction=\"Un garçon séduisant a les cheveux courts, de petites oreilles et porte des lunettes.\">一个{un} 帅{séduisant} 男孩{garçon} 头发{cheveux} 短{courts}，<pause/> 耳朵{oreilles} 小{petites}，<pause/> 戴{porter} 眼镜{lunettes}。</phrase>\n\n<phrase traduction=\"Il est intelligent et drôle, mais son frère dit parfois qu'il est bête.\">他{il} 很{très} 聪明{intelligent}，<pause/> 也{aussi} 很{très} 幽默{drôle}，<pause/> 但是{mais} 他{son} 兄弟{frère} 有时候{parfois} 说{dire} 他{il} 很{très} 笨{bête}。</phrase>\n\n<phrase traduction=\"Un enfant au visage rond est très mignon.\">一个{un} 孩子{enfant} 的{de} 脸{visage} 圆{rond}，<pause/> 很{très} 可爱{mignon}。</phrase>\n\n<phrase traduction=\"À huit heures, tout le monde mange.\">晚上{soir} 八点{huit heures}，<pause/> 大家{tout le monde} 吃饭{manger}。</phrase>\n\n<phrase traduction=\"Sur la table, il y a des plats froids, des plats chauds, de la soupe, des féculents, des boissons et de nombreux plats.\">桌子{table} 上{sur} 有{il y a} 凉菜{plats froids}、热菜{plats chauds}、汤{soupe}、主食{féculents}、饮料{boissons}、酒水{boissons} 和{et} 很多{beaucoup de} 菜{plats}。</phrase>\n\n<phrase traduction=\"Les ingrédients comprennent du bœuf, du mouton, du porc, du poulet, du poisson et des légumes.\">食材{ingrédients} 有{comprendre} 牛肉{bœuf}、羊肉{mouton}、猪肉{porc}、鸡肉{poulet}、鱼{poisson} 和{et} 蔬菜{légumes}。</phrase>\n\n<phrase traduction=\"Il y a aussi des tomates, des œufs, des piments, du brocoli, du tofu, des champignons, des pommes de terre, des concombres, du maïs, des oignons, du céleri, de la coriandre et de l'ail.\">还有{il y a aussi} 西红柿{tomates}、鸡蛋{œufs}、辣椒{piments}、西兰花{brocoli}、豆腐{tofu}、蘑菇{champignons}、土豆{pommes de terre}、黄瓜{concombres}、玉米{maïs}、洋葱{oignons}、芹菜{céleri}、香菜{coriandre} 和{et} 蒜{ail}。</phrase>\n\n<phrase traduction=\"Les plats sont des œufs sautés à la tomate, du canard laqué de Pékin, du concombre assaisonné, de la soupe aigre-piquante, du poulet Gong Bao et une salade de fruits.\">菜{plats} 有{il y a} 西红柿炒鸡蛋{œufs sautés à la tomate}、北京烤鸭{canard laqué de Pékin}、拌黄瓜{concombre assaisonné}、酸辣汤{soupe aigre-piquante}、宫保鸡丁{poulet Gong Bao} 和{et} 水果沙拉{salade de fruits}。</phrase>\n\n<dialogue personnage=\"张丽\" traduction-personnage=\"Zhang Li\" traduction=\"Tu veux du riz ou des raviolis chinois ?\">\n你{tu} 想要{vouloir} 米饭{riz cuit} 还是{ou} 饺子{raviolis chinois}？\n</dialogue>\n\n<dialogue personnage=\"小林\" traduction-personnage=\"Xiaolin\" traduction=\"Une portion de raviolis et un bol de riz, s'il te plaît.\">\n请{s'il te plaît} 给{donner} 我{moi} 一份{une portion de} 饺子{raviolis} 和{et} 一碗{un bol de} 米饭{riz}。\n</dialogue>\n\n<dialogue personnage=\"张丽\" traduction-personnage=\"Zhang Li\" traduction=\"Tu bois quoi ?\">\n你{tu} 喝{boire} 什么{quoi}？\n</dialogue>\n\n<dialogue personnage=\"小林\" traduction-personnage=\"Xiaolin\" traduction=\"Une tasse de thé et une bouteille d'eau.\">\n一杯{une tasse de} 茶{thé} 和{et} 一瓶{une bouteille de} 水{eau}。\n</dialogue>\n\n<phrase traduction=\"Xiaolin goûte plusieurs saveurs : acide, sucré, amer, épicé et salé.\">小林{Xiaolin} 吃{goûter} 到{à} 很多{beaucoup de} 味道{saveurs}：<pause/> 酸{acide}、甜{sucré}、苦{amer}、辣{épicé}、咸{salé}。</phrase>\n\n<dialogue personnage=\"小林\" traduction-personnage=\"Xiaolin\" traduction=\"La soupe est un peu acide et épicée, mais elle est très bonne.\">\n汤{soupe} 有一点儿{un peu} 酸{acide}，<pause/> 也{aussi} 有一点儿{un peu} 辣{épicée}，<pause/> 但是{mais} 味道{goût} 很好{très bon}。\n</dialogue>\n\n<phrase traduction=\"Il utilise des baguettes, une cuillère, une assiette, un verre et une serviette en papier.\">他{il} 用{utiliser} 筷子{baguettes}、勺子{cuillère}、盘子{assiette}、杯子{verre} 和{et} 餐巾纸{serviette en papier}。</phrase>\n\n<phrase traduction=\"Les couverts sont sur la table, avec plusieurs paires de baguettes.\">餐具{couverts} 在{être sur} 桌子{table} 上{sur}，<pause/> 还有{il y a aussi} 几双{plusieurs paires de} 筷子{baguettes}。</phrase>\n\n<phrase traduction=\"Le lendemain, Xiaolin et Zhang Li vont au restaurant.\">第二天{le lendemain}，<pause/> 小林{Xiaolin} 和{et} 张丽{Zhang Li} 去{aller} 饭馆儿{restaurant}。</phrase>\n\n<dialogue personnage=\"服务员\" traduction-personnage=\"Serveur\" traduction=\"Bienvenue. Vous êtes combien ?\">\n欢迎光临{bienvenue}！<pause/> 几位{combien de personnes}？\n</dialogue>\n\n<dialogue personnage=\"张丽\" traduction-personnage=\"Zhang Li\" traduction=\"Deux personnes.\">\n两位{deux personnes}。\n</dialogue>\n\n<dialogue personnage=\"服务员\" traduction-personnage=\"Serveur\" traduction=\"Veuillez vous asseoir et attendre un instant.\">\n请{s'il vous plaît} 坐{vous asseoir}。<pause/> 稍等{attendez un instant}。\n</dialogue>\n\n<phrase traduction=\"Ils regardent le menu et commencent à commander.\">他们{ils} 看{regarder} 菜单{menu}，<pause/> 开始{commencer} 点菜{commander les plats}。</phrase>\n\n<dialogue personnage=\"张丽\" traduction-personnage=\"Zhang Li\" traduction=\"Prenons une assiette de concombre, une soupe et des nouilles.\">\n来{prenons} 一盘{une assiette de} 黄瓜{concombre}、一份{une portion de} 汤{soupe}，<pause/> 再{puis} 来{prendre} 一份{une portion de} 面条{nouilles}。\n</dialogue>\n\n<dialogue personnage=\"小林\" traduction-personnage=\"Xiaolin\" traduction=\"Ne mettez pas trop de sel, de piment ni de coriandre, s'il vous plaît.\">\n麻烦{je vous prie} 少{peu} 放{mettre} 盐{sel}、辣椒{piment} 和{et} 香菜{coriandre}。\n</dialogue>\n\n<dialogue personnage=\"服务员\" traduction-personnage=\"Serveur\" traduction=\"Pas de problème.\">\n没问题{pas de problème}。\n</dialogue>\n\n<phrase traduction=\"Ils commandent aussi une théière et deux bouteilles d'eau minérale.\">他们{ils} 还{aussi} 下单{commander} 一壶{une théière de} 茶{thé} 和{et} 两瓶{deux bouteilles de} 矿泉水{eau minérale}。</phrase>\n\n<dialogue personnage=\"小林\" traduction-personnage=\"Xiaolin\" traduction=\"L'addition, s'il vous plaît.\">\n麻烦{je vous prie} 结账{régler l'addition}。\n</dialogue>\n\n<dialogue personnage=\"服务员\" traduction-personnage=\"Serveur\" traduction=\"En tout, cent vingt yuans.\">\n一共{en tout} 一百二十{cent vingt} 元{yuans}。\n</dialogue>\n\n<dialogue personnage=\"小林\" traduction-personnage=\"Xiaolin\" traduction=\"Je peux payer par carte ?\">\n可以{pouvoir} 刷卡{payer par carte} 吗{est-ce que}？\n</dialogue>\n\n<dialogue personnage=\"服务员\" traduction-personnage=\"Serveur\" traduction=\"Oui. Vous pouvez aussi payer en espèces ou avec WeChat.\">\n可以{oui}。<pause/> 也{aussi} 可以{pouvoir} 用{avec} 现金{espèces} 或者{ou} 微信支付{WeChat Pay}。\n</dialogue>\n\n<phrase traduction=\"Après le repas, ils vont acheter des aliments sains pour la salle de sport.\">吃饭{repas} 以后{après}，<pause/> 他们{ils} 去{aller} 买{acheter} 适合健身吃的健康食物{des aliments sains adaptés à la musculation}。</phrase>\n\n<phrase traduction=\"Ils achètent 500 grammes de bananes, des pommes, du pain, du lait, des œufs et de l'eau minérale.\">他们{ils} 买{acheter} 一斤{500 grammes de} 香蕉{bananes}、苹果{pommes}、面包{pain}、牛奶{lait}、鸡蛋{œufs} 和{et} 矿泉水{eau minérale}。</phrase>\n\n<phrase traduction=\"Les pommes sont à la fois rouges et grosses, et les bananes sont moins chères.\">苹果{pommes} 又红又大{à la fois rouges et grosses}，<pause/> 香蕉{bananes} 比{comparées à} 苹果{pommes} 更{plus} 便宜{bon marché}。</phrase>\n\n<phrase traduction=\"Xiaolin choisit les moins chères.\">小林{Xiaolin} 买{acheter} 最便宜{les moins chères} 的{celles}。</phrase>\n\n<dialogue personnage=\"老师\" traduction-personnage=\"Professeur\" traduction=\"Quelle est la date d'aujourd'hui ? Quel jour sommes-nous ?\">\n今天几月几号{quelle est la date aujourd'hui}？<pause/> 星期几{quel jour de la semaine}？\n</dialogue>\n\n<dialogue personnage=\"小林\" traduction-personnage=\"Xiaolin\" traduction=\"Aujourd'hui, nous sommes vendredi 18 septembre.\">\n今天{aujourd'hui} 是{être} 九月{septembre} 十八号{le dix-huit}，<pause/> 星期五{vendredi}。\n</dialogue>\n\n<phrase traduction=\"Hier était jeudi, avant-hier mercredi et il y a trois jours mardi.\">昨天{hier} 是{était} 星期四{jeudi}，<pause/> 前天{avant-hier} 是{était} 星期三{mercredi}，<pause/> 大前天{il y a trois jours} 是{était} 星期二{mardi}。</phrase>\n\n<phrase traduction=\"Demain sera samedi, après-demain dimanche et dans trois jours lundi.\">明天{demain} 是{sera} 星期六{samedi}，<pause/> 后天{après-demain} 是{sera} 星期天{dimanche}，<pause/> 大后天{dans trois jours} 是{sera} 星期一{lundi}。</phrase>\n\n<phrase traduction=\"À l'écrit, dimanche peut aussi s'écrire 星期日.\">写{écrire} 的{de} 时候{lorsque}，<pause/> 星期天{dimanche courant} 也{aussi} 可以{pouvoir} 写{écrire} 星期日{dimanche formel}。</phrase>\n\n<phrase traduction=\"Le mois dernier, il connaissait peu de chinois ; ce mois-ci il comprend davantage ; le mois prochain il veut parler encore mieux.\">上个月{le mois dernier}，<pause/> 他{il} 会{maîtriser} 的{de} 中文{chinois} 很少{peu}；<pause/> 这个月{ce mois-ci}，<pause/> 他{il} 懂{comprendre} 得{degré} 更多{davantage}；<pause/> 下个月{le mois prochain}，<pause/> 他{il} 想{vouloir} 说{parler} 得{degré} 更{encore plus} 好{bien}。</phrase>\n\n<phrase traduction=\"La semaine dernière, il a beaucoup étudié ; cette semaine, il a beaucoup de choses à faire ; la semaine prochaine, il veut se reposer.\">上个星期{la semaine dernière} 他{il} 学习{étudier} 很多{beaucoup}；<pause/> 这个星期{cette semaine} 有{avoir} 很多{beaucoup de} 事{choses}；<pause/> 下个星期{la semaine prochaine} 他{il} 想{vouloir} 休息{se reposer}。</phrase>\n\n<dialogue personnage=\"老师\" traduction-personnage=\"Professeur\" traduction=\"Quelle année es-tu venu en Chine ?\">\n你{tu} 哪一年{quelle année} 来{venir} 中国{Chine}？\n</dialogue>\n\n<dialogue personnage=\"小林\" traduction-personnage=\"Xiaolin\" traduction=\"Je suis venu cette année.\">\n我{je} 今年{cette année} 来{venir}。\n</dialogue>\n\n<phrase traduction=\"L'année dernière, il était en France ; il y a deux ans, il travaillait ; il y a trois ans, il étudiait encore.\">去年{l'année dernière} 他{il} 在{être en} 法国{France}；<pause/> 前年{il y a deux ans} 他{il} 上班{travailler}；<pause/> 大前年{il y a trois ans} 他{il} 还{encore} 在{être en train de} 学习{étudier}。</phrase>\n\n<phrase traduction=\"L'année prochaine, il veut voyager ; dans deux ans, il veut mieux parler chinois ; dans trois ans, il veut revenir à Pékin.\">明年{l'année prochaine} 他{il} 想{vouloir} 旅行{voyager}；<pause/> 后年{dans deux ans} 他{il} 想{vouloir} 中文{chinois} 说{parler} 得{degré} 更{encore plus} 好{bien}；<pause/> 大后年{dans trois ans} 他{il} 想{vouloir} 再{de nouveau} 来{venir} 北京{Pékin}。</phrase>\n\n<phrase traduction=\"Au Nouvel An et à Noël, il prévoit des fêtes avec ses amis.\">新年{Nouvel An} 和{et} 圣诞节{Noël} 的{de} 时候{moment}，<pause/> 他{il} 安排{prévoir} 和{avec} 朋友{amis} 一起{ensemble} 参加{participer à} 晚会{fêtes}。</phrase>\n\n<phrase traduction=\"Un jour, Zhang Li annonce que sa sœur va se marier.\">有一天{un jour}，<pause/> 张丽{Zhang Li} 说{annoncer} 她{sa} 姐姐{grande sœur} 要{aller} 结婚{se marier}。</phrase>\n\n<dialogue personnage=\"小林\" traduction-personnage=\"Xiaolin\" traduction=\"Quand aura lieu le mariage ?\">\n婚礼{mariage} 是{être} 什么时候{quand}？\n</dialogue>\n\n<dialogue personnage=\"张丽\" traduction-personnage=\"Zhang Li\" traduction=\"Le mois prochain. Tu peux venir y assister.\">\n下个月{le mois prochain}。<pause/> 你{tu} 可以{pouvoir} 来{venir} 参加{assister à}。\n</dialogue>\n\n<phrase traduction=\"Xiaolin prépare une enveloppe rouge et un cadeau pour la cérémonie.\">小林{Xiaolin} 给{pour} 婚礼{mariage} 准备{préparer} 一个{une} 红包{enveloppe rouge} 和{et} 一个{un} 礼物{cadeau}。</phrase>\n\n<dialogue personnage=\"张丽\" traduction-personnage=\"Zhang Li\" traduction=\"Le moment venu, je te donnerai l'adresse.\">\n到时候{le moment venu} 我{je} 给{donner} 你{toi} 地址{adresse}。\n</dialogue>\n\n<phrase traduction=\"En hiver, les loisirs changent.\">冬天{hiver}，<pause/> 大家{tout le monde} 的{de} 爱好{loisirs} 有{avoir} 一点儿{un peu} 不同{différents}。</phrase>\n\n<phrase traduction=\"Certains aiment patiner sur la glace, d'autres aiment la neige.\">有的{certains} 人{personnes} 喜欢{aimer} 滑冰{faire du patin à glace}，<pause/> 其他{d'autres} 人{personnes} 喜欢{aimer} 雪{neige}。</phrase>\n\n<phrase traduction=\"Au printemps, Xiaolin fait de la randonnée ; en été, il nage ; en automne, il fait du vélo ; en hiver, il va à la salle de sport.\">春天{printemps} 小林{Xiaolin} 爬山{faire de la randonnée}；<pause/> 夏天{été} 他{il} 游泳{nager}；<pause/> 秋天{automne} 他{il} 骑自行车{faire du vélo}；<pause/> 冬天{hiver} 他{il} 去{aller} 健身房{salle de sport}。</phrase>\n\n<phrase traduction=\"Sur le terrain de sport, certains courent ; sur le terrain de football, certains jouent au football ; sur le terrain de basket, certains jouent au basket.\">操场{terrain de sport} 上{sur} 有人{des gens} 跑步{courir}；<pause/> 足球场{terrain de football} 上{sur} 有人{des gens} 踢{jouer} 足球{football}；<pause/> 篮球场{terrain de basket} 上{sur} 有人{des gens} 打{jouer} 篮球{basket-ball}。</phrase>\n\n<phrase traduction=\"Un athlète célèbre s'entraîne parfois près d'eux, et beaucoup de gens disent que c'est une star.\">一个{un} 有名{célèbre} 的{de} 运动员{athlète} 有时候{parfois} 在{à} 附近{à proximité} 运动{faire du sport}，<pause/> 很多人{beaucoup de gens} 说{dire} 他{il} 是{être} 明星{star}。</phrase>\n\n<phrase traduction=\"Dans la classe, le professeur organise un brainstorming sur les loisirs.\">班级{classe} 里{dans}，<pause/> 老师{professeur} 做{faire} 一个{un} 爱好{loisirs} 的{de} 头脑风暴{brainstorming}。</phrase>\n\n<phrase traduction=\"Le thème 1 concerne le sport et les mots nouveaux.\">话题一{thème 1} 是{être} 运动{sport} 和{et} 生词{mots nouveaux}。</phrase>\n\n<phrase traduction=\"À la fin, ils font une grande révision générale.\">最后{à la fin}，<pause/> 大家{tout le monde} 做{faire} 一个{un} 总动员{récapitulatif général}，<pause/> 一起{ensemble} 复习{réviser}。</phrase>\n\n<phrase traduction=\"Le professeur demande à chacun de parler de son talent particulier.\">老师{professeur} 请{demander à} 每个人{chacun} 说{parler de} 自己{son propre} 的{de} 特长{talent particulier}。</phrase>\n\n<dialogue personnage=\"小林\" traduction-personnage=\"Xiaolin\" traduction=\"Mon talent particulier est la photographie.\">\n我{mon} 的{de} 特长{talent particulier} 是{être} 摄影{photographie}。\n</dialogue>\n\n<dialogue personnage=\"张丽\" traduction-personnage=\"Zhang Li\" traduction=\"Moi, je chante et je danse bien.\">\n我{je} 唱歌{chanter} 唱{chanter} 得{degré} 很好{très bien}，<pause/> 跳舞{danser} 也{aussi} 跳{danser} 得{degré} 很好{très bien}。\n</dialogue>\n\n<phrase traduction=\"Un autre étudiant est accro à Internet et surfe souvent sur Internet le soir.\">另一个{un autre} 学生{étudiant} 是{être} 网虫{accro à Internet}，<pause/> 晚上{soir} 经常{souvent} 上网{surfer sur Internet}。</phrase>\n\n<phrase traduction=\"Une étudiante aime dessiner et écouter de la musique.\">一个{une} 女学生{étudiante} 喜欢{aimer} 画画儿{dessiner} 和{et} 听音乐{écouter de la musique}。</phrase>\n\n<phrase traduction=\"Un garçon est en train de jouer de la guitare, tandis qu'une fille joue justement du piano.\">一个{un} 男孩{garçon} 正在{être en train de} 弹{jouer de} 吉他{guitare}，<pause/> 一个{une} 女孩{fille} 正{justement en train de} 弹{jouer de} 钢琴{piano} 呢{action en cours}。</phrase>\n\n<phrase traduction=\"Un lundi matin, Xiaolin se lève à sept heures et demie.\">一个{un} 星期一{lundi} 早上{matin}，<pause/> 小林{Xiaolin} 七点半{sept heures et demie} 起床{se lever}。</phrase>\n\n<phrase traduction=\"Il prend son petit-déjeuner à huit heures moins le quart et part à huit heures dix.\">他{il} 差一刻八点{huit heures moins le quart} 吃{manger} 早饭{petit-déjeuner}，<pause/> 八点十分{huit heures dix} 走{partir}。</phrase>\n\n<phrase traduction=\"Le trajet dure moins de trente minutes, environ vingt-cinq minutes.\">路上{trajet} 要{prendre} 不到{moins de} 三十{trente} 分钟{minutes}，<pause/> 大概{environ} 二十五{vingt-cinq} 分钟{minutes} 左右{environ}。</phrase>\n\n<phrase traduction=\"Il arrive vers neuf heures, à quelques secondes près.\">他{il} 九点{neuf heures} 左右{environ} 到{arriver}，<pause/> 只{seulement} 差{différer de} 几{quelques} 秒{secondes}。</phrase>\n\n<phrase traduction=\"À midi, il déjeune ; l'après-midi, il étudie ; le soir, il dîne ; la nuit, il dort.\">中午{midi} 他{il} 吃{manger} 午饭{déjeuner}；<pause/> 下午{après-midi} 学习{étudier}；<pause/> 晚上{soir} 吃{manger} 晚饭{dîner}；<pause/> 夜里{nuit} 睡觉{dormir}。</phrase>\n\n<phrase traduction=\"Avant de dormir, il lave parfois ses vêtements dans sa chambre.\">睡觉{dormir} 以前{avant}，<pause/> 他{il} 有时候{parfois} 在{dans} 房间{chambre} 洗{laver} 衣服{vêtements}。</phrase>\n\n<phrase traduction=\"Depuis la dernière fois, il révise le chinois sans interruption.\">自从上次以后{depuis la dernière fois}，<pause/> 他{il} 一直{sans interruption} 复习{réviser} 中文{chinois}。</phrase>\n\n<phrase traduction=\"La dernière fois, il n'avait pas eu le temps de finir ses devoirs ; cette fois, il a assez de temps.\">上次{la dernière fois} 他{il} 没来得及{ne pas avoir eu le temps} 做完{finir} 作业{devoirs}；<pause/> 这次{cette fois} 他{il} 来得及{avoir assez de temps}。</phrase>\n\n<phrase traduction=\"Un soir, il reçoit un appel : un ami arrive en avion.\">一天{un} 晚上{soir}，<pause/> 他{il} 接{recevoir} 电话{appel}：<pause/> 一个{un} 朋友{ami} 坐{prendre} 飞机{avion} 来{venir}。</phrase>\n\n<dialogue personnage=\"朋友\" traduction-personnage=\"Ami\" traduction=\"Peux-tu venir me chercher à l'aéroport ?\">\n你{tu} 可以{pouvoir} 来{venir} 机场{aéroport} 接{venir chercher} 我{moi} 吗{est-ce que}？\n</dialogue>\n\n<dialogue personnage=\"小林\" traduction-personnage=\"Xiaolin\" traduction=\"Oui. D'abord je finis le travail, ensuite je viens te chercher.\">\n可以{oui}。<pause/> 我{je} 先{d'abord} 下班{finir le travail}，<pause/> 然后{ensuite} 去{aller} 接{chercher} 你{toi}。\n</dialogue>\n\n<phrase traduction=\"Ils ont un décalage horaire de plusieurs heures, alors son ami est très fatigué.\">他们{ils} 有{avoir} 几个{plusieurs} 小时{heures} 的{de} 时差{décalage horaire}，<pause/> 所以{donc} 朋友{ami} 很{très} 累{fatigué}。</phrase>\n\n<phrase traduction=\"À l'aéroport, Xiaolin rencontre aussi une personne qu'il ne connaît pas.\">机场{aéroport} 里{dans}，<pause/> 小林{Xiaolin} 也{aussi} 见到{rencontrer} 一个{une} 不{ne pas} 认识{connaître} 的{de} 人{personne}。</phrase>\n\n<dialogue personnage=\"小林\" traduction-personnage=\"Xiaolin\" traduction=\"Quel est votre nom de famille ?\">\n您{vous} 贵姓{quel est votre nom de famille}？\n</dialogue>\n\n<dialogue personnage=\"客人\" traduction-personnage=\"Voyageur\" traduction=\"Mon nom de famille est Li.\">\n我{mon} 姓{nom de famille} 李{Li}。\n</dialogue>\n\n<dialogue personnage=\"小林\" traduction-personnage=\"Xiaolin\" traduction=\"Quel est votre numéro de téléphone ?\">\n您{votre} 的{de} 电话号码{numéro de téléphone} 是{être} 多少{combien}？\n</dialogue>\n\n<dialogue personnage=\"客人\" traduction-personnage=\"Voyageur\" traduction=\"Veuillez attendre un instant, je vais l'écrire.\">\n请等一下{attendez un instant}。<pause/> 我{je} 写{écrire} 给{pour} 你{vous}。\n</dialogue>\n\n<phrase traduction=\"Quelques mois plus tard, Xiaolin connaît beaucoup mieux la vie à Pékin.\">几个月{quelques mois} 以后{plus tard}，<pause/> 小林{Xiaolin} 更{davantage} 了解{connaître} 北京{Pékin} 的{de} 生活{vie}。</phrase>\n\n<phrase traduction=\"Il va au cinéma, écoute de la musique, fait du shopping, du sport et participe à différentes activités.\">他{il} 去{aller} 电影院{cinéma}、听音乐{écouter de la musique}、购物{faire du shopping}、运动{faire du sport}，<pause/> 也{aussi} 参加{participer à} 不同{différentes} 的{de} 活动{activités}。</phrase>\n\n<phrase traduction=\"Son emploi du temps est chargé, mais il aime cette nouvelle vie.\">他{son} 的{de} 日程{emploi du temps} 很{très} 满{chargé}，<pause/> 但是{mais} 他{il} 喜欢{aimer} 这个{cette} 新{nouvelle} 生活{vie}。</phrase>\n\n<phrase traduction=\"Quand il a un problème ou une question, il demande ; quand il est fatigué, il se repose.\">有{avoir} 问题{problème ou question} 的{de} 时候{lorsque}，<pause/> 他{il} 问{demander}；<pause/> 累{fatigué} 的{de} 时候{lorsque}，<pause/> 他{il} 休息{se reposer}。</phrase>\n\n<dialogue personnage=\"小林\" traduction-personnage=\"Xiaolin\" traduction=\"Bien sûr. L'année prochaine, je serai encore ici.\">\n当然{bien sûr}。<pause/> 明年{l'année prochaine} 我{je} 还{encore} 在{être} 这里{ici}。\n</dialogue>"
+}
