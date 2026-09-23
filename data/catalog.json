@@ -60,5 +60,14 @@
     "serie": "dossier 2",
     "duration": 824.064,
     "file": "texts/xiao-lin-de-xin-sheng-huo.json"
+  },
+  {
+    "id": "xun-zhao-hai-guan",
+    "title": "寻找海关",
+    "titleTranslation": "Trouver la douane et se déplacer depuis l’aéroport",
+    "level": "HSK 2",
+    "serie": "playrole",
+    "duration": 125.52,
+    "file": "texts/xun-zhao-hai-guan.json"
   }
 ]

@@ -1,0 +1,1046 @@
+{
+  "id": "xun-zhao-hai-guan",
+  "title": "寻找海关",
+  "titleTranslation": "Trouver la douane et se déplacer depuis l’aéroport",
+  "titleWords": [
+    {
+      "hanzi": "寻找",
+      "translation": "chercher"
+    },
+    {
+      "hanzi": "海关",
+      "translation": "la douane"
+    }
+  ],
+  "level": "HSK 2",
+  "sentences": [
+    {
+      "translation": "Excusez-moi, où est la douane ?",
+      "words": [
+        {
+          "hanzi": "请问",
+          "translation": "excusez-moi"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "海关",
+          "translation": "la douane"
+        },
+        {
+          "hanzi": "在",
+          "translation": "se trouve"
+        },
+        {
+          "hanzi": "哪儿",
+          "translation": "où"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "伊阿尼斯",
+      "speakerTranslation": "Iannis"
+    },
+    {
+      "translation": "La douane est devant. Tournez à gauche et allez tout droit.",
+      "words": [
+        {
+          "hanzi": "海关",
+          "translation": "la douane"
+        },
+        {
+          "hanzi": "在",
+          "translation": "se trouve"
+        },
+        {
+          "hanzi": "前面",
+          "translation": "devant"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "左转",
+          "translation": "tournez à gauche"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "直走",
+          "translation": "allez tout droit"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "工作人员",
+      "speakerTranslation": "Employé"
+    },
+    {
+      "translation": "C’est par ici ?",
+      "words": [
+        {
+          "hanzi": "是",
+          "translation": "c’est"
+        },
+        {
+          "hanzi": "这边",
+          "translation": "par ici"
+        },
+        {
+          "hanzi": "吗",
+          "translation": "question"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "伊阿尼斯",
+      "speakerTranslation": "Iannis"
+    },
+    {
+      "translation": "Oui, c’est par ici !",
+      "words": [
+        {
+          "hanzi": "是的",
+          "translation": "oui"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "是",
+          "translation": "c’est"
+        },
+        {
+          "hanzi": "这边",
+          "translation": "par ici"
+        },
+        {
+          "hanzi": "！",
+          "translation": ""
+        }
+      ],
+      "speaker": "工作人员",
+      "speakerTranslation": "Employé"
+    },
+    {
+      "translation": "Merci, au revoir !",
+      "words": [
+        {
+          "hanzi": "谢谢",
+          "translation": "merci"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "拜拜",
+          "translation": "au revoir"
+        },
+        {
+          "hanzi": "！",
+          "translation": ""
+        }
+      ],
+      "speaker": "伊阿尼斯",
+      "speakerTranslation": "Iannis"
+    },
+    {
+      "translation": "Bonjour, voici mon passeport.",
+      "words": [
+        {
+          "hanzi": "您好",
+          "translation": "bonjour"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "这",
+          "translation": "ceci"
+        },
+        {
+          "hanzi": "是",
+          "translation": "est"
+        },
+        {
+          "hanzi": "我",
+          "translation": "mon"
+        },
+        {
+          "hanzi": "的",
+          "translation": "particule possessive"
+        },
+        {
+          "hanzi": "护照",
+          "translation": "passeport"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "伊阿尼斯",
+      "speakerTranslation": "Iannis"
+    },
+    {
+      "translation": "D’accord. Quel est le but de votre visite en Chine ?",
+      "words": [
+        {
+          "hanzi": "好的",
+          "translation": "d’accord"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "请问",
+          "translation": "puis-je vous demander"
+        },
+        {
+          "hanzi": "你",
+          "translation": "vous"
+        },
+        {
+          "hanzi": "来",
+          "translation": "venir"
+        },
+        {
+          "hanzi": "中国",
+          "translation": "la Chine"
+        },
+        {
+          "hanzi": "的",
+          "translation": "particule possessive"
+        },
+        {
+          "hanzi": "目的",
+          "translation": "but"
+        },
+        {
+          "hanzi": "是",
+          "translation": "est"
+        },
+        {
+          "hanzi": "什么",
+          "translation": "quoi"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "工作人员",
+      "speakerTranslation": "Employé"
+    },
+    {
+      "translation": "Je voyage.",
+      "words": [
+        {
+          "hanzi": "旅行",
+          "translation": "voyager"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "伊阿尼斯",
+      "speakerTranslation": "Iannis"
+    },
+    {
+      "translation": "Avez-vous réservé un hôtel ?",
+      "words": [
+        {
+          "hanzi": "你",
+          "translation": "vous"
+        },
+        {
+          "hanzi": "订",
+          "translation": "réserver"
+        },
+        {
+          "hanzi": "酒店",
+          "translation": "un hôtel"
+        },
+        {
+          "hanzi": "了",
+          "translation": "particule du passé"
+        },
+        {
+          "hanzi": "吗",
+          "translation": "question"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "工作人员",
+      "speakerTranslation": "Employé"
+    },
+    {
+      "translation": "Oui, j’ai réservé un hôtel.",
+      "words": [
+        {
+          "hanzi": "是的",
+          "translation": "oui"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "我",
+          "translation": "j’"
+        },
+        {
+          "hanzi": "订",
+          "translation": "ai réservé"
+        },
+        {
+          "hanzi": "酒店",
+          "translation": "un hôtel"
+        },
+        {
+          "hanzi": "了",
+          "translation": "particule du passé"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "伊阿尼斯",
+      "speakerTranslation": "Iannis"
+    },
+    {
+      "translation": "Dans quels endroits allez-vous voyager ?",
+      "words": [
+        {
+          "hanzi": "你",
+          "translation": "vous"
+        },
+        {
+          "hanzi": "去",
+          "translation": "allez"
+        },
+        {
+          "hanzi": "哪些",
+          "translation": "quels"
+        },
+        {
+          "hanzi": "地方",
+          "translation": "endroits"
+        },
+        {
+          "hanzi": "旅行",
+          "translation": "voyager"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "工作人员",
+      "speakerTranslation": "Employé"
+    },
+    {
+      "translation": "Shanghai et Suzhou.",
+      "words": [
+        {
+          "hanzi": "上海",
+          "translation": "Shanghai"
+        },
+        {
+          "hanzi": "、",
+          "translation": ""
+        },
+        {
+          "hanzi": "苏州",
+          "translation": "Suzhou"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "伊阿尼斯",
+      "speakerTranslation": "Iannis"
+    },
+    {
+      "translation": "Veuillez me montrer votre billet aller-retour.",
+      "words": [
+        {
+          "hanzi": "请",
+          "translation": "veuillez"
+        },
+        {
+          "hanzi": "出示",
+          "translation": "montrer"
+        },
+        {
+          "hanzi": "一下",
+          "translation": "un instant"
+        },
+        {
+          "hanzi": "你",
+          "translation": "votre"
+        },
+        {
+          "hanzi": "的",
+          "translation": "particule possessive"
+        },
+        {
+          "hanzi": "往返",
+          "translation": "aller-retour"
+        },
+        {
+          "hanzi": "机票",
+          "translation": "billet d’avion"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "工作人员",
+      "speakerTranslation": "Employé"
+    },
+    {
+      "translation": "D’accord, le voici.",
+      "words": [
+        {
+          "hanzi": "好的",
+          "translation": "d’accord"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "给",
+          "translation": "tenez"
+        },
+        {
+          "hanzi": "你",
+          "translation": "vous"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "伊阿尼斯",
+      "speakerTranslation": "Iannis"
+    },
+    {
+      "translation": "Mon hôtel est ici. Quel bus de l’aéroport va par là ?",
+      "words": [
+        {
+          "hanzi": "我",
+          "translation": "mon"
+        },
+        {
+          "hanzi": "的",
+          "translation": "particule possessive"
+        },
+        {
+          "hanzi": "酒店",
+          "translation": "hôtel"
+        },
+        {
+          "hanzi": "在",
+          "translation": "se trouve"
+        },
+        {
+          "hanzi": "这儿",
+          "translation": "ici"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        },
+        {
+          "hanzi": "哪个",
+          "translation": "quel"
+        },
+        {
+          "hanzi": "机场",
+          "translation": "aéroport"
+        },
+        {
+          "hanzi": "巴士",
+          "translation": "bus"
+        },
+        {
+          "hanzi": "去",
+          "translation": "va"
+        },
+        {
+          "hanzi": "这边",
+          "translation": "par ici"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "伊阿尼斯",
+      "speakerTranslation": "Iannis"
+    },
+    {
+      "translation": "D’accord, je regarde. Vous pouvez prendre le bus numéro 1.",
+      "words": [
+        {
+          "hanzi": "好的",
+          "translation": "d’accord"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "看",
+          "translation": "regarde"
+        },
+        {
+          "hanzi": "一下",
+          "translation": "un instant"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        },
+        {
+          "hanzi": "您",
+          "translation": "vous"
+        },
+        {
+          "hanzi": "可以",
+          "translation": "pouvez"
+        },
+        {
+          "hanzi": "搭",
+          "translation": "prendre"
+        },
+        {
+          "hanzi": "一号",
+          "translation": "numéro un"
+        },
+        {
+          "hanzi": "巴士",
+          "translation": "bus"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "工作人员",
+      "speakerTranslation": "Employé"
+    },
+    {
+      "translation": "Où puis-je acheter un billet ?",
+      "words": [
+        {
+          "hanzi": "哪儿",
+          "translation": "où"
+        },
+        {
+          "hanzi": "可以",
+          "translation": "peut-on"
+        },
+        {
+          "hanzi": "买",
+          "translation": "acheter"
+        },
+        {
+          "hanzi": "票",
+          "translation": "un billet"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "伊阿尼斯",
+      "speakerTranslation": "Iannis"
+    },
+    {
+      "translation": "Vous pouvez acheter les billets ici même.",
+      "words": [
+        {
+          "hanzi": "这儿",
+          "translation": "ici"
+        },
+        {
+          "hanzi": "就",
+          "translation": "même"
+        },
+        {
+          "hanzi": "可以",
+          "translation": "peut"
+        },
+        {
+          "hanzi": "买",
+          "translation": "acheter"
+        },
+        {
+          "hanzi": "票",
+          "translation": "des billets"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "工作人员",
+      "speakerTranslation": "Employé"
+    },
+    {
+      "translation": "Je voudrais acheter deux billets.",
+      "words": [
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "想",
+          "translation": "voudrais"
+        },
+        {
+          "hanzi": "买",
+          "translation": "acheter"
+        },
+        {
+          "hanzi": "两",
+          "translation": "deux"
+        },
+        {
+          "hanzi": "张",
+          "translation": "classificateur pour les billets"
+        },
+        {
+          "hanzi": "票",
+          "translation": "billets"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "伊阿尼斯",
+      "speakerTranslation": "Iannis"
+    },
+    {
+      "translation": "D’accord, cela fait 80 yuans au total.",
+      "words": [
+        {
+          "hanzi": "好的",
+          "translation": "d’accord"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "一共",
+          "translation": "au total"
+        },
+        {
+          "hanzi": "八十",
+          "translation": "quatre-vingts"
+        },
+        {
+          "hanzi": "块",
+          "translation": "yuans"
+        },
+        {
+          "hanzi": "钱",
+          "translation": "argent"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "工作人员",
+      "speakerTranslation": "Employé"
+    },
+    {
+      "translation": "Puis-je payer avec WeChat ?",
+      "words": [
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "可以",
+          "translation": "peux"
+        },
+        {
+          "hanzi": "微信",
+          "translation": "WeChat"
+        },
+        {
+          "hanzi": "支付",
+          "translation": "payer"
+        },
+        {
+          "hanzi": "吗",
+          "translation": "question"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "伊阿尼斯",
+      "speakerTranslation": "Iannis"
+    },
+    {
+      "translation": "Bien sûr ! Aucun problème.",
+      "words": [
+        {
+          "hanzi": "可以",
+          "translation": "bien sûr"
+        },
+        {
+          "hanzi": "！",
+          "translation": ""
+        },
+        {
+          "hanzi": "没",
+          "translation": "pas de"
+        },
+        {
+          "hanzi": "问题",
+          "translation": "problème"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "工作人员",
+      "speakerTranslation": "Employé"
+    },
+    {
+      "translation": "Merci, au revoir !",
+      "words": [
+        {
+          "hanzi": "谢谢",
+          "translation": "merci"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "拜拜",
+          "translation": "au revoir"
+        },
+        {
+          "hanzi": "！",
+          "translation": ""
+        }
+      ],
+      "speaker": "伊阿尼斯",
+      "speakerTranslation": "Iannis"
+    },
+    {
+      "translation": "Bienvenue !",
+      "words": [
+        {
+          "hanzi": "欢迎",
+          "translation": "bienvenue"
+        },
+        {
+          "hanzi": "光临",
+          "translation": "chez nous"
+        },
+        {
+          "hanzi": "！",
+          "translation": ""
+        }
+      ],
+      "speaker": "工作人员",
+      "speakerTranslation": "Employé"
+    },
+    {
+      "translation": "J’ai une réservation. Voici mon nom.",
+      "words": [
+        {
+          "hanzi": "我",
+          "translation": "je"
+        },
+        {
+          "hanzi": "有",
+          "translation": "ai"
+        },
+        {
+          "hanzi": "预订",
+          "translation": "une réservation"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        },
+        {
+          "hanzi": "这",
+          "translation": "ceci"
+        },
+        {
+          "hanzi": "是",
+          "translation": "est"
+        },
+        {
+          "hanzi": "我",
+          "translation": "mon"
+        },
+        {
+          "hanzi": "的",
+          "translation": "particule possessive"
+        },
+        {
+          "hanzi": "名字",
+          "translation": "nom"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "伊阿尼斯",
+      "speakerTranslation": "Iannis"
+    },
+    {
+      "translation": "Pourriez-vous me montrer votre passeport, s’il vous plaît ?",
+      "words": [
+        {
+          "hanzi": "可以",
+          "translation": "pouvez-vous"
+        },
+        {
+          "hanzi": "出示",
+          "translation": "montrer"
+        },
+        {
+          "hanzi": "一下",
+          "translation": "un instant"
+        },
+        {
+          "hanzi": "您",
+          "translation": "votre"
+        },
+        {
+          "hanzi": "的",
+          "translation": "particule possessive"
+        },
+        {
+          "hanzi": "护照",
+          "translation": "passeport"
+        },
+        {
+          "hanzi": "吗",
+          "translation": "question"
+        },
+        {
+          "hanzi": "？",
+          "translation": ""
+        }
+      ],
+      "speaker": "工作人员",
+      "speakerTranslation": "Employé"
+    },
+    {
+      "translation": "Bien sûr, voici mon passeport.",
+      "words": [
+        {
+          "hanzi": "好的",
+          "translation": "d’accord"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "这",
+          "translation": "ceci"
+        },
+        {
+          "hanzi": "是",
+          "translation": "est"
+        },
+        {
+          "hanzi": "我",
+          "translation": "mon"
+        },
+        {
+          "hanzi": "的",
+          "translation": "particule possessive"
+        },
+        {
+          "hanzi": "护照",
+          "translation": "passeport"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "伊阿尼斯",
+      "speakerTranslation": "Iannis"
+    },
+    {
+      "translation": "D’accord, veuillez patienter un instant.",
+      "words": [
+        {
+          "hanzi": "好的",
+          "translation": "d’accord"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "请",
+          "translation": "veuillez"
+        },
+        {
+          "hanzi": "稍等",
+          "translation": "attendre un instant"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "工作人员",
+      "speakerTranslation": "Employé"
+    },
+    {
+      "translation": "D’accord.",
+      "words": [
+        {
+          "hanzi": "好的",
+          "translation": "d’accord"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "伊阿尼斯",
+      "speakerTranslation": "Iannis"
+    },
+    {
+      "translation": "Bonjour, votre chambre est la 302, au sixième étage. Tournez à gauche, prenez l’ascenseur et montez directement au sixième étage.",
+      "words": [
+        {
+          "hanzi": "您好",
+          "translation": "bonjour"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "您",
+          "translation": "votre"
+        },
+        {
+          "hanzi": "的",
+          "translation": "particule possessive"
+        },
+        {
+          "hanzi": "房间",
+          "translation": "chambre"
+        },
+        {
+          "hanzi": "在",
+          "translation": "se trouve"
+        },
+        {
+          "hanzi": "六楼",
+          "translation": "au sixième étage"
+        },
+        {
+          "hanzi": "三零二",
+          "translation": "302"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        },
+        {
+          "hanzi": "左转",
+          "translation": "tournez à gauche"
+        },
+        {
+          "hanzi": "，",
+          "translation": ""
+        },
+        {
+          "hanzi": "坐",
+          "translation": "prenez"
+        },
+        {
+          "hanzi": "电梯",
+          "translation": "l’ascenseur"
+        },
+        {
+          "hanzi": "直上",
+          "translation": "montez directement"
+        },
+        {
+          "hanzi": "六楼",
+          "translation": "au sixième étage"
+        },
+        {
+          "hanzi": "。",
+          "translation": ""
+        }
+      ],
+      "speaker": "工作人员",
+      "speakerTranslation": "Employé"
+    },
+    {
+      "translation": "Merci !",
+      "words": [
+        {
+          "hanzi": "谢谢",
+          "translation": "merci"
+        },
+        {
+          "hanzi": "！",
+          "translation": ""
+        }
+      ],
+      "speaker": "伊阿尼斯",
+      "speakerTranslation": "Iannis"
+    }
+  ],
+  "serie": "playrole",
+  "rate": "-40%",
+  "markup": "<titre traduction=\"Trouver la douane et se déplacer depuis l’aéroport\">寻找{chercher} 海关{la douane}</titre>\n\n<dialogue personnage=\"伊阿尼斯\" traduction-personnage=\"Iannis\" traduction=\"Excusez-moi, où est la douane ?\">\n请问{excusez-moi}， 海关{la douane} 在{se trouve} 哪儿{où}？\n</dialogue>\n\n<dialogue personnage=\"工作人员\" traduction-personnage=\"Employé\" traduction=\"La douane est devant. Tournez à gauche et allez tout droit.\">\n海关{la douane} 在{se trouve} 前面{devant}， <pause/> 左转{tournez à gauche}， 直走{allez tout droit}。\n</dialogue>\n\n<dialogue personnage=\"伊阿尼斯\" traduction-personnage=\"Iannis\" traduction=\"C’est par ici ?\">\n是{c’est} 这边{par ici} 吗{question}？\n</dialogue>\n\n<dialogue personnage=\"工作人员\" traduction-personnage=\"Employé\" traduction=\"Oui, c’est par ici !\">\n是的{oui}， 是{c’est} 这边{par ici}！\n</dialogue>\n\n<dialogue personnage=\"伊阿尼斯\" traduction-personnage=\"Iannis\" traduction=\"Merci, au revoir !\">\n谢谢{merci}， 拜拜{au revoir}！\n</dialogue>\n\n<dialogue personnage=\"伊阿尼斯\" traduction-personnage=\"Iannis\" traduction=\"Bonjour, voici mon passeport.\">\n您好{bonjour}， 这{ceci} 是{est} 我{mon} 的{particule possessive} 护照{passeport}。\n</dialogue>\n\n<dialogue personnage=\"工作人员\" traduction-personnage=\"Employé\" traduction=\"D’accord. Quel est le but de votre visite en Chine ?\">\n好的{d’accord}， 请问{puis-je vous demander} 你{vous} 来{venir} 中国{la Chine} 的{particule possessive} 目的{but} 是{est} 什么{quoi}？\n</dialogue>\n\n<dialogue personnage=\"伊阿尼斯\" traduction-personnage=\"Iannis\" traduction=\"Je voyage.\">\n旅行{voyager}。\n</dialogue>\n\n<dialogue personnage=\"工作人员\" traduction-personnage=\"Employé\" traduction=\"Avez-vous réservé un hôtel ?\">\n你{vous} 订{réserver} 酒店{un hôtel} 了{particule du passé} 吗{question}？\n</dialogue>\n\n<dialogue personnage=\"伊阿尼斯\" traduction-personnage=\"Iannis\" traduction=\"Oui, j’ai réservé un hôtel.\">\n是的{oui}， 我{j’} 订{ai réservé} 酒店{un hôtel} 了{particule du passé}。\n</dialogue>\n\n<dialogue personnage=\"工作人员\" traduction-personnage=\"Employé\" traduction=\"Dans quels endroits allez-vous voyager ?\">\n你{vous} 去{allez} 哪些{quels} 地方{endroits} 旅行{voyager}？\n</dialogue>\n\n<dialogue personnage=\"伊阿尼斯\" traduction-personnage=\"Iannis\" traduction=\"Shanghai et Suzhou.\">\n上海{Shanghai}、 苏州{Suzhou}。\n</dialogue>\n\n<dialogue personnage=\"工作人员\" traduction-personnage=\"Employé\" traduction=\"Veuillez me montrer votre billet aller-retour.\">\n请{veuillez} 出示{montrer} 一下{un instant} 你{votre} 的{particule possessive} 往返{aller-retour} 机票{billet d’avion}。\n</dialogue>\n\n<dialogue personnage=\"伊阿尼斯\" traduction-personnage=\"Iannis\" traduction=\"D’accord, le voici.\">\n好的{d’accord}， 给{tenez} 你{vous}。\n</dialogue>\n\n<dialogue personnage=\"伊阿尼斯\" traduction-personnage=\"Iannis\" traduction=\"Mon hôtel est ici. Quel bus de l’aéroport va par là ?\">\n我{mon} 的{particule possessive} 酒店{hôtel} 在{se trouve} 这儿{ici}。 <pause/> 哪个{quel} 机场{aéroport} 巴士{bus} 去{va} 这边{par ici}？\n</dialogue>\n\n<dialogue personnage=\"工作人员\" traduction-personnage=\"Employé\" traduction=\"D’accord, je regarde. Vous pouvez prendre le bus numéro 1.\">\n好的{d’accord}， 我{je} 看{regarde} 一下{un instant}。 <pause/> 您{vous} 可以{pouvez} 搭{prendre} 一号{numéro un} 巴士{bus}。\n</dialogue>\n\n<dialogue personnage=\"伊阿尼斯\" traduction-personnage=\"Iannis\" traduction=\"Où puis-je acheter un billet ?\">\n哪儿{où} 可以{peut-on} 买{acheter} 票{un billet}？\n</dialogue>\n\n<dialogue personnage=\"工作人员\" traduction-personnage=\"Employé\" traduction=\"Vous pouvez acheter les billets ici même.\">\n这儿{ici} 就{même} 可以{peut} 买{acheter} 票{des billets}。\n</dialogue>\n\n<dialogue personnage=\"伊阿尼斯\" traduction-personnage=\"Iannis\" traduction=\"Je voudrais acheter deux billets.\">\n我{je} 想{voudrais} 买{acheter} 两{deux} 张{classificateur pour les billets} 票{billets}。\n</dialogue>\n\n<dialogue personnage=\"工作人员\" traduction-personnage=\"Employé\" traduction=\"D’accord, cela fait 80 yuans au total.\">\n好的{d’accord}， 一共{au total} 八十{quatre-vingts} 块{yuans} 钱{argent}。\n</dialogue>\n\n<dialogue personnage=\"伊阿尼斯\" traduction-personnage=\"Iannis\" traduction=\"Puis-je payer avec WeChat ?\">\n我{je} 可以{peux} 微信{WeChat} 支付{payer} 吗{question}？\n</dialogue>\n\n<dialogue personnage=\"工作人员\" traduction-personnage=\"Employé\" traduction=\"Bien sûr ! Aucun problème.\">\n可以{bien sûr}！ <pause/> 没{pas de} 问题{problème}。\n</dialogue>\n\n<dialogue personnage=\"伊阿尼斯\" traduction-personnage=\"Iannis\" traduction=\"Merci, au revoir !\">\n谢谢{merci}， 拜拜{au revoir}！\n</dialogue>\n\n<dialogue personnage=\"工作人员\" traduction-personnage=\"Employé\" traduction=\"Bienvenue !\">\n欢迎{bienvenue} 光临{chez nous}！\n</dialogue>\n\n<dialogue personnage=\"伊阿尼斯\" traduction-personnage=\"Iannis\" traduction=\"J’ai une réservation. Voici mon nom.\">\n我{je} 有{ai} 预订{une réservation}。 <pause/> 这{ceci} 是{est} 我{mon} 的{particule possessive} 名字{nom}。\n</dialogue>\n\n<dialogue personnage=\"工作人员\" traduction-personnage=\"Employé\" traduction=\"Pourriez-vous me montrer votre passeport, s’il vous plaît ?\">\n可以{pouvez-vous} 出示{montrer} 一下{un instant} 您{votre} 的{particule possessive} 护照{passeport} 吗{question}？\n</dialogue>\n\n<dialogue personnage=\"伊阿尼斯\" traduction-personnage=\"Iannis\" traduction=\"Bien sûr, voici mon passeport.\">\n好的{d’accord}， 这{ceci} 是{est} 我{mon} 的{particule possessive} 护照{passeport}。\n</dialogue>\n\n<dialogue personnage=\"工作人员\" traduction-personnage=\"Employé\" traduction=\"D’accord, veuillez patienter un instant.\">\n好的{d’accord}， 请{veuillez} 稍等{attendre un instant}。\n</dialogue>\n\n<dialogue personnage=\"伊阿尼斯\" traduction-personnage=\"Iannis\" traduction=\"D’accord.\">\n好的{d’accord}。\n</dialogue>\n\n<dialogue personnage=\"工作人员\" traduction-personnage=\"Employé\" traduction=\"Bonjour, votre chambre est la 302, au sixième étage. Tournez à gauche, prenez l’ascenseur et montez directement au sixième étage.\">\n您好{bonjour}， 您{votre} 的{particule possessive} 房间{chambre} 在{se trouve} 六楼{au sixième étage} 三零二{302}。 <pause/> 左转{tournez à gauche}， 坐{prenez} 电梯{l’ascenseur} 直上{montez directement} 六楼{au sixième étage}。\n</dialogue>\n\n<dialogue personnage=\"伊阿尼斯\" traduction-personnage=\"Iannis\" traduction=\"Merci !\">\n谢谢{merci}！\n</dialogue>"
+}
